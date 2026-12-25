@@ -7,7 +7,7 @@ import "strconv"
 // # Why keys and not indices
 //
 // Marks have to survive the thing that makes them worth having: a polled
-// refresh (CLAUDE.md rule 24) reorders and partially replaces the item set
+// refresh (AGENTS.md rule 24) reorders and partially replaces the item set
 // between the moment a user marks rows and the moment they pick a verb. Marks
 // held by index would drift onto whatever landed at that position — which, on
 // a destructive action, is the worst bug this library could ship.

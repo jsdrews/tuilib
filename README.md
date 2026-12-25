@@ -103,7 +103,7 @@ handles its own state in `Update`.
 | `pkg/confirm` | Modal yes/no dialog with title + message + confirm/cancel buttons; resolves via `ConfirmedMsg` / `CancelledMsg` so parent screens stay bubbletea-idiomatic. Designed for `layout.ZStack(base, layout.Center(w, h, ...))` |
 | `pkg/alert` | Modal acknowledgement dialog with title + message + single OK button; resolves via `DismissedMsg`. Use for "stop and acknowledge" feedback (errors, blocking notices); for passive feedback prefer the lighter `app.Info` / `app.Error` statusbar messages. Override `ActiveColor` with `theme.ErrorBG` for an error-tinted look |
 | `pkg/remote` | Binds a `table` or `eventlog` to a remote source so a screen writes only the fetch: `NewEventlog` / `NewTable` over `Seekable{Page, Find}` or `Anchored{Edge, Find}` — plain functions over typed requests — then `Init`, `Update`, `Restyle`. Paging, following, search landing and theme swaps are the binding's |
-| `pkg/eventlog` | Events and lines from a paged remote source: items (key, lines, data) with a cursor per item, a merged range (Seekable) or a span grown at either edge (Anchored), follow with a new-items count, search that jumps past what is loaded, a filter that narrows the query, and the table's stale/loading/failed border signals. See CLAUDE.md rule 34 |
+| `pkg/eventlog` | Events and lines from a paged remote source: items (key, lines, data) with a cursor per item, a merged range (Seekable) or a span grown at either edge (Anchored), follow with a new-items count, search that jumps past what is loaded, a filter that narrows the query, and the table's stale/loading/failed border signals. See AGENTS.md rule 34 |
 | `pkg/resume` | Exact resume for a stream whose "since" is coarser than its lines (pod logs): tracks the last second and the lines seen in it, and where a longer tail's older lines stop |
 | `pkg/logview` | Streaming text viewer with `/`-search, n/N jump, g/G top/bottom, filter mode, current-line highlight, and a default `MaxLines` safety cap |
 | `pkg/tree` | Searchable, expand/collapse hierarchical viewer over any `Node` (Label + Children); `/`-search highlights inline and `\` hides non-matching subtrees while keeping ancestors. `Options.Markable` adds a multi-selection keyed on each node's path — `x` toggles (space stays expand/collapse), `X` or shift+click extends a range, `A` marks every visible row, `D` clears; marking a branch marks that node alone, and paths are hierarchical so a caller can prefix-test for the subtree. Labels may contain lipgloss-styled ANSI (colored status icons, etc.) — the cursor's row highlight stays intact across colored segments |
@@ -398,15 +398,15 @@ can be read, copied and tested alone.
 
 ### For agents
 
-Read [`CLAUDE.md`](./CLAUDE.md) first — it's the rules-and-anti-patterns
+Read [`AGENTS.md`](./AGENTS.md) first — it's the rules-and-anti-patterns
 brief that keeps generated code consistent with the library's design.
-Claude Code auto-loads it; other agents should read it before writing any
+Most coding agents auto-load it; any that don't should read it before writing any
 tuilib code.
 
 Beyond that, the library is structured to be discoverable by reading, not by
 convention. In order of signal density:
 
-1. `CLAUDE.md` — the rules, anti-patterns, and layout/nav idioms.
+1. `AGENTS.md` — the rules, anti-patterns, and layout/nav idioms.
 2. `go doc ./pkg/<name>` — package overview + every exported symbol with
    its doc comment. The most complete single source.
 3. `pkg/<name>/<name>.go` top-of-file comment — the "what and why."

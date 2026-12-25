@@ -139,7 +139,7 @@ func (s *Screen) HelpSections() []help.Section {
 }
 
 // Update mirrors the buffer, then routes input. While a modal is up it owns
-// every message and the logview sees none, per CLAUDE.md rule 20.
+// every message and the logview sees none, per AGENTS.md rule 20.
 func (s *Screen) Update(msg tea.Msg) (screen.Screen, tea.Cmd) {
 	s.sync()
 
@@ -308,7 +308,7 @@ func (s *Screen) exportRecords() []Record {
 //
 // Colors come back from the theme by definition, so a hand-set BadgeStyle or
 // line color does not survive — the same bargain every other component makes
-// under CLAUDE.md rule 4. The non-visual knobs (cap, export dir, source
+// under AGENTS.md rule 4. The non-visual knobs (cap, export dir, source
 // width, keys) are preserved.
 func (s *Screen) SetTheme(t theme.Theme) {
 	q, fm, follow := s.lv.Query(), s.lv.FilterMode(), s.lv.Following()

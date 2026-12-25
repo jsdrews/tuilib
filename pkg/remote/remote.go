@@ -26,7 +26,7 @@
 // context is cancelled when a newer request supersedes them, and a reply
 // nobody is waiting for is dropped — none of which the function sees.
 //
-// Each shape of data (CLAUDE.md rule 34) has its own request type:
+// Each shape of data (AGENTS.md rule 34) has its own request type:
 // Seekable data is asked for by Window (offset and limit), Anchored data by
 // Edge (a direction and the cursor to walk from), and both can answer a
 // Find. Growing data is one call: SetGrowing. Anchored data starts at

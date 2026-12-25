@@ -24,7 +24,7 @@
 //
 // Options is built with OptionsFrom(t) rather than a theme.Output() method,
 // which is a deliberate break from the th.Component() convention every other
-// component follows (CLAUDE.md rule 3). Screen implements screen.Screen,
+// component follows (AGENTS.md rule 3). Screen implements screen.Screen,
 // pkg/screen imports pkg/theme for SetTheme, so a Theme method returning
 // output.Options would close an import cycle. Inverting it — output imports
 // theme, theme knows nothing about output — is the only arrangement that
@@ -131,7 +131,7 @@ type Options struct {
 	// \x1b[39m) rather than through lipgloss, because logview's
 	// CurrentLineStyle pads the current row to the pane width to paint a
 	// background — a full \x1b[0m reset inside the prefix would punch a
-	// hole in it. Same reasoning as CLAUDE.md rule 17 for table cells.
+	// hole in it. Same reasoning as AGENTS.md rule 17 for table cells.
 	TimeColor   lipgloss.TerminalColor
 	InfoColor   lipgloss.TerminalColor
 	ErrorColor  lipgloss.TerminalColor
@@ -158,7 +158,7 @@ type Options struct {
 	Keys Keys
 }
 
-// Keys is the output screen's keymap, following CLAUDE.md rule 24: every
+// Keys is the output screen's keymap, following AGENTS.md rule 24: every
 // binding the screen dispatches against lives here, carrying both its
 // dispatch keys and its help label so Update and Help() read from one
 // source.

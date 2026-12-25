@@ -597,7 +597,7 @@ func (w *world) listApps(q string, scoped map[string]string, sortCol string, des
 //
 // That distinction is the entire reason the endpoint exists: completions
 // scraped from one page of a paged source are wrong rather than merely
-// incomplete, which is what CLAUDE.md's "don't scrape filter completions from
+// incomplete, which is what AGENTS.md's "don't scrape filter completions from
 // a remote table's rows" anti-pattern is about.
 func (w *world) facet(field string) []string {
 	w.mu.Lock()

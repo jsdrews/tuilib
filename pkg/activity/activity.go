@@ -42,7 +42,7 @@
 //
 // Render returns text the caller colors itself, through Options.Style. This
 // package emits no escapes, because a table cell needs a foreground-only one
-// or it punches a hole in the selected row's background (CLAUDE.md rule 19),
+// or it punches a hole in the selected row's background (AGENTS.md rule 19),
 // while a list row can use lipgloss freely. Only the component knows which.
 //
 // # Ownership

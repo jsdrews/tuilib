@@ -372,5 +372,5 @@ run's tag to its `Op`.
 
 - `list` and `tree`.
 - Removing v1.
-- Rewriting CLAUDE.md rule 33 and `docs/activity.md`.
+- Rewriting AGENTS.md rule 33 and `docs/activity.md`.
 - Open questions 1–2 above.

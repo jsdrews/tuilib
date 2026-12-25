@@ -28,7 +28,7 @@ const (
 // lipgloss is the wrong tool here: it closes with a full \x1b[0m, and
 // logview's CurrentLineStyle pads the current row out to the pane width to
 // paint a background — a full reset inside the prefix would punch a hole in
-// that highlight. This is CLAUDE.md rule 17's reasoning applied outside
+// that highlight. This is AGENTS.md rule 17's reasoning applied outside
 // pkg/table. Going through the active color profile (rather than emitting
 // truecolor directly) keeps the degradation to 256/16 colors that lipgloss
 // would have done.

@@ -23,7 +23,7 @@
 // double every interval until the screen was fetching continuously.
 // Two ways to deliver one tick twice are easy to write — calling Update
 // twice in a single pass, and one screen instance sitting in the message
-// path twice, which the screen stack's fan-out (CLAUDE.md rule 6) makes
+// path twice, which the screen stack's fan-out (AGENTS.md rule 6) makes
 // reachable — and neither looks wrong at the call site.
 //
 // Polling is opt-in to the parent: this package never touches its data,

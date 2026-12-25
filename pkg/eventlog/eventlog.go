@@ -2,7 +2,7 @@
 // source too large to hold: an AWX job's events, an Elasticsearch index, a
 // Prefect run's logs. It is pkg/logview's counterpart for data that is
 // fetched in pages rather than streamed — logview stays the component for a
-// stream held whole (CLAUDE.md rule 34).
+// stream held whole (AGENTS.md rule 34).
 //
 // The item is the unit. An Item has a Key, the Lines it draws as, and
 // optional Data for an inspector: a multi-line event is drawn as a block, a

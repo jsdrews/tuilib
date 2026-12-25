@@ -373,7 +373,7 @@ how `clickChrome` handles the `? help` affordance.
    translation into records (label as source, `RunID` threading).
 6. **Screen actions** — `c` clear, `x` kill (confirm + pick), `w` export with
    filter scoping and the `# filter:` header.
-7. **`examples/shell/output`** + launcher entry; a rule in `CLAUDE.md`; a
+7. **`examples/shell/output`** + launcher entry; a rule in `AGENTS.md`; a
    `internal/componenttest` routing case so the screen isn't the fourth one to
    ship with mouse routed to the focused component only.
 

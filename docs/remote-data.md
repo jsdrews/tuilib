@@ -1,7 +1,7 @@
 # Remote data too large for one request
 
 Which component shows it, how it is paged, and why. This is the reasoning
-behind CLAUDE.md rule 34. The decisions and their rejected alternatives live
+behind AGENTS.md rule 34. The decisions and their rejected alternatives live
 on the wayfinder map "Map: choosing components for large remote data" (#70),
 and the build is specified in #81.
 

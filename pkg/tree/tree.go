@@ -153,7 +153,7 @@ type Options struct {
 	// node's status and whether that status means work is in progress, for
 	// every node, busy or not: the badge's label while busy, and what a
 	// dispatched operation compares against. Evaluated over every node on
-	// SetRoot / ApplyRead, collapsed ones included. See CLAUDE.md rule 33 and
+	// SetRoot / ApplyRead, collapsed ones included. See AGENTS.md rule 33 and
 	// docs/activity-guide.md.
 	BusyWhen func(n Node) (status string, busy bool)
 

@@ -560,7 +560,7 @@ func New(opts Options) Model {
 
 // mergeOutputOptions rebuilds the console's themed options while carrying
 // the caller's non-visual knobs across. Colors are the theme's job by
-// definition (CLAUDE.md rule 4), so this is also what runs on a theme swap.
+// definition (AGENTS.md rule 4), so this is also what runs on a theme swap.
 func mergeOutputOptions(prev output.Options, t theme.Theme) output.Options {
 	next := output.OptionsFrom(t)
 	if prev.MaxRecords != 0 {

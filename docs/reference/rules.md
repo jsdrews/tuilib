@@ -3,7 +3,7 @@
 tuilib is opinionated. These rules keep apps built on it consistent with each
 other and with the library's own components. The full text, with the reasoning
 and the anti-patterns each rule prevents, is in the repository's
-[`CLAUDE.md`](https://github.com/jsdrews/tuilib/blob/main/CLAUDE.md), which
+[`AGENTS.md`](https://github.com/jsdrews/tuilib/blob/main/AGENTS.md), which
 is written for people and coding agents alike.
 
 ## Structure

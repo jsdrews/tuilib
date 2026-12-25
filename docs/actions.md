@@ -6,7 +6,7 @@ and still proposed. `pkg/action`, `geom.AnchorIn`, `mouse.IsRightPress` /
 `runner.Go` / `runner` correlation tags, the app shell wiring
 (`Options.ActionsKey`, the overlay routing mode, right-click, the statusbar
 receipt) and the examples are all in. Marking and the menu are demonstrated in
-`examples/workbench` and summarised as CLAUDE.md rule 32 — rules 30 and 31
+`examples/workbench` and summarised as AGENTS.md rule 32 — rules 30 and 31
 below are still unwritten, so the marking rule took the next free number
 rather than one they had reserved.
 Decisions 6, 7, 15 and 19
@@ -936,7 +936,7 @@ shape here:
 | components | right press treated as focus + cursor move (`list`, `table`, `tree`, `inspector`, `logview`, `textview`, `form`, `input`, `toggle`). |
 | `internal/componenttest` | reserved-key conformance; right-press-focuses conformance; marks-survive-a-keyed-swap conformance across `list` and `table`. |
 | `examples/patterns/actions` (since folded into `examples/workbench`) | **new.** Marking, menu from key and right-click, a background action over a marked set, a `Confirm` action, a `Disabled` action, a `Do` action that pushes a screen. |
-| `CLAUDE.md` | rules 30, 31, 32 (drafted below). |
+| `AGENTS.md` | rules 30, 31, 32 (drafted below). |
 
 **Build order.** `action.Menu` first, hosted by a screen in an example the way
 `pkg/confirm` is — it is the piece with the most design risk and the least

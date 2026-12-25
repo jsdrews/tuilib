@@ -162,7 +162,7 @@ func runExport(t *testing.T, s *Screen) string {
 // The console hosts a logview, so it has to forward that logview's groups.
 // Without HelpSections it falls back to one section titled with the screen's
 // name ("Output") standing over the logview's scroll and search keys — the
-// heading-over-bindings-it-doesn't-describe failure of CLAUDE.md rule 10.
+// heading-over-bindings-it-doesn't-describe failure of AGENTS.md rule 10.
 // It is asserted here rather than left to a screen author because this
 // screen ships with the library: every app that sets OutputKey gets it.
 func TestConsoleForwardsTheLogviewsGroups(t *testing.T) {

@@ -1,7 +1,7 @@
 // Package podlogs demonstrates Streamed data: a pod's log, read the way the
 // Kubernetes API offers it — a tail, then a follow, and nothing else. There
 // is no pagination and no offset, so it goes in a pkg/logview, with
-// pkg/resume keeping reconnects exact (CLAUDE.md rule 34).
+// pkg/resume keeping reconnects exact (AGENTS.md rule 34).
 //
 // The fake kubelet here behaves like the real one where it matters:
 //

@@ -7,7 +7,7 @@
 > [activity-guide.md](activity-guide.md).
 
 Status: **implemented.** `pkg/activity` (a leaf, under 300 lines of code),
-`theme.Activity()`, the three components, rule 33 in CLAUDE.md, and the shared
+`theme.Activity()`, the three components, rule 33 in AGENTS.md, and the shared
 contract in `internal/componenttest`.
 
 **The data is the source, and there is one map.** A component observes the rows
@@ -1071,7 +1071,7 @@ matters, and a dependency restored on the half that does not.
 The recommendation is the screen. Worth revisiting only if several real screens
 end up writing the identical two lines.
 
-### What landed in CLAUDE.md
+### What landed in AGENTS.md
 
 Built as rule 33. The reasoning that shaped it:
 

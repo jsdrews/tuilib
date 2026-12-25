@@ -98,7 +98,7 @@ type Options struct {
 	// ApplyRead; an item that matches spins, one that stops matching stops.
 	// The status is reported for every item, busy or not: it is the badge's
 	// label while busy, and what a dispatched operation compares against. See
-	// CLAUDE.md rule 33 and docs/activity-guide.md.
+	// AGENTS.md rule 33 and docs/activity-guide.md.
 	BusyWhen func(it KeyedItem) (status string, busy bool)
 
 	// Revision is optional: a value that moves when an operation on the item
