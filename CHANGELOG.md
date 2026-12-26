@@ -60,6 +60,8 @@ a foreground for good outcomes.``
 
 ## Unreleased
 
+## v0.49.0 - 2026-12-26
+
 ### Changed
 
 - `activity.Options.Settle` (and `Options.Activity.Settle` on `table`, `list`
