@@ -1,0 +1,87 @@
+#!/usr/bin/env bash
+# modelcheck: run the bounded model check of pkg/activity's Set, or prove the
+# check can fail by running it against broken copies of the Set.
+#
+#   modelcheck            run the check; exit 0 iff the result matches testdata/modelcheck.golden
+#   modelcheck update     rewrite the golden from this run (only after reading the diff)
+#   modelcheck mutants    run each mutant below; exit 0 iff each makes a config that passes fail
+#   modelcheck show       print the golden (every config's outcome and counterexample)
+#
+# Mutants are applied to temporary copies through `go test -overlay`; the files
+# under pkg/activity are never edited.
+set -euo pipefail
+
+ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
+cd "$ROOT"
+PKG=./pkg/activity
+RUN=(go test -count=1 -tags modelcheck "$PKG" -run '^TestModelCheck$')
+
+# name ~ file ~ perl substitution (must match) ~ what it breaks
+MUTANTS=(
+	'read-across-write~activity.go~s/return c\.mode == Observed && c\.acked && at >= c\.ackAt/return c.mode == Observed \&\& c.acked/~a poll issued before the request answered may end its claim'
+	'overtaken-read~op.go~s/if rd\.at < s\.applied \{/if false {/~a reply overtaken by a newer one is applied anyway'
+	'held-outlives-done~op.go~s/if err != nil \|\| c\.mode == Held \{/if err != nil {/~Done no longer ends a Held claim'
+	'held-ended-by-reads~activity.go~s/return c\.mode == Observed && c\.acked && at >= c\.ackAt/return c.mode == Held || (c.acked \&\& at >= c.ackAt)/~polls can end a Held claim'
+	'confirm-before-answer~activity.go~s/\t\tif !c\.judgedBy\(at\) \{\n\t\t\tcontinue\n\t\t\}\n\t\tif isBusy \{/\t\tif isBusy {/~a busy poll ends a claim it cannot judge (#140)'
+	'stale-baseline~activity.go~s/if c\.spare > 0 && !c\.judged \{/if false {/~a changed status ends the claim against a possibly stale baseline (#139)'
+	'settle-early~activity.go~s/if c\.spare <= 0 \{/if c.spare <= 1 {/~an Observed claim gives up one poll too soon'
+	'settle-never~activity.go~s/\n\t\tc\.spare--\n/\n/~an Observed claim never runs out of allowance'
+	'failure-withdraws-open~op.go~s/if c\.mode == Observed && c\.acked \{/if c.mode == Observed {/~a failed poll withdraws a claim whose request is still open'
+	'ack-clock~op.go~s/c\.acked, c\.ackAt = true, s\.clock/c.acked, c.ackAt = true, 0/~polls issued before the answer count as after it'
+)
+
+# broken_pass prints the first config the golden records as PASS that FAILs in
+# the given result.
+broken_pass() {
+	grep '^== .*: PASS' "$PKG/testdata/modelcheck.golden" | sed 's/^== //; s/: PASS.*//' |
+		while IFS= read -r c; do
+			if grep -qF "== $c: FAIL" "$1"; then echo "$c"; break; fi
+		done
+}
+
+case "${1:-check}" in
+check)
+	"${RUN[@]}"
+	;;
+update)
+	"${RUN[@]}" -update
+	git --no-pager diff --stat -- "$PKG/testdata/modelcheck.golden" || true
+	;;
+show)
+	cat "$PKG/testdata/modelcheck.golden"
+	;;
+mutants)
+	tmp="$(mktemp -d)"
+	trap 'rm -rf "$tmp"' EXIT
+	missed=0
+	for m in "${MUTANTS[@]}"; do
+		IFS='~' read -r name file subst what <<<"$m"
+		src="$ROOT/pkg/activity/$file"
+		perl -0pe "$subst" "$src" >"$tmp/$file"
+		if cmp -s "$src" "$tmp/$file"; then
+			echo "STALE  $name: pattern no longer matches $file — update the mutant to the new code"
+			missed=1
+			continue
+		fi
+		printf '{"Replace":{"%s":"%s"}}' "$src" "$tmp/$file" >"$tmp/overlay.json"
+		if "${RUN[@]}" -overlay "$tmp/overlay.json" -args -out "$tmp/result" >"$tmp/log" 2>&1; then
+			echo "MISSED $name ($what): result still matches the golden"
+			missed=1
+		elif [ ! -f "$tmp/result" ]; then
+			echo "ERROR  $name: the check did not run:"; tail -20 "$tmp/log"
+			missed=1
+		elif broke=$(broken_pass "$tmp/result") && [ -n "$broke" ]; then
+			prop=$(grep -A1 -F -m1 "== $broke: FAIL" "$tmp/result" | tail -1 | sed 's/^ *//; s/:.*//')
+			echo "CAUGHT $name ($what): $prop in $broke"
+		else
+			echo "CHANGED $name ($what): golden differs but no config that passes now fails — weak catch"
+			missed=1
+		fi
+		rm -f "$tmp/result" "$tmp/$file"
+	done
+	exit $missed
+	;;
+*)
+	sed -n '2,12p' "$0"; exit 2
+	;;
+esac

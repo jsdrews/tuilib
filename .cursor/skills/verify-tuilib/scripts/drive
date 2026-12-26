@@ -1,0 +1,174 @@
+#!/usr/bin/env bash
+# drive: run tuilib's examples launcher (or any example main package) in an
+# isolated tmux server and drive it like a user — keys, text, mouse — while
+# capturing the screen as evidence.
+#
+# Everything this script starts lives on one private tmux socket
+# (-L tuilib-verify), so it can never touch the user's own tmux sessions,
+# and cleanup kills that socket's server and nothing else.
+set -euo pipefail
+
+ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
+SOCK="tuilib-verify"
+STATE="$ROOT/.task/verify"            # binaries, isolated config, exit codes
+EVID_ROOT="$ROOT/.task/verify-evidence"
+RUN_ID="${VERIFY_RUN:-$(date +%Y%m%d-%H%M%S)}"
+EVID="$EVID_ROOT/$RUN_ID"
+T=(tmux -L "$SOCK" -f /dev/null)
+
+die() { echo "drive: $*" >&2; exit 1; }
+
+usage() {
+	cat <<'EOF'
+usage: drive <command> [args]
+
+  build [pkg]                      build pkg (default ./examples/launcher) to .task/verify/app
+  start <sess> [cols] [rows]       launch the built app in a fresh tmux session (default 160x45)
+  wait <sess> <regex> [secs]       poll the screen until <regex> (grep -E) appears (default 5s)
+  gone <sess> <regex> [secs]       poll until <regex> is no longer on screen
+  keys <sess> <key>...             send tmux key names: Enter Escape Tab BTab Up Down C-z j / ? ...
+  type <sess> <text>               send literal text (no key-name parsing)
+  click <sess> <x> <y>             left click at 1-based column x, row y
+  dclick <sess> <x> <y>            double click
+  rclick <sess> <x> <y>            right click
+  shiftclick <sess> <x> <y>        shift+left click
+  wheel <sess> <x> <y> up|down     one wheel notch
+  find <sess> <text>               print "x y" (1-based) of the first occurrence of <text>
+  screen <sess>                    print the current screen (plain text)
+  snap <sess> <name>               save <name>.txt (plain) and <name>.ansi (colours) to the evidence dir
+  note <text>                      append a line to the run's evidence log
+  doctor [sess]                    read-only health check
+  stop <sess>                      quit gracefully (q), then kill the session if it is still up
+  cleanup                          kill the private tmux server and remove .task/verify (keeps evidence)
+
+Set VERIFY_RUN=<id> to reuse one evidence dir across commands (default: a
+timestamp per invocation — so export it once per run).
+EOF
+}
+
+session_alive() { "${T[@]}" has-session -t "$1" 2>/dev/null; }
+need_session() { session_alive "$1" || die "no session '$1' on socket $SOCK (did you 'drive start $1'?)"; }
+capture() { "${T[@]}" capture-pane -p -t "$1"; }
+
+# SGR mouse: ESC [ < btn ; x ; y M (press) / m (release). tmux passes literal
+# input straight to the app, which has mouse reporting on (app.MouseClick).
+mouse() {
+	local sess=$1 btn=$2 x=${3:-} y=${4:-}
+	[[ $x =~ ^[0-9]+$ && $y =~ ^[0-9]+$ ]] || die "mouse needs numeric x y (got '$x' '$y') — did a preceding 'find' fail?"
+	"${T[@]}" send-keys -t "$sess" -l $'\e[<'"$btn;$x;$y"M
+	"${T[@]}" send-keys -t "$sess" -l $'\e[<'"$btn;$x;$y"m
+}
+
+poll() { # poll <sess> <regex> <secs> <want: 0=present 1=absent>
+	local sess=$1 re=$2 secs=${3:-5} want=$4 i
+	for ((i = 0; i < secs * 10; i++)); do
+		session_alive "$sess" || die "session '$sess' exited (status $(cat "$STATE/$sess.exit" 2>/dev/null || echo ?)) while waiting for /$re/"
+		if capture "$sess" | grep -Eq -- "$re"; then [ "$want" = 0 ] && return 0
+		else [ "$want" = 1 ] && return 0; fi
+		sleep 0.1
+	done
+	echo "drive: timed out after ${secs}s waiting for /$re/ to $([ "$want" = 0 ] && echo appear || echo go). Screen:" >&2
+	capture "$sess" >&2
+	return 1
+}
+
+cmd=${1:-}; shift || true
+case "$cmd" in
+build)
+	pkg=${1:-./examples/launcher}
+	mkdir -p "$STATE/config"
+	(cd "$ROOT" && go build -o "$STATE/app" "$pkg")
+	{ echo "pkg=$pkg"; echo "rev=$(git -C "$ROOT" rev-parse --short HEAD)"
+	  echo "dirty=$(git -C "$ROOT" status --porcelain -- '*.go' | wc -l | tr -d ' ')"
+	  echo "built=$(date +%s)"; } >"$STATE/build.info"
+	echo "built $pkg -> $STATE/app"; cat "$STATE/build.info"
+	;;
+start)
+	sess=${1:?session name}; cols=${2:-160}; rows=${3:-45}
+	[ -x "$STATE/app" ] || die "no binary; run 'drive build' first"
+	session_alive "$sess" && die "session '$sess' already running; 'drive stop $sess' first"
+	rm -f "$STATE/$sess.exit"
+	# XDG_CONFIG_HOME points at an empty dir so the user's
+	# ~/.config/tuilib/config.yaml (palette, surface, double_click_ms) can't
+	# change what the run sees. TUILIB_THEME is cleared for the same reason.
+	# /bin/sh -c as separate argv words: tmux then execs it directly instead of
+	# handing a string to the user's default shell (which may be fish).
+	"${T[@]}" new-session -d -s "$sess" -x "$cols" -y "$rows" /bin/sh -c \
+		"env -u TUILIB_THEME XDG_CONFIG_HOME='$STATE/config' TERM=xterm-256color COLORTERM=truecolor \
+		 ${TUILIB_DEMO_API:+TUILIB_DEMO_API=$TUILIB_DEMO_API} '$STATE/app'; echo \$? >'$STATE/$sess.exit'"
+	"${T[@]}" set-option -t "$sess" remain-on-exit off >/dev/null
+	poll "$sess" '\? help' 10 0
+	echo "started $sess (${cols}x${rows}), pane pid $("${T[@]}" display -p -t "$sess" '#{pane_pid}')"
+	;;
+wait) need_session "$1"; poll "$1" "$2" "${3:-5}" 0 ;;
+gone) need_session "$1"; poll "$1" "$2" "${3:-5}" 1 ;;
+keys) sess=${1:?}; shift; need_session "$sess"; for k in "$@"; do "${T[@]}" send-keys -t "$sess" "$k"; sleep 0.12; done ;;
+type) need_session "$1"; "${T[@]}" send-keys -t "$1" -l -- "$2" ;;
+click) need_session "$1"; mouse "$1" 0 "$2" "$3" ;;
+rclick) need_session "$1"; mouse "$1" 2 "$2" "$3" ;;
+shiftclick) need_session "$1"; mouse "$1" 4 "$2" "$3" ;;
+dclick) need_session "$1"; mouse "$1" 0 "$2" "$3"; sleep 0.05; mouse "$1" 0 "$2" "$3" ;;
+wheel)
+	need_session "$1"; case ${4:?up|down} in up) b=64 ;; down) b=65 ;; *) die "wheel dir must be up|down" ;; esac
+	"${T[@]}" send-keys -t "$1" -l $'\e[<'"$b;$2;$3"M ;;
+find)
+	need_session "$1"
+	# Character columns, not bytes: box-drawing glyphs are 3 bytes each.
+	capture "$1" | perl -CSD -Mutf8 -e '
+		my $n = $ARGV[0]; utf8::decode($n); @ARGV = ();
+		while (<STDIN>) { my $i = index($_, $n); if ($i >= 0) { print $i + 1, " ", $., "\n"; exit 0 } }
+		exit 1' "$2" || die "'$2' not on screen"
+	;;
+screen) need_session "$1"; capture "$1" ;;
+snap)
+	sess=${1:?}; name=${2:?name}; need_session "$sess"; mkdir -p "$EVID"
+	capture "$sess" >"$EVID/$name.txt"
+	"${T[@]}" capture-pane -e -p -t "$sess" >"$EVID/$name.ansi"
+	echo "$EVID/$name.txt"
+	;;
+note) mkdir -p "$EVID"; echo "$(date +%H:%M:%S) $*" >>"$EVID/log.txt" ;;
+doctor)
+	ok=1
+	command -v tmux >/dev/null && echo "ok   tmux $(tmux -V)" || { echo "FAIL tmux not installed"; ok=0; }
+	command -v go >/dev/null && echo "ok   $(go version)" || { echo "FAIL go not installed"; ok=0; }
+	if [ -x "$STATE/app" ]; then
+		# shellcheck disable=SC1091
+		. "$STATE/build.info"
+		newest=$(cd "$ROOT" && find pkg internal examples demoapi -name '*.go' -newer "$STATE/app" -print -quit 2>/dev/null || true)
+		echo "ok   binary $pkg @ $rev (dirty .go files at build: $dirty)"
+		[ -n "$newest" ] && { echo "WARN sources changed since build (e.g. $newest) — rerun 'drive build'"; }
+		[ "$rev" != "$(git -C "$ROOT" rev-parse --short HEAD)" ] && echo "WARN HEAD moved since build — rerun 'drive build'"
+	else echo "FAIL no binary — run 'drive build'"; ok=0; fi
+	if [ -n "${1:-}" ]; then
+		if session_alive "$1"; then
+			pid=$("${T[@]}" display -p -t "$1" '#{pane_pid}')
+			echo "ok   session $1 on socket $SOCK, pane pid $pid, $("${T[@]}" display -p -t "$1" '#{pane_width}x#{pane_height}')"
+			capture "$1" | grep -q '? help' && echo "ok   app chrome visible (statusbar '? help')" \
+				|| echo "WARN no '? help' on screen — a modal or overlay may be up, or the app is not drawn"
+			capture "$1" | head -1 | sed 's/^/     breadcrumb: /'
+		else
+			echo "FAIL session $1 not running"; ok=0
+			[ -f "$STATE/$1.exit" ] && echo "     it exited with status $(cat "$STATE/$1.exit")"
+		fi
+	fi
+	echo "     other sessions on $SOCK: $("${T[@]}" ls -F '#S' 2>/dev/null | tr '\n' ' ' || echo none)"
+	echo "     evidence dir: $EVID_ROOT"
+	[ "$ok" = 1 ]
+	;;
+stop)
+	sess=${1:?}
+	if session_alive "$sess"; then
+		# One key per send, spaced: ESC ESC arriving together parses as alt+esc.
+		for k in Escape Escape Escape q; do "${T[@]}" send-keys -t "$sess" "$k" 2>/dev/null || true; sleep 0.15; done
+		for _ in $(seq 1 20); do session_alive "$sess" || break; sleep 0.1; done
+		session_alive "$sess" && { "${T[@]}" kill-session -t "$sess"; echo "killed $sess"; } || echo "stopped $sess (exit $(cat "$STATE/$sess.exit" 2>/dev/null || echo ?))"
+	else echo "$sess not running"; fi
+	;;
+cleanup)
+	"${T[@]}" kill-server 2>/dev/null && echo "killed tmux server on socket $SOCK" || echo "no tmux server on socket $SOCK"
+	rm -rf "$STATE"
+	echo "removed $STATE; evidence kept in $EVID_ROOT"
+	;;
+"" | -h | --help | help) usage ;;
+*) usage; exit 2 ;;
+esac
