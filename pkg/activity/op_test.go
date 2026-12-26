@@ -154,6 +154,71 @@ func TestAConfirmedClaimIsNotReported(t *testing.T) {
 	}
 }
 
+// A poll from before the Dispatch can report an earlier run busy. It must not
+// end the new claim, or the next poll — answered before the POST reaches the
+// server — stops the row while the request is still open (#140).
+func TestABusyReadFromBeforeTheDispatchCannotEndTheClaim(t *testing.T) {
+	s := New(Options{})
+	old := s.BeginRead() // issued while an earlier run was going
+	op, _ := s.dispatchAt([]string{"a"}, "Running", Observed, map[string]string{"a": "Synced"})
+
+	s.Accept(old, nil)
+	s.observe(map[string]string{"a": "Running"}, map[string]string{"a": "Running"})
+	next := s.BeginRead()
+	s.Accept(next, nil)
+	s.observe(nil, map[string]string{"a": "Synced"})
+
+	if _, shown := s.State("a"); !shown || !claimedBy(s, "a", op) {
+		t.Error("the request is still open, but the row stopped spinning")
+	}
+}
+
+// The status recorded at Dispatch is the last poll's, and the key can move
+// after it: here an earlier run ends unseen. With a reconciler that may lag a
+// poll (Settle 1), the first poll after the answer showing a different status
+// is not evidence that the new work ran (#139).
+func TestAStaleBaselineDoesNotCancelTheAllowance(t *testing.T) {
+	s := New(Options{Settle: 1})
+	rd := s.BeginRead()
+	s.Accept(rd, nil)
+	s.ObserveRows([]string{"a"}, func(int) (string, bool, string) { return "Running", true, "" })
+
+	op, _ := s.Dispatch([]string{"a"}, "Running", Observed) // that run has since ended
+	s.Done(op, nil)
+	rd = s.BeginRead() // the reconciler has not started the new run
+	s.Accept(rd, nil)
+	got := unobserved(s.ObserveRows([]string{"a"}, func(int) (string, bool, string) { return "Synced", false, "" }))
+
+	if _, shown := s.State("a"); !shown {
+		t.Error("one poll with allowance left ended the claim while the work may be queued")
+	}
+	if len(got) != 0 {
+		t.Errorf("reports = %+v, want none yet", got)
+	}
+}
+
+// A busy read issued after the Dispatch saw the work, even if it landed before
+// the POST answered. When the claim later ends, that is no surprise to report.
+func TestABusyReadBeforeTheAnswerCountsAsSeen(t *testing.T) {
+	s := New(Options{})
+	op, _ := s.dispatchAt([]string{"a"}, "Running", Observed, map[string]string{"a": "Synced"})
+	rd := s.BeginRead() // the handler set Running inline; this poll sees it
+	s.Accept(rd, nil)
+	s.observe(map[string]string{"a": "Running"}, map[string]string{"a": "Running"})
+	s.Done(op, nil)
+
+	rd = s.BeginRead() // the run is over
+	s.Accept(rd, nil)
+	got := unobserved(s.observe(nil, map[string]string{"a": "Synced"}))
+
+	if claimedBy(s, "a", op) {
+		t.Error("a read after the answer reported the work over, but the claim stands")
+	}
+	if len(got) != 0 {
+		t.Errorf("reports = %+v, want none: a read saw the key busy", got)
+	}
+}
+
 // A refused request withdraws its claim at once.
 func TestARefusedRequestWithdraws(t *testing.T) {
 	s := New(Options{})

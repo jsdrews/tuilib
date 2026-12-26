@@ -15,6 +15,7 @@ func claimed(settle int) Set { return New(Options{Settle: settle}) }
 func TestWhatEachKindOfObservationDoesToAClaim(t *testing.T) {
 	for _, tc := range []struct {
 		name   string
+		before map[string]string // a read before this one, after the answer
 		busy   map[string]string
 		values map[string]string
 		kept   bool
@@ -25,7 +26,16 @@ func TestWhatEachKindOfObservationDoesToAClaim(t *testing.T) {
 			kept: false,
 		},
 		{
-			name:   "the value changed, so the server acted",
+			// The status before the Dispatch may be stale (#139), so the
+			// first read able to judge cannot tell the server acting from
+			// an earlier run having ended unseen. It is the new baseline.
+			name:   "the value changed from the status before the Dispatch, which may be stale",
+			values: map[string]string{"a": "Synced"},
+			kept:   true,
+		},
+		{
+			name:   "the value changed between two reads taken after the answer, so the server acted",
+			before: map[string]string{"a": "OutOfSync"},
 			values: map[string]string{"a": "Synced"},
 			kept:   false,
 		},
@@ -38,6 +48,9 @@ func TestWhatEachKindOfObservationDoesToAClaim(t *testing.T) {
 		t.Run(tc.name, func(t *testing.T) {
 			s := claimed(3)
 			s.expect([]string{"a"}, "Syncing", map[string]string{"a": "OutOfSync"})
+			if tc.before != nil {
+				s.observe(nil, tc.before)
+			}
 			s.observe(tc.busy, tc.values)
 
 			_, stillClaimed := s.expected["a"]

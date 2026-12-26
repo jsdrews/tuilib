@@ -1,152 +1,72 @@
-== clean/polls=1 revision=false settle=0 lag=0: PASS (1843 states)
-== clean/polls=1 revision=false settle=1 lag=1: PASS (2754 states)
-== clean/polls=1 revision=false settle=2 lag=2: PASS (3265 states)
-== clean/polls=1 revision=true settle=0 lag=0: PASS (1960 states)
-== clean/polls=1 revision=true settle=1 lag=1: PASS (2875 states)
-== clean/polls=1 revision=true settle=2 lag=2: PASS (3355 states)
-== clean/polls=2 revision=false settle=0 lag=0: PASS (22416 states)
-== clean/polls=2 revision=false settle=1 lag=1: PASS (41182 states)
-== clean/polls=2 revision=false settle=2 lag=2: PASS (50726 states)
-== clean/polls=2 revision=true settle=0 lag=0: PASS (23833 states)
-== clean/polls=2 revision=true settle=1 lag=1: PASS (42513 states)
-== clean/polls=2 revision=true settle=2 lag=2: PASS (50795 states)
-== findings/earlier-run/polls=1 revision=false settle=0 lag=0: FAIL (33911 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. poll R1 issued: BeginRead()
-    3. server answers poll R1 from its current state (running)
-    4. server finishes the run: status Synced
-    5. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    6. poll R1 lands showing running: ApplyRead
-    7. poll R2 issued: BeginRead()
-    8. server answers poll R2 from its current state (idle)
-    9. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server idle
-== findings/earlier-run/polls=1 revision=false settle=1 lag=1: FAIL (55088 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. poll R1 issued: BeginRead()
-    3. server answers poll R1 from its current state (running)
-    4. server finishes the run: status Synced
-    5. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    6. poll R1 lands showing running: ApplyRead
-    7. poll R2 issued: BeginRead()
-    8. server answers poll R2 from its current state (idle)
-    9. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server idle
-== findings/earlier-run/polls=1 revision=false settle=2 lag=2: FAIL (63519 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. poll R1 issued: BeginRead()
-    3. server answers poll R1 from its current state (running)
-    4. server finishes the run: status Synced
-    5. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    6. poll R1 lands showing running: ApplyRead
-    7. poll R2 issued: BeginRead()
-    8. server answers poll R2 from its current state (idle)
-    9. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server idle
-== findings/earlier-run/polls=1 revision=true settle=0 lag=0: FAIL (52819 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. poll R1 issued: BeginRead()
-    3. server answers poll R1 from its current state (running)
-    4. server finishes the run: status Synced
-    5. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    6. poll R1 lands showing running: ApplyRead
-    7. poll R2 issued: BeginRead()
-    8. server answers poll R2 from its current state (idle)
-    9. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server idle
-== findings/earlier-run/polls=1 revision=true settle=1 lag=1: FAIL (85168 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. server finishes the run: status Synced
-    3. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    4. server accepts the request (work queued for the reconciler)
-    5. request answers OK: Done(op, nil)
-    6. poll R1 issued: BeginRead()
-    7. server answers poll R1 from its current state (queued)
-    8. poll R1 lands showing queued: ApplyRead
-   => spinner shown: false; server queued
-== findings/earlier-run/polls=1 revision=true settle=2 lag=2: FAIL (95584 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. server starts a sync of its own: status Running
-    2. server finishes the run: status Synced
-    3. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    4. server accepts the request (work queued for the reconciler)
-    5. request answers OK: Done(op, nil)
-    6. poll R1 issued: BeginRead()
-    7. server answers poll R1 from its current state (queued)
-    8. poll R1 lands showing queued: ApplyRead
-   => spinner shown: false; server queued
-== findings/reordered-polls/polls=2 revision=false settle=0 lag=0: FAIL (30884 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    2. poll R1 issued: BeginRead()
-    3. poll R2 issued: BeginRead()
-    4. server answers poll R2 from its current state (idle)
-    5. server accepts the request and starts the run: status Running
-    6. server answers poll R1 from its current state (running)
-    7. poll R1 lands showing running: ApplyRead
-    8. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server running
-== findings/reordered-polls/polls=2 revision=false settle=1 lag=1: FAIL (60336 states)
+== clean/polls=1 revision=false settle=0 lag=0: PASS (4550 states)
+== clean/polls=1 revision=false settle=1 lag=1: PASS (6851 states)
+== clean/polls=1 revision=false settle=2 lag=2: PASS (7681 states)
+== clean/polls=1 revision=true settle=0 lag=0: PASS (4867 states)
+== clean/polls=1 revision=true settle=1 lag=1: PASS (7234 states)
+== clean/polls=1 revision=true settle=2 lag=2: PASS (8040 states)
+== clean/polls=2 revision=false settle=0 lag=0: PASS (64547 states)
+== clean/polls=2 revision=false settle=1 lag=1: PASS (121683 states)
+== clean/polls=2 revision=false settle=2 lag=2: PASS (142429 states)
+== clean/polls=2 revision=true settle=0 lag=0: PASS (68831 states)
+== clean/polls=2 revision=true settle=1 lag=1: PASS (128272 states)
+== clean/polls=2 revision=true settle=2 lag=2: PASS (148792 states)
+== earlier-run/polls=1 revision=false settle=0 lag=0: PASS (51208 states)
+== earlier-run/polls=1 revision=false settle=1 lag=1: PASS (80826 states)
+== earlier-run/polls=1 revision=false settle=2 lag=2: PASS (88631 states)
+== earlier-run/polls=1 revision=true settle=0 lag=0: PASS (81186 states)
+== earlier-run/polls=1 revision=true settle=1 lag=1: PASS (125833 states)
+== earlier-run/polls=1 revision=true settle=2 lag=2: PASS (135569 states)
+== reordered-polls/polls=2 revision=false settle=0 lag=0: PASS (35613 states)
+== reordered-polls/polls=2 revision=false settle=1 lag=1: FAIL (70257 states)
    NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
     1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
     2. server accepts the request (work queued for the reconciler)
-    3. poll R1 issued: BeginRead()
-    4. poll R2 issued: BeginRead()
-    5. server answers poll R2 from its current state (queued)
-    6. server's reconciler starts the run: status Running
-    7. server answers poll R1 from its current state (running)
-    8. poll R1 lands showing running: ApplyRead
-    9. poll R2 lands showing queued: ApplyRead
+    3. request answers OK: Done(op, nil)
+    4. poll R1 issued: BeginRead()
+    5. poll R2 issued: BeginRead()
+    6. server answers poll R2 from its current state (queued)
+    7. server's reconciler starts the run: status Running
+    8. server answers poll R1 from its current state (running)
+    9. poll R1 lands showing running: ApplyRead
+   10. poll R2 lands showing queued: ApplyRead
    => spinner shown: false; server running
-== findings/reordered-polls/polls=2 revision=false settle=2 lag=2: FAIL (77869 states)
+== reordered-polls/polls=2 revision=false settle=2 lag=2: FAIL (82715 states)
    NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
     1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
     2. server accepts the request (work queued for the reconciler)
-    3. poll R1 issued: BeginRead()
-    4. poll R2 issued: BeginRead()
-    5. server answers poll R2 from its current state (queued)
-    6. server's reconciler starts the run: status Running
-    7. server answers poll R1 from its current state (running)
-    8. poll R1 lands showing running: ApplyRead
-    9. poll R2 lands showing queued: ApplyRead
+    3. request answers OK: Done(op, nil)
+    4. poll R1 issued: BeginRead()
+    5. poll R2 issued: BeginRead()
+    6. server answers poll R2 from its current state (queued)
+    7. server's reconciler starts the run: status Running
+    8. server answers poll R1 from its current state (running)
+    9. poll R1 lands showing running: ApplyRead
+   10. poll R2 lands showing queued: ApplyRead
    => spinner shown: false; server running
-== findings/reordered-polls/polls=2 revision=true settle=0 lag=0: FAIL (33678 states)
-   NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
-    1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
-    2. poll R1 issued: BeginRead()
-    3. poll R2 issued: BeginRead()
-    4. server answers poll R2 from its current state (idle)
-    5. server accepts the request and starts the run: status Running
-    6. server answers poll R1 from its current state (running)
-    7. poll R1 lands showing running: ApplyRead
-    8. poll R2 lands showing idle: ApplyRead
-   => spinner shown: false; server running
-== findings/reordered-polls/polls=2 revision=true settle=1 lag=1: FAIL (63926 states)
+== reordered-polls/polls=2 revision=true settle=0 lag=0: PASS (38894 states)
+== reordered-polls/polls=2 revision=true settle=1 lag=1: FAIL (75550 states)
    NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
     1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
     2. server accepts the request (work queued for the reconciler)
-    3. poll R1 issued: BeginRead()
-    4. poll R2 issued: BeginRead()
-    5. server answers poll R2 from its current state (queued)
-    6. server's reconciler starts the run: status Running
-    7. server answers poll R1 from its current state (running)
-    8. poll R1 lands showing running: ApplyRead
-    9. poll R2 lands showing queued: ApplyRead
+    3. request answers OK: Done(op, nil)
+    4. poll R1 issued: BeginRead()
+    5. poll R2 issued: BeginRead()
+    6. server answers poll R2 from its current state (queued)
+    7. server's reconciler starts the run: status Running
+    8. server answers poll R1 from its current state (running)
+    9. poll R1 lands showing running: ApplyRead
+   10. poll R2 lands showing queued: ApplyRead
    => spinner shown: false; server running
-== findings/reordered-polls/polls=2 revision=true settle=2 lag=2: FAIL (80021 states)
+== reordered-polls/polls=2 revision=true settle=2 lag=2: FAIL (88017 states)
    NoFalseIdle: the row stops spinning while the user's request is open or its work is queued or running
     1. user dispatches an Observed verb: Dispatch([app], "Running", Observed)
     2. server accepts the request (work queued for the reconciler)
-    3. poll R1 issued: BeginRead()
-    4. poll R2 issued: BeginRead()
-    5. server answers poll R2 from its current state (queued)
-    6. server's reconciler starts the run: status Running
-    7. server answers poll R1 from its current state (running)
-    8. poll R1 lands showing running: ApplyRead
-    9. poll R2 lands showing queued: ApplyRead
+    3. request answers OK: Done(op, nil)
+    4. poll R1 issued: BeginRead()
+    5. poll R2 issued: BeginRead()
+    6. server answers poll R2 from its current state (queued)
+    7. server's reconciler starts the run: status Running
+    8. server answers poll R1 from its current state (running)
+    9. poll R1 lands showing running: ApplyRead
+   10. poll R2 lands showing queued: ApplyRead
    => spinner shown: false; server running

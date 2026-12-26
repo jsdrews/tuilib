@@ -291,9 +291,11 @@ func TestAnUnconfirmedClaimAlwaysEnds(t *testing.T) {
 	})
 }
 
-// The third ending, and the one that makes a small allowance enough: the key
-// is settled at a value it did not hold when the claim was made, so the server
-// demonstrably acted and there is nothing left to wait for.
+// The third ending, and the one that makes a small allowance enough: between
+// two reads taken after the request answered, the key settled at a new value,
+// so the server demonstrably acted and there is nothing left to wait for. The
+// first of those reads only sets the baseline: the status recorded at Dispatch
+// may be stale (#139).
 //
 // All three, the tree included: the value compared is the status BusyWhen
 // reports, not the node's label, so a tree can see it change too.
@@ -306,6 +308,7 @@ func TestAChangedSettledValueRetiresAClaimWhateverTheAllowance(t *testing.T) {
 		t.Run(name, func(t *testing.T) {
 			c := mk(9)
 			c.expect([]string{"web"}, "Syncing")
+			c.observe(statusOf(nil))
 			c.observe(statusOf(map[string]string{"web": "failed"}))
 
 			if _, ok := c.state("web"); ok {

@@ -179,8 +179,10 @@ case activity.UnobservedMsg:     // started and ended between two polls
   (0 for APIs that set status inline, 1–2 for reconcilers).
 - `Options.Revision`, a value that moves when work *finishes* (Argo's
   `finishedAt`, a job counter), lets a sync that ends where it began
-  (Succeeded → Succeeded) end on the first read instead of waiting out
-  `Settle`.
+  (Succeeded → Succeeded) end on the read that sees the revision move,
+  instead of waiting out `Settle`. With `Settle` above zero, the first read
+  after `Done` only sets the baseline, because an earlier run may have
+  finished unseen before the dispatch.
 - `UnobservedMsg` reports work no read ever saw running. `Changed` is true
   when the status moved. Its `Label` is the claim's label, not the verb.
 

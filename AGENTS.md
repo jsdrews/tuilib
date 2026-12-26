@@ -1067,9 +1067,14 @@ example in `examples/`.
     so the screen can say so. `Changed` is true when the status moved.
     Set `Options.Revision` to a value that moves when an operation finishes
     (Argo's `operationState.finishedAt`, a job counter): a sync that ends
-    where it began — Succeeded, then Succeeded — then ends on the first read
-    after it, reported as `Changed`, instead of waiting out `Settle`. Choose
-    something that moves when work *finishes*, not on every update.
+    where it began — Succeeded, then Succeeded — then ends on the read that
+    sees the revision move, reported as `Changed`, instead of waiting out
+    `Settle`. With `Settle` at zero that is the first read after `Done`. With
+    an allowance it is a read after that: the status recorded at `Dispatch` is
+    the last poll's, and an earlier run may have finished since, unseen. So
+    the first read after `Done` only sets the baseline, and the move has to
+    show between two reads taken after the answer. Choose something that moves
+    when work *finishes*, not on every update.
 
     **A failed read makes observed work `Unknown`, not idle.** Rows busy only
     because the last good read said so stay, drawn static with a `?` in the

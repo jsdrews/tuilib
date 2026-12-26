@@ -60,6 +60,31 @@ a foreground for good outcomes.``
 
 ## Unreleased
 
+### Changed
+
+- `activity.Options.Settle` (and `Options.Activity.Settle` on `table`, `list`
+  and `tree`): with an allowance above zero, the first poll after the request
+  answers no longer ends an `Observed` claim by showing a different status. The
+  status recorded at `Dispatch` is the last poll's, and an earlier run may have
+  finished since, unseen. So that poll now becomes the baseline and spends one
+  of the allowance. Before, the spinner could stop and the screen could report
+  "finished between polls" while the new sync was still queued at the
+  reconciler (#139). A change between two polls taken after the answer still
+  ends the claim at once. With `Revision` set and `Settle` above zero, a sync
+  that ends where it began now ends one poll later than before. With
+  `Settle: 0` nothing changes.
+
+### Fixed
+
+- `activity.Set` (and `Dispatch` / `ApplyRead` on `table`, `list` and `tree`):
+  a poll that reports a row busy no longer ends an `Observed` claim before
+  the request answers. A poll issued before the `Dispatch` could report an
+  earlier run as `Running` and end the new claim, and the next poll then
+  stopped the row while the request was still open (#140). The claim now
+  waits for a poll issued after the answer, and the server's `Running` label
+  still shows meanwhile. A busy poll issued after the `Dispatch` still counts
+  as seeing the work, so no `UnobservedMsg` is sent for it.
+
 ## v0.46.0 - 2026-11-18
 
 ### Breaking

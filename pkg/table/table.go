@@ -430,10 +430,13 @@ type Options struct {
 	// row finishes — Argo's status.operationState.finishedAt, a job counter,
 	// demoapi's rev. It answers what the status alone cannot: a sync that
 	// starts and ends between two reads and leaves the status where it was
-	// (Succeeded, then Succeeded). With it, the first read after the request
-	// answered sees the revision move and ends the spinner as done
-	// (UnobservedMsg with Changed set). Without it, the spinner waits out
-	// Activity.Settle and the report cannot say whether anything happened.
+	// (Succeeded, then Succeeded). With it, a read that sees the revision move
+	// ends the spinner as done (UnobservedMsg with Changed set). Without it, the
+	// spinner waits out Activity.Settle and the report cannot say whether
+	// anything happened. With Activity.Settle at zero that read is the first
+	// after the request answered. With an allowance, the first such read only
+	// sets the baseline, because a run may have finished unseen before the
+	// Dispatch, and the move must show between two reads after it.
 	//
 	// Pick a value that moves when work finishes, not on every update: a
 	// resourceVersion also moves when health flips mid-sync, which would end a

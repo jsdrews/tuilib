@@ -31,7 +31,10 @@ v1 assumes every local action is fire-and-observe. Real APIs aren't:
 **Observed**: the claim ends when observations say so — confirmed by a busy
 read and then settled, or ended by a read showing a different settled value, or
 running out after `ConfirmWithin` reads that showed nothing. The request's
-return is just the acknowledgement.
+return is just the acknowledgement. Only reads taken after the
+acknowledgement judge the claim. The first of them sets the baseline when
+allowance is left, because the status from before the dispatch may be stale
+(#139, #140).
 
 **Held**: the claim ends when the screen calls `Done`. Observations cannot
 retire it. This is not a grace timer: an open request *is* the server not

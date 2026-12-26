@@ -828,6 +828,13 @@ An expected entry meets one of three kinds of observation:
 - **It reports a *different* settled value than the key had when the claim was
   made.** The server has demonstrably acted — `OutOfSync` became `Synced` —
   so the entry is retired at once, whatever the allowance says.
+  *Amended (#139):* "when the claim was made" is the last poll before the
+  dispatch, and the key can move after that poll for reasons of its own, such
+  as an earlier run finishing unseen. So the first observation after the
+  acknowledgement that shows a different value becomes the baseline and
+  spends one of the allowance. A different value retires the entry at once
+  only against a baseline taken after the acknowledgement, or when no
+  allowance is left.
 - **It reports exactly what was there before the dispatch.** The server has
   said nothing new, so this observation is evidence of nothing. It consumes
   one of `Settle`'s allowance, and the entry is retired when the allowance

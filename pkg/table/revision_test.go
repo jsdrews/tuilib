@@ -11,7 +11,9 @@ import (
 
 type revApp struct{ phase, rev string }
 
-func revTable(withRevision bool) Model {
+func revTable(withRevision bool) Model { return revTableSettle(withRevision, 1) }
+
+func revTableSettle(withRevision bool, settle int) Model {
 	o := Options{
 		Columns:        []Column{{Title: "Name", Width: 10}, {Title: "Sync", Width: 14}},
 		ActivityColumn: "Sync",
@@ -20,7 +22,7 @@ func revTable(withRevision bool) Model {
 			return p, p == "Running"
 		},
 	}
-	o.Activity.Settle = 1
+	o.Activity.Settle = settle
 	if withRevision {
 		o.Revision = func(r KeyedRow) string { return r.Data.(revApp).rev }
 	}
@@ -50,8 +52,10 @@ func unobservedIn(cmd tea.Cmd) []activity.UnobservedMsg {
 }
 
 // A sync that runs and finishes between two reads, Succeeded → Succeeded. The
-// status cannot say anything happened; the revision can, on the first read.
-func TestRevisionEndsASamePhaseSyncOnTheFirstRead(t *testing.T) {
+// status cannot say anything happened; the revision can, once a read taken
+// after the answer has set the baseline. (The status from before the Dispatch
+// can't be that baseline: a run may have finished since, unseen — #139.)
+func TestRevisionEndsASamePhaseSyncBetweenReads(t *testing.T) {
 	for _, tc := range []struct {
 		name     string
 		revision bool
@@ -61,12 +65,13 @@ func TestRevisionEndsASamePhaseSyncOnTheFirstRead(t *testing.T) {
 		{"without one, the allowance is spent instead", false, false},
 	} {
 		t.Run(tc.name, func(t *testing.T) {
-			m := revTable(tc.revision)
+			m := revTableSettle(tc.revision, 2)
 			m.ApplyRead(m.BeginRead(), rowsAt("Succeeded", "1"), nil)
 
 			op, _ := m.Dispatch([]string{"a"}, "Running", activity.Observed)
 			m.Done(op, nil)
-			m.ApplyRead(m.BeginRead(), rowsAt("Succeeded", "2"), nil)
+			m.ApplyRead(m.BeginRead(), rowsAt("Succeeded", "1"), nil) // queued
+			m.ApplyRead(m.BeginRead(), rowsAt("Succeeded", "2"), nil) // ran and finished
 			_, cmd := m.Update(struct{}{})
 
 			_, busy := m.ActivityState().State("a")

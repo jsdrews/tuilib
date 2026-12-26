@@ -105,12 +105,16 @@ func (s *Set) DispatchWith(keys []string, label string, mode Mode, opts Dispatch
 	if s.expected == nil {
 		s.expected = map[string]claim{}
 	}
+	// A tick of the read clock, so every read issued before this Dispatch is
+	// stamped earlier than the claim it cannot speak to.
+	s.clock++
 	now := time.Now()
 	for _, k := range keys {
 		if k == "" {
 			continue
 		}
 		s.expected[k] = claim{
+			from:  s.clock,
 			st:    State{Label: label, Since: now},
 			at:    s.statuses[k],
 			spare: spare,
@@ -220,7 +224,7 @@ func (s *Set) Accept(rd Read, err error) bool {
 	}
 	if err != nil {
 		for k, c := range s.expected {
-			if c.op != 0 && c.mode == Observed && c.acked {
+			if c.mode == Observed && c.acked {
 				delete(s.expected, k)
 			}
 		}

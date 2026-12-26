@@ -92,15 +92,31 @@ type claim struct {
 	at    string
 	spare int
 
-	// The v2 fields. op is the Dispatch that made this claim, zero for a v1
-	// Expect. mode decides what ends it. acked is whether the dispatching
-	// request has answered, and ackAt is the read clock when it did: an
-	// observation taken before that cannot speak to the claim, because it
-	// cannot know about the write.
+	// op is the Dispatch that made this claim. mode decides what ends it.
+	// acked is whether the dispatching request has answered, and ackAt is the
+	// read clock when it did. A Held claim is never acked: Done deletes it.
+	// from is the read clock at Dispatch, and seen is whether a read taken
+	// since has reported the key busy — the work was observed, so its end is
+	// no surprise to report.
 	op    uint64
 	mode  Mode
 	acked bool
 	ackAt uint64
+	from  uint64
+	seen  bool
+
+	// judged is whether a read entitled to judge the claim has been applied.
+	// Until one has, at is the status before the Dispatch and may be stale;
+	// after, it is the status as of a read taken with the request answered.
+	judged bool
+}
+
+// judgedBy reports whether a read taken at read clock at can end the claim.
+// Only an answered Observed request can be ended by reads, and only by one
+// taken after the answer: a read from before then cannot know about the write,
+// whatever it reports.
+func (c claim) judgedBy(at uint64) bool {
+	return c.mode == Observed && c.acked && at >= c.ackAt
 }
 
 // Options configures a Set.
@@ -117,15 +133,18 @@ type Options struct {
 	Style func(st State, text string) string
 
 	// Settle is how many observations that say nothing new an unconfirmed
-	// claim survives — an Observed Dispatch, or an Expect.
+	// claim survives — an Observed Dispatch.
 	//
 	// Counted in observations rather than seconds, because no duration the
 	// client can measure is the right length of that wait: it is set by the
-	// server's reconcile lag, which is neither published nor stable. An
-	// observation is spent only when it repeats the value the key had when the
-	// claim was made; one that reports the key busy confirms the claim
-	// instead, and one that reports a different settled value retires it
-	// outright, whichever way the allowance stands.
+	// server's reconcile lag, which is neither published nor stable. Only
+	// observations taken after the request answered count. One that reports the
+	// key busy confirms the claim. One that repeats the baseline spends one of
+	// the allowance. One that reports a different settled value retires the
+	// claim, unless it is the first to count and allowance is left: the
+	// baseline then is the last observation before the Dispatch, which an
+	// earlier run may have outdated, so that observation becomes the baseline
+	// and spends one instead.
 	//
 	// Zero — the default, and correct for any API whose handler sets the
 	// status inline — retires a claim on the next observation. A reconciler
@@ -298,25 +317,23 @@ func (s *Set) observe(busy, values map[string]string) tea.Cmd {
 
 // retire applies one observation, taken at read clock at, to the claims.
 //
-// A key reported busy confirms its claim at any time: that is the server's own
-// word, whenever the read was taken. Everything else depends on the claim's
-// mode. A Held claim is ended by Done and nothing an observation says reaches
-// it. An Observed claim is judged only by reads taken after its request
-// answered — a read from before then cannot know about the write — and those
-// end it by a changed status, or by running out of allowance.
+// Only an Observed claim whose request has answered can be judged, and only by
+// a read taken after that answer (judgedBy). Anything else — a Held claim, an
+// open request, a read taken across the write — says nothing about the claim,
+// even a read that reports the key busy: the busy label shows meanwhile,
+// because stateOf prefers what was observed. A read that can judge ends the
+// claim by reporting the key busy (confirmed), by a changed status, or by
+// running out of allowance.
 //
-// An Observed claim from Dispatch that ends without ever being confirmed is
-// reported, grouped by operation, so the screen can say something rather
-// than let the row look ignored.
+// A claim that ends without being confirmed is reported, grouped by
+// operation, so the screen can say something rather than let the row look
+// ignored.
 func (s *Set) retire(busy, values map[string]string, at uint64) tea.Cmd {
 	type ended struct {
 		msg UnobservedMsg
 	}
 	var reports map[uint64]*ended
 	unobserved := func(k string, c claim, changed bool) {
-		if c.op == 0 {
-			return
-		}
 		if reports == nil {
 			reports = map[uint64]*ended{}
 		}
@@ -330,32 +347,47 @@ func (s *Set) retire(busy, values map[string]string, at uint64) tea.Cmd {
 	}
 
 	for k, c := range s.expected {
-		if _, confirmed := busy[k]; confirmed {
-			if c.mode == Held {
-				continue // the observed label shows; Done still ends it
+		_, isBusy := busy[k]
+		if isBusy && at >= c.from && !c.seen {
+			c.seen = true
+			s.expected[k] = c
+		}
+		if !c.judgedBy(at) {
+			continue
+		}
+		if isBusy {
+			delete(s.expected, k)
+			continue
+		}
+		if v, ok := values[k]; ok && v != c.at {
+			if c.spare > 0 && !c.judged {
+				// c.at is the last observation before the Dispatch, and the key
+				// may have moved since for reasons of its own — an earlier run
+				// finishing unseen. So the first judging read can't tell the
+				// server acting from a stale baseline. It becomes the baseline
+				// and spends allowance like any other uninformative read.
+				c.at, c.judged = v, true
+				c.spare--
+				s.expected[k] = c
+				continue
 			}
-			delete(s.expected, k)
-			continue
-		}
-		if c.mode == Held {
-			continue
-		}
-		if c.op != 0 && (!c.acked || at < c.ackAt) {
-			continue // taken across the write: says nothing about it
-		}
-		if v, seen := values[k]; seen && v != c.at {
 			// The server acted: the key is settled at a value it did not hold
-			// when the claim was made, so the work is over rather than pending.
+			// at the baseline, so the work is over rather than pending.
 			delete(s.expected, k)
-			unobserved(k, c, true)
+			if !c.seen {
+				unobserved(k, c, true)
+			}
 			continue
 		}
 		if c.spare <= 0 {
 			delete(s.expected, k)
-			unobserved(k, c, false)
+			if !c.seen {
+				unobserved(k, c, false)
+			}
 			continue
 		}
 		c.spare--
+		c.judged = true
 		s.expected[k] = c
 	}
 

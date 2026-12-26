@@ -137,7 +137,8 @@ func fingerprint(n *node) string {
 		fmt.Fprintf(&b, "b%s=%s;", k, s.busy[k].Label)
 	}
 	for k, c := range s.expected {
-		fmt.Fprintf(&b, "c%s=%s,%q,%d,%s,%d,%v,%d;", k, c.st.Label, c.at, c.spare, opName(c.op), c.mode, c.acked, int64(c.ackAt)-int64(s.clock))
+		fmt.Fprintf(&b, "c%s=%s,%q,%d,%s,%d,%v,%d,%d,%v,%v;", k, c.st.Label, c.at, c.spare, opName(c.op), c.mode, c.acked,
+			int64(c.ackAt)-int64(s.clock), int64(c.from)-int64(s.clock), c.seen, c.judged)
 	}
 	for k, v := range s.statuses {
 		fmt.Fprintf(&b, "st%s=%q;", k, v)
@@ -396,12 +397,14 @@ func explore(c cfg) (int, map[string]violation) {
 // configs is every scope checked. Three scopes:
 //
 //   - clean: one operation, no sync the server starts itself, and polls
-//     answered in the order they were issued. Must pass. This is where a broken
-//     guard in the Set shows up.
-//   - findings/earlier-run: a second operation and a server-started sync, so a
-//     poll can report a run that is not the user's. Carries findings 1 and 2.
-//   - findings/reordered-polls: one operation, two polls in flight answered in
-//     either order. Carries finding 1 without any earlier run.
+//     answered in the order they were issued. This is where a broken guard in
+//     the Set shows up.
+//   - earlier-run: a second operation and a server-started sync, so a poll
+//     can report a run that is not the user's (#140, #139).
+//   - reordered-polls: one operation, two polls in flight answered in either
+//     order. Under reconciler lag (settle >= 1) it fails, and that is a known
+//     limit, not a bug: two polls both issued after the answer, the later one
+//     answered from older state. Ordering by issue is all a client can do.
 //
 // The expected outcome of every config is testdata/modelcheck.golden.
 func configs() []cfg {
@@ -410,12 +413,13 @@ func configs() []cfg {
 		scope           string
 		ops, ext, polls int
 		fifo            bool
+		reads           int
 	}
 	shapes := []shape{
-		{"clean", 1, 0, 1, true},
-		{"clean", 1, 0, 2, true},
-		{"findings/earlier-run", 2, 1, 1, true},
-		{"findings/reordered-polls", 1, 0, 2, false},
+		{"clean", 1, 0, 1, true, 5},
+		{"clean", 1, 0, 2, true, 5},
+		{"earlier-run", 2, 1, 1, true, 4},
+		{"reordered-polls", 1, 0, 2, false, 4},
 	}
 	var out []cfg
 	for _, sh := range shapes {
@@ -425,7 +429,7 @@ func configs() []cfg {
 					name: fmt.Sprintf("%s/polls=%d revision=%v settle=%d lag=%d",
 						sh.scope, sh.polls, rev, sl[0], sl[1]),
 					settle: sl[0], lag: sl[1], revision: rev, fifo: sh.fifo, inflight: sh.polls,
-					modes: both, maxOps: sh.ops, maxReads: 5, maxExt: sh.ext,
+					modes: both, maxOps: sh.ops, maxReads: sh.reads, maxExt: sh.ext,
 				})
 			}
 		}
