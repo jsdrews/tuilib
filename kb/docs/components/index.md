@@ -1,0 +1,23 @@
+# components
+
+- [Action menu](./action-menu.md) - `pkg/action` turns a screen's verbs into data (an `action.Set`) and renders them in `action.Menu`: a bordered picker that sizes itself to its content, anchors where the user right-clicked or centers itself for the keyboard, shows unavailable verbs dimmed with a reason, and resolves to a `ChosenMsg`.
+- [Alert](./alert.md) - `pkg/alert` is an acknowledge-this modal: a message and a single OK button, resolving to `DismissedMsg`.
+- [Banner](./banner.md) - `pkg/banner` draws a title in large block letters with a drop shadow.
+- [Breadcrumb and statusbar](./bars.md) - The app shell's header and footer.
+- [Components](./home.md) - Every component is a package under `pkg/` with an `Options` struct, a `New(Options)` constructor and the Bubble Tea `Init` / `Update` / `View` methods.
+- [Confirm](./confirm.md) - `pkg/confirm` is a yes/no modal: a bordered pane with a message and two buttons, resolving to `ConfirmedMsg` or `CancelledMsg`.
+- [Eventlog](./eventlog.md) - `pkg/eventlog` shows events and lines read in order from a source too large to hold: an AWX job's events, an Elasticsearch index, a run's logs.
+- [Filter](./filter.md) - `pkg/filter` is a single-line text field with the "press `/` to search, `enter` to commit, `esc` to clear" behavior.
+- [Form](./form.md) - `pkg/form` is a form drawn as one card.
+- [Input](./input.md) - `pkg/input` is a single-line text field in a bordered pane, with the label on the border.
+- [Inspector](./inspector.md) - `pkg/inspector` shows one structured record as aligned label/value rows, with nested objects and arrays expandable underneath.
+- [List](./list.md) - `pkg/list` is a cursor over strings inside a pane, optionally filterable and markable.
+- [LogView](./logview.md) - `pkg/logview` is a streaming text viewer: append lines as they arrive, follow the tail, scroll back, search, and filter down to matching lines.
+- [Menu](./menu.md) - `pkg/menu` is a grouped, filterable list of things to open: the sections of an app, the screens a home page leads to.
+- [Metrics](./metrics.md) - `pkg/metrics` renders small inline summaries that fit in a list row, a table cell or an inspector value.
+- [Pane](./pane.md) - `pkg/pane` is a bordered, titled, scrollable region.
+- [Table](./table.md) - `pkg/table` is a cursor-driven table of records inside a pane: a pinned header, sortable columns, fixed / content-sized / flex widths, a filter with column-scoped and regex terms, multi-select, row activity, and remote paging where scrolling is the pagination.
+- [Tabs](./tabs.md) - `pkg/tab` hosts several `screen.Screen` bodies behind a one-row strip, inside one host screen.
+- [TextView](./textview.md) - `pkg/textview` is a read-only viewer for a static document: a rendered README, a diff, `kubectl describe` output, an API response body.
+- [Toggle](./toggle.md) - `pkg/toggle` is a yes/no selector: two labeled buttons side by side in a bordered pane, with the question on the border.
+- [Tree](./tree.md) - `pkg/tree` is an expand/collapse view over any hierarchy, with search that highlights matches and a filter mode that hides non-matching subtrees while keeping their ancestors visible.

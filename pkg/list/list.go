@@ -98,7 +98,7 @@ type Options struct {
 	// ApplyRead; an item that matches spins, one that stops matching stops.
 	// The status is reported for every item, busy or not: it is the badge's
 	// label while busy, and what a dispatched operation compares against. See
-	// AGENTS.md rule 33 and docs/activity-guide.md.
+	// rule 33 and docs/activity-guide.md.
 	BusyWhen func(it KeyedItem) (status string, busy bool)
 
 	// Revision is optional: a value that moves when an operation on the item
@@ -506,7 +506,7 @@ func (m Model) Init() tea.Cmd { return nil }
 func (m Model) FocusToken() focus.Token { return m.token }
 
 // ActivatedMsg is emitted when the user opens the selected item with a
-// double click — the mouse spelling of enter (rule 14). Index and Item match
+// double click — the mouse spelling of enter (rule 16). Index and Item match
 // the selection at the moment of the second click.
 //
 // Token identifies which list sent it, so a screen holding several lists can
@@ -522,12 +522,12 @@ type ActivatedMsg struct {
 // from the keyboard while the filter isn't taking input, or this list's own
 // double-click activation.
 //
-// Rule 14 makes those the same verb, and routing them through one predicate
+// Rule 16 makes those the same verb, and routing them through one predicate
 // is what keeps them that way: a screen writes the open branch once and both
 // inputs reach it.
 //
-//	if s.menu.IsActivate(msg) {
-//	    return s, screen.Push(detailFor(s.menu.Cursor()))
+//	if s.list.IsActivate(msg) {
+//	    return s, screen.Push(detailFor(s.list.Cursor()))
 //	}
 func (m Model) IsActivate(msg tea.Msg) bool {
 	switch k := msg.(type) {

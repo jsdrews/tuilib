@@ -11,6 +11,14 @@ one of those, and use [Input](input.md) for a plain text field.
 
 ## Usage
 
+<!-- snippet-context
+type Screen struct {
+	snippetBase
+	t     theme.Theme
+	query filter.Model
+}
+-->
+
 ```go
 opts := t.Filter()
 opts.Title = "search"

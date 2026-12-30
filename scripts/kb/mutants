@@ -1,0 +1,91 @@
+#!/usr/bin/env bash
+# mutants: prove the bundle and docs checks can fail. Each mutant breaks one
+# thing in a temporary copy of the repo; the check it targets must fail with
+# the expected message (CAUGHT). A check that passes anyway is MISSED; one that
+# fails for another reason is WRONG; a pattern that no longer matches is STALE.
+#
+#   scripts/kb/mutants          run every mutant (task kb:mutants)
+#   scripts/kb/mutants <name>…  run the named ones
+#
+# The working tree is never edited.
+set -euo pipefail
+
+ROOT="$(git -C "$(dirname "$0")" rev-parse --show-toplevel)"
+cd "$ROOT"
+task kb:validate >/dev/null # fetches the pinned validator into .cache
+VALIDATOR="$(ls "$ROOT"/.cache/okf/*/validate.py | head -1)"
+
+check_cmd() {
+	case "$1" in
+	fresh) echo "uv run -q scripts/kb/generate.py --check" ;;
+	kb) echo "uv run -q scripts/kb/check.py" ;;
+	version) echo "uv run -q scripts/kb/check.py --version" ;;
+	validate) echo "uv run -q --with pyyaml python $VALIDATOR kb --strict" ;;
+	snippets) echo "go test -count=1 -run ^TestDocs$ ./internal/docsnippets" ;;
+	*) echo "unknown check $1" >&2; exit 2 ;;
+	esac
+}
+
+# name ~ file ~ perl substitution (must match) ~ check ~ expected output (ERE) ~ what it breaks
+MUTANTS=(
+	# The library changes and the docs don't.
+	'api-method-renamed~pkg/list/state.go~s/func \(m \*Model\) Restore\(/func (m *Model) RestoreState(/~snippets~has no field or method Restore~list.Restore renamed; every doc that restores a list is now wrong'
+	'api-arity-changed~pkg/remote/table.go~s/func NewTable\(opts table\.Options, s Shape\[table\.KeyedRow\]\)/func NewTable(opts table.Options, s Shape[table.KeyedRow], name string)/~snippets~not enough arguments in call to remote\.NewTable~remote.NewTable gains a parameter'
+	# The docs go wrong.
+	'doc-method-typo~.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md~s/(    s\.list\.)Restore\(st\)/$1Restor(st)/~snippets~04-rebuild[^:]*\.md:[0-9]+:.*Restor~a rule calls a method that does not exist'
+	'doc-wrong-type~docs/quickstart.md~s/s\.list = list\.New\(opts\)/s.list = table.New(opts)/~snippets~quickstart\.md:[0-9]+:.*cannot use table\.New~a guide assigns the wrong component type'
+	'doc-program-import~README.md~s/\n    "github\.com\/jsdrews\/tuilib\/pkg\/palette"//~snippets~README\.md:[0-9]+:.*undefined: palette~the README program loses an import'
+	'doc-package-typo~docs/guide/theming.md~s/s\.table = table\.New\(opts\)/s.table = tabel.New(opts)/~snippets~theming\.md:[0-9]+:.*undefined: tabel~a package name is misspelled'
+	# The checker's own context goes wrong; it must fail loudly, not go quiet.
+	'skeleton-broken~internal/docsnippets/testdata/skeleton.go~s/\tlist +list\.Model/\tlist lisst.Model/~snippets~undefined: lisst~a skeleton field type no longer resolves'
+	'context-typo~docs/components/filter.md~s/query filter\.Model/query filtr.Model/~snippets~undefined: filtr~a page snippet-context names a missing package'
+	# The bundle goes stale or wrong.
+	'kb-stale~CONTEXT.md~s/with no line, and the default\./with no line./~fresh~stale: kb/glossary~a source changes without task kb:generate'
+	'kb-rule-stale~.agents/rules/13-cap-streaming-buffers.md~s/\z/\nA new sentence.\n/~fresh~stale: kb/rules/rule-13~a rule changes without task kb:generate'
+	'kb-broken-link~kb/overview.md~s/\z/\nSee [nothing](\/rules\/nope.md).\n/~kb~broken link /rules/nope\.md~a concept links to a missing concept'
+	'kb-missing-package~kb/overview.md~s/\z/\nSee pkg\/tuitest.\n/~kb~names pkg/tuitest~a concept names a package that does not exist'
+	'kb-footnote~kb/overview.md~s/\z/\nA claim.[^nope]\n/~kb~footnote \[\^nope\] has no definition~a footnote has no definition'
+	'kb-reserved-frontmatter~kb/rules/index.md~s/\A/---\ntype: Index\n---\n\n/~kb~reserved file with frontmatter~an index.md gains frontmatter'
+	'kb-version~kb/index.md~s/x-tuilib-version: v[0-9.]+/x-tuilib-version: v0.0.1/~version~pins v0\.0\.1~source links pinned to an old tag'
+	'kb-invalid-yaml~kb/glossary/outlined.md~s/^title: Outlined$/title: [Outlined/m~validate~error~a concept frontmatter is not YAML'
+	'skill-section~skills/tuilib/SKILL.md~s/\*\*Using this bundle\*\*/**Using the bundle**/~kb~must send agents~the skill points at a section the bundle lacks'
+	'skill-directory~skills/tuilib/SKILL.md~s/`rules\/rule-4/`laws\/rule-4/~kb~cites laws/~the skill cites a directory the bundle lacks'
+)
+
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+rsync -a --exclude .venv-docs --exclude site --exclude .task --exclude .cache "$ROOT/" "$tmp/repo/"
+cd "$tmp/repo"
+
+wanted=" $* "
+
+# Every check must pass on the unbroken copy, or a "catch" means nothing.
+for c in fresh kb version validate snippets; do
+	if ! $(check_cmd $c) >"$tmp/log" 2>&1; then
+		echo "BASELINE $c fails on the unmodified repo:"; tail -20 "$tmp/log"; exit 1
+	fi
+done
+
+missed=0
+for m in "${MUTANTS[@]}"; do
+	IFS='~' read -r name file subst check expect what <<<"$m"
+	if [ $# -gt 0 ] && [[ "$wanted" != *" $name "* ]]; then continue; fi
+	cp "$file" "$tmp/orig"
+	perl -0pi -e "$subst" "$file"
+	if cmp -s "$file" "$tmp/orig"; then
+		echo "STALE  $name: pattern no longer matches $file — update the mutant"
+		missed=1
+		continue
+	fi
+	if $(check_cmd "$check") >"$tmp/log" 2>&1; then
+		echo "MISSED $name ($what): $check still passes"
+		missed=1
+	elif grep -Eq -- "$expect" "$tmp/log"; then
+		echo "CAUGHT $name ($what): $check"
+	else
+		echo "WRONG  $name ($what): $check failed without /$expect/:"; tail -8 "$tmp/log" | sed 's/^/         /'
+		missed=1
+	fi
+	cp "$tmp/orig" "$file"
+done
+exit $missed

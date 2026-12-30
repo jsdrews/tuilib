@@ -21,7 +21,7 @@ import (
 // was written. So the contract is asserted here, once, across both.
 //
 // See the "Don't test shared behaviour in one component's package"
-// anti-pattern in AGENTS.md.
+// anti-pattern in .agents/rules/anti-patterns.md.
 
 // markable is the behaviour both components promise. Each adapter drives the
 // real component through its real Update.

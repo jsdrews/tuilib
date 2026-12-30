@@ -15,6 +15,10 @@ vars:
   DEMO_PID: '.task/demoapi.pid'
   DEMO_LOG: '.task/demoapi.log'
   DEMO_BIN: '.task/demoapi'
+  # Official OKF validator, pinned so a run today and a run next year agree.
+  OKF_REPO: https://github.com/open-knowledge-format/open-knowledge-format
+  OKF_REF: dfef2d1572aba0f9a1b7d305f6cf02836b62cce1
+  OKF_CACHE: .cache/okf/{{.OKF_REF}}
 
 tasks:
   default:
@@ -63,6 +67,60 @@ tasks:
           echo
           go run ./internal/changelog/cmd/changelog notes
         fi
+
+  kb:generate:
+    desc: "Regenerate the knowledge bundle in kb/ from the repo (-- --ref vX.Y.Z to re-pin source links)"
+    cmds:
+      - uv run -q scripts/kb/generate.py {{.CLI_ARGS}}
+
+  kb:check:
+    desc: Check kb/ links, footnotes, frontmatter and that every package it names exists
+    cmds:
+      - uv run -q scripts/kb/check.py {{.CLI_ARGS}}
+
+  kb:validate:
+    desc: Run the official OKF v0.3 validator on kb/ (strict)
+    deps: [okf:validator]
+    cmds:
+      - uv run -q --with pyyaml python {{.OKF_CACHE}}/validate.py kb --strict
+
+  kb:ci:
+    desc: "What CI runs: kb/ is fresh, pinned to the newest tag, correct and conformant, and the docs' Go blocks type-check"
+    cmds:
+      - uv run -q scripts/kb/generate.py --check
+      - task: kb:check
+        vars: {CLI_ARGS: --version}
+      - task: kb:validate
+      - task: docs:snippets
+
+  kb:mutants:
+    desc: "Prove the kb and snippet checks can fail: break things in a temp copy, each must be caught (-- <name>… for some)"
+    cmds:
+      - scripts/kb/mutants {{.CLI_ARGS}}
+
+  docs:snippets:
+    desc: Type-check the Go blocks in docs/, .agents/, AGENTS.md and README.md against the current API
+    cmds:
+      - go test -count=1 ./internal/docsnippets
+
+  gh:ruleset:
+    desc: Apply .github/rulesets/main.json to GitHub (PRs into main need the kb check)
+    cmds:
+      - |
+        id=$(gh api repos/{owner}/{repo}/rulesets --jq '.[] | select(.name == "main") | .id')
+        if [ -n "$id" ]; then
+          gh api -X PUT repos/{owner}/{repo}/rulesets/$id --input .github/rulesets/main.json --jq '"updated ruleset \(.id)"'
+        else
+          gh api -X POST repos/{owner}/{repo}/rulesets --input .github/rulesets/main.json --jq '"created ruleset \(.id)"'
+        fi
+
+  okf:validator:
+    internal: true
+    cmds:
+      - mkdir -p {{.OKF_CACHE}}
+      - curl -fsSL {{.OKF_REPO}}/raw/{{.OKF_REF}}/skills/okf-generate/scripts/validate.py -o {{.OKF_CACHE}}/validate.py
+    status:
+      - test -f {{.OKF_CACHE}}/validate.py
 
   tidy:
     desc: go mod tidy

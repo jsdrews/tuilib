@@ -14,6 +14,14 @@ There's no sort: the order is the timeline.
 
 Bind it to a source with [`pkg/remote`](../guide/remote.md#binding-a-view-pkgremote):
 
+<!-- snippet-context
+type Screen struct {
+	snippetBase
+	t   theme.Theme
+	log *remote.Eventlog
+}
+-->
+
 ```go
 s.log = remote.NewEventlog(t.Eventlog(), remote.Seekable[eventlog.Item]{
     Page: s.page, // func(ctx, remote.Window) ([]eventlog.Item, total int, error)

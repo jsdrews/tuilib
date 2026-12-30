@@ -29,7 +29,7 @@ import (
 // each package is the point: the last time shared behaviour was written per
 // component and tested where it was written, five of them shipped broken
 // (see the "Don't test shared behaviour in one component's package"
-// anti-pattern in AGENTS.md).
+// anti-pattern in .agents/rules/anti-patterns.md).
 
 type sectioned interface {
 	Help() []key.Binding

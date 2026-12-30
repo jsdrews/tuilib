@@ -1,0 +1,53 @@
+# Anti-patterns
+
+- [Don't add a comment explaining what well-named code does](./don-t-add-a-comment-explaining-what.md) - Don't add a comment explaining what well-named code does.
+- [Don't animate a row by re-pushing the rows](./don-t-animate-a-row-by-re.md) - Don't animate a row by re-pushing the rows.
+- [Don't assume a one-cell border](./don-t-assume-a-one-cell-border.md) - Don't assume a one-cell border.
+- [Don't branch on `Marks()` vs. the cursor by hand](./don-t-branch-on-marks-vs-the.md) - Don't branch on `Marks()` vs.
+- [Don't build the indicator into the row cells](./don-t-build-the-indicator-into-the.md) - Don't build the indicator into the row cells.
+- [Don't call `SetLoading` or `SetCursor(0)` in a remote loop](./don-t-call-setloading-or-setcursor-0.md) - Don't call `SetLoading` or `SetCursor(0)` in a remote loop.
+- [Don't call `tea.ExecProcess` directly for subprocesses](./don-t-call-tea-execprocess-directly-for.md) - Don't call `tea.ExecProcess` directly for subprocesses.
+- [Don't compute a component's scroll window in two places](./don-t-compute-a-component-s-scroll.md) - Don't compute a component's scroll window in two places.
+- [Don't double-wrap a component in another `pane.Pane`](./don-t-double-wrap-a-component-in.md) - Don't double-wrap a component in another `pane.Pane`.
+- [Don't drop `Deliver`'s command, or fetch outside `Query.Ctx`](./don-t-drop-deliver-s-command-or.md) - Don't drop `Deliver`'s command, or fetch outside `Query.Ctx`.
+- [Don't emit a query per keystroke](./don-t-emit-a-query-per-keystroke.md) - Don't emit a query per keystroke.
+- [Don't feed `focus.Group` only the keys it cycles on](./don-t-feed-focus-group-only-the.md) - Don't feed `focus.Group` only the keys it cycles on.
+- [Don't forget the `OutputClosed` guard in `OnEnter`](./don-t-forget-the-outputclosed-guard-in.md) - Don't forget the `OutputClosed` guard in `OnEnter`.
+- [Don't give a row indicator an outcome glyph](./don-t-give-a-row-indicator-an.md) - Don't give a row indicator an outcome glyph.
+- [Don't give a windowed table content-auto column widths](./don-t-give-a-windowed-table-content.md) - Don't give a windowed table content-auto column widths.
+- [Don't hand-roll a focus index](./don-t-hand-roll-a-focus-index.md) - Don't hand-roll a focus index.
+- [Don't hand-roll the `io.Pipe` + goroutine + `bufio.Scanner` dance](./don-t-hand-roll-the-io-pipe.md) - Don't hand-roll the `io.Pipe` + goroutine + `bufio.Scanner` dance.
+- [Don't handle `q`, `t`, or esc-pop inside a screen](./don-t-handle-q-t-or-esc.md) - Don't handle `q`, `t`, or esc-pop inside a screen
+- [Don't hold a row indicator open past what the data says](./don-t-hold-a-row-indicator-open.md) - Don't hold a row indicator open past what the data says.
+- [Don't instantiate `textinput.New()` directly](./don-t-instantiate-textinput-new-directly.md) - Don't instantiate `textinput.New()` directly.
+- [Don't leave a streaming buffer uncapped](./don-t-leave-a-streaming-buffer-uncapped.md) - Don't leave a streaming buffer uncapped.
+- [Don't let a state-restoration setter look like a user action](./don-t-let-a-state-restoration-setter.md) - Don't let a state-restoration setter look like a user action.
+- [Don't let an event that ends a gesture report a position](./don-t-let-an-event-that-ends.md) - Don't let an event that ends a gesture report a position.
+- [Don't offer marking on anonymous rows](./don-t-offer-marking-on-anonymous-rows.md) - Don't offer marking on anonymous rows.
+- [Don't paginate by swapping `SetRows` per page](./don-t-paginate-by-swapping-setrows-per.md) - Don't paginate by swapping `SetRows` per page.
+- [Don't pick the wrong mode for a verb](./don-t-pick-the-wrong-mode-for.md) - Don't pick the wrong mode for a verb.
+- [Don't pre-wrap content for the pane](./don-t-pre-wrap-content-for-the.md) - Don't pre-wrap content for the pane.
+- [Don't reach for bubblezone or any marker-injection scheme](./don-t-reach-for-bubblezone-or-any.md) - Don't reach for bubblezone or any marker-injection scheme.
+- [Don't read a placeholder row as data](./don-t-read-a-placeholder-row-as.md) - Don't read a placeholder row as data.
+- [Don't render a label line above an input/toggle/list/filter](./don-t-render-a-label-line-above.md) - Don't render a label line above an input/toggle/list/filter.
+- [Don't roll your own alert modal](./don-t-roll-your-own-alert-modal.md) - Don't roll your own alert modal.
+- [Don't roll your own confirm modal](./don-t-roll-your-own-confirm-modal.md) - Don't roll your own confirm modal.
+- [Don't roll your own log viewer](./don-t-roll-your-own-log-viewer.md) - Don't roll your own log viewer.
+- [Don't roll your own tree viewer](./don-t-roll-your-own-tree-viewer.md) - Don't roll your own tree viewer.
+- [Don't route mouse events to the focused component only](./don-t-route-mouse-events-to-the.md) - Don't route mouse events to the focused component only.
+- [Don't schedule a library timer with `tea.Tick`](./don-t-schedule-a-library-timer-with.md) - Don't schedule a library timer with `tea.Tick`.
+- [Don't scrape filter completions from a remote table's rows](./don-t-scrape-filter-completions-from-a.md) - Don't scrape filter completions from a remote table's rows.
+- [Don't scroll a cursor-owning component by moving its viewport](./don-t-scroll-a-cursor-owning-component.md) - Don't scroll a cursor-owning component by moving its viewport.
+- [Don't set `Width`/`Height` on a component you're wrapping in `layout.Sized`](./don-t-set-width-height-on-a.md) - Don't set `Width`/`Height` on a component you're wrapping in `layout.Sized`.
+- [Don't set colors in `Options` literals](./don-t-set-colors-in-options-literals.md) - Don't set colors in `Options` literals.
+- [Don't skip state preservation in `SetTheme`](./don-t-skip-state-preservation-in-settheme.md) - Don't skip state preservation in `SetTheme`.
+- [Don't test shared behaviour in one component's package](./don-t-test-shared-behaviour-in-one.md) - Don't test shared behaviour in one component's package.
+- [Don't treat stderr as an error level](./don-t-treat-stderr-as-an-error.md) - Don't treat stderr as an error level.
+- [Don't use `bubbles/table` directly](./don-t-use-bubbles-table-directly.md) - Don't use `bubbles/table` directly.
+- [Don't use `pkg/logview` for static text](./don-t-use-pkg-logview-for-static.md) - Don't use `pkg/logview` for static text.
+- [Don't use the statusbar as a log](./don-t-use-the-statusbar-as-a.md) - Don't use the statusbar as a log.
+- [Don't validate a form outside the form](./don-t-validate-a-form-outside-the.md) - Don't validate a form outside the form.
+- [Don't wire breadcrumb + statusbar by hand when you can use `pkg/app`](./don-t-wire-breadcrumb-statusbar-by-hand.md) - Don't wire breadcrumb + statusbar by hand when you can use `pkg/app`.
+- [Don't write `m.h - 2` / `m.h - 5` math inside a screen's `Layout()`](./don-t-write-m-h-2-m.md) - Don't write `m.h - 2` / `m.h - 5` math inside a screen's `Layout()`.
+- [Don't write per-component reset codes](./don-t-write-per-component-reset-codes.md) - Don't write per-component reset codes.
+- [Force a colour profile in any test that asserts on styling](./force-a-colour-profile-in-any-test.md) - Force a colour profile in any test that asserts on styling.

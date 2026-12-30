@@ -1,0 +1,62 @@
+# Glossary
+
+- [Accented](./accented.md) - The surface of an unfilled body with a one-cell bar down its left edge, coloured when focused.
+- [Action group](./action-group.md) - The header an action is filed under in the action menu (`Action.Group`), such as read or write.
+- [Activity](./activity.md) - The indicator a row shows while work against that specific row is in progress — a spinner and a label drawn over the row, never written into it.
+- [Anchor](./anchor.md) - Where a view of Anchored data begins — its newest item, its oldest, or a given item.
+- [Anchored](./anchored.md) - Data reachable only by walking forwards or backwards from an anchor — the newest item, a time, or a given item — with no reliable total.
+- [Answered query](./answered-query.md) - The query the rows on screen are the source's answer to.
+- [Banded](./banded.md) - The surface of a fill under a header band that carries the title, where focus colours the band.
+- [Blurred selection](./blurred-selection.md) - How the selected row looks while its pane doesn't have focus: `SelectionDim` on a filled surface, so the brighter row says which pane the keys go to.
+- [Busy](./busy.md) - A key whose last observation says work is in progress on it.
+- [Claim](./claim.md) - The screen's statement that it has asked the server to work on a key which no observation has yet reported busy.
+- [Committed query](./committed-query.md) - The filter and sort the user last committed for a remote source to answer.
+- [Comparison](./comparison.md) - A scoped filter term that compares a column's value instead of searching it: `=`, `!=`, `>`, `>=`, `<`, `<=`, as in `year>=1950`.
+- [Confirm (a claim)](./confirm-a-claim.md) - An observation reports the claimed key busy; the claim is subsumed by real activity.
+- [Custom surface](./custom-surface.md) - A surface an app defines itself, as a struct literal, offered beside the built-ins and drawn by the same code.
+- [Divider](./divider.md) - The row the pane draws under a pinned header, as the surface describes it: a line on Outlined, possibly a tone step on a filled surface.
+- [Edge](./edge-remote-data-shapes.md) - Either end of a span, which either has more beyond it or does not.
+- [Edge](./edge-surfaces.md) - What a surface draws around its body inside its rect: glyphs, the background each glyph sits on (the fill or the parent), and the cells it takes on each side.
+- [Elevated](./elevated.md) - The surface of a fill with a drop shadow below and to the right.
+- [Event](./event.md) - An item with fields that sits in a timeline the user reads in order — a job event, a log document.
+- [Eventlog](./eventlog.md) - The component for Events and Lines read in order from Seekable or Anchored data: it holds a window or a span of items, each drawn as its lines, with a cursor on one item.
+- [Failed query](./failed-query.md) - A committed query whose fetch failed.
+- [Fallback](./fallback.md) - The surface a surface becomes when the terminal can't meet what it needs (colour depth, block glyphs), followed as a chain that always ends at Outlined.
+- [Field form](./field-form.md) - The surface a single-line component (input, filter, toggle) is drawn in, taking at most one row of edge above and below so it fits a three-row slot.
+- [Filled](./filled.md) - The surface of a solid fill whose half-block rows are its own edge, with no line, and the default.
+- [Follow](./follow.md) - Keeping the view pinned to the newest item of Growing data, fetching what arrives.
+- [Growing](./growing.md) - Data that gains items at its end while the user watches.
+- [Key](./key.md) - A row's stable identity across refreshes — a keyed item or row's key, or a tree node's path.
+- [Label](./label.md) - The word an active row shows beside its spinner.
+- [Line](./line.md) - Raw text read in order, with no fields the user works with.
+- [Lined surface](./lined-surface.md) - Outlined or a variant of it — a single ring of lines around an unfilled body.
+- [Loading](./loading.md) - A whole component having no data yet; its body is replaced.
+- [Margin](./margin.md) - The part of a surface's edge, on its right and bottom, that separates it from its neighbours.
+- [Mark](./mark.md) - The user's selection of rows.
+- [Menu](./menu.md) - A grouped, filterable list of things to open, such as an app's sections, drawn by `pkg/menu`.
+- [Observation](./observation.md) - One read of the data, taken as the whole truth about which keys are busy at that moment.
+- [Outlined](./outlined.md) - The surface of a line border around an unfilled body.
+- [Overlay form](./overlay-form.md) - The surface a modal (confirm, alert, the action menu, the help overlay) is drawn in: the same shape as its surface with its body filled in the `Overlay` tone, filled even when the surface itself isn't, so a modal always covers what is under it.
+- [Painted cell](./painted-cell.md) - A cell that draws a glyph or carries a background.
+- [Palette](./palette.md) - The colours an app is drawn in: the chrome colours, the `Background` and `Foreground` seeds, and any surface-role overrides.
+- [Probe](./probe.md) - A follow poll made while the user is not following: it learns how much is new without fetching it into view.
+- [Query history](./query-history.md) - The console's record of what happened to each committed query: answered (with how long it took), failed, or cancelled.
+- [Record](./record.md) - An item with fields that the user compares across items — a flow run, an application.
+- [Refusal](./refusal.md) - A source declining a request it understood but won't serve, such as an API answering a sort it can't do with a 400, marked by the fetch with `remote.Refused`.
+- [Resolved surface](./resolved-surface.md) - A surface paired with a palette's derived colours and the terminal's capabilities, after following its fallback chain.
+- [Retire (a claim)](./retire-a-claim.md) - An observation ends a claim without confirming it — because the key settled at a different value than it had when claimed, or because the claim ran out of uninformative observations to wait through.
+- [Retract (a claim)](./retract-a-claim.md) - The screen withdraws a claim itself, because the request was refused or observations have stopped arriving.
+- [Ring](./ring.md) - One cell's depth of edge, listed outermost first.
+- [Role](./role.md) - A named colour slot a surface refers to (`Screen`, `Card`, `Band`, `Shadow`, …), resolved against the palette when the theme builds a component.
+- [Scope](./scope.md) - The keys a component currently holds.
+- [Screen background](./screen-background.md) - The tone painted behind and between surfaces, so that a filled surface reads as raised against it.
+- [Seed](./seed.md) - A palette colour that surface roles are derived from: `Background` (which the screen is) and `Foreground` (which body text on a filled surface is).
+- [Seekable](./seekable.md) - Data whose item N can be fetched directly, with a total that is known or grows.
+- [Settled](./settled.md) - A key whose last observation says nothing is in progress on it.
+- [Span](./span.md) - The contiguous items a component holds of Anchored data, grown or trimmed at either edge.
+- [Staged sort](./staged-sort.md) - A sort the user has moved to but not yet committed.
+- [Stale](./stale.md) - Rows whose answered query differs from the committed query.
+- [Streamed](./streamed.md) - Data offered only as its tail and whatever arrives after it.
+- [Surface](./surface.md) - How a component's edge and body are drawn: whether it has a line, a fill, a header band or a shadow.
+- [Text row](./text-row.md) - The top or bottom row of a surface's edge that carries the pane's slots: the title, counters, hints and errors.
+- [Theme](./theme.md) - What components are built from: the current palette and surface together with the glyphs.

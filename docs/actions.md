@@ -6,7 +6,7 @@ and still proposed. `pkg/action`, `geom.AnchorIn`, `mouse.IsRightPress` /
 `runner.Go` / `runner` correlation tags, the app shell wiring
 (`Options.ActionsKey`, the overlay routing mode, right-click, the statusbar
 receipt) and the examples are all in. Marking and the menu are demonstrated in
-`examples/workbench` and summarised as AGENTS.md rule 32 — rules 30 and 31
+`examples/workbench` and summarised as rule 32 — rules 30 and 31
 below are still unwritten, so the marking rule took the next free number
 rather than one they had reserved.
 Decisions 6, 7, 15 and 19

@@ -195,6 +195,7 @@ no component carries mouse configuration.
 Match `mouse.Msg`, test your rect with `Hit`, and return the message untouched
 when it isn't yours:
 
+<!-- snippet: skip — a component's own Update, where m is the component -->
 ```go
 case mouse.Msg:
     if !m.rect.Hit(msg.X, msg.Y) {

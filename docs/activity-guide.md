@@ -350,14 +350,14 @@ The same methods, with the component's own row type:
 | Where the spinner draws | the `ActivityColumn` cell | a badge at the row's right edge | a badge at the row's right edge |
 
 ```go
-o := th.List()
-o.BusyWhen = func(it list.KeyedItem) (string, bool) {
+lo := th.List()
+lo.BusyWhen = func(it list.KeyedItem) (string, bool) {
     phase := it.Data.(argoApp).Phase
     return phase, phase == "Running"
 }
 
-o := th.Tree()
-o.BusyWhen = func(n tree.Node) (string, bool) {
+tr := th.Tree()
+tr.BusyWhen = func(n tree.Node) (string, bool) {
     app, ok := n.(appNode)   // your Node carries what the server reported
     return app.phase, ok && app.phase == "Running"
 }
@@ -401,6 +401,7 @@ New, with nothing to replace: `Options.Revision`, `ReadsFailing()`,
 
 A polled table with one Sync verb. Before:
 
+<!-- snippet: skip — the first API, since removed -->
 ```go
 o.ActivityColumn = "Sync"
 settled := activity.Settled("Synced", "OutOfSync")

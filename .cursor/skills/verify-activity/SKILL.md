@@ -87,7 +87,7 @@ server answers the later one from older state (still queued) and the earlier one
 from newer state (running). The earlier one lands first and confirms the claim.
 The later one lands last and replaces the row with the older state, so the row
 goes idle while the run is going. The Set orders polls by issue, which is all a
-client can know. AGENTS.md calls this "a replica that goes backwards — which no
+client can know. The anti-patterns call this "a replica that goes backwards — which no
 client repairs". With `settle=0` (status set inline) it can't happen, because
 every poll after the answer sees the run.
 
