@@ -2054,7 +2054,7 @@ func (m *Model) flushFocus() tea.Cmd {
 func (m Model) FocusToken() focus.Token { return m.token }
 
 // ActivatedMsg is emitted when the user opens the selected row with a double
-// click — the mouse spelling of enter (rule 14). Row is the index into the
+// click — the mouse spelling of enter (rule 16). Row is the index into the
 // post-filter visible set; Cells is that row's content.
 //
 // Token identifies which table sent it, so a screen holding several can tell
@@ -2068,7 +2068,7 @@ type ActivatedMsg struct {
 
 // IsActivate reports whether msg means "open this table's selection" — enter
 // from the keyboard while the filter isn't taking input, or this table's own
-// double-click activation. See list.Model.IsActivate; rule 14 makes the two
+// double-click activation. See list.Model.IsActivate; rule 16 makes the two
 // inputs one verb, and this predicate is what keeps them that way.
 func (m Model) IsActivate(msg tea.Msg) bool {
 	switch k := msg.(type) {

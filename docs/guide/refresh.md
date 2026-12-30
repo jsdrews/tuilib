@@ -149,9 +149,13 @@ One decision per verb: **who knows when the work ends?**
 | `activity.Held` | the request, or a job it returns, says when it ends | a `GET` that blocks until done; a job id polled to completion |
 
 ```go
-Do: func() tea.Cmd {
-    return s.table.DispatchEach(s.table.Selection(), "Running", activity.Observed, s.postSync)
-},
+action.Action{
+    Label: "Sync",
+    Multi: true,
+    Do: func() tea.Cmd {
+        return s.table.DispatchEach(s.table.Selection(), "Running", activity.Observed, s.postSync)
+    },
+}
 
 // postSync(op, key) returns a command that does the request and replies answeredMsg{op, err}.
 

@@ -60,6 +60,19 @@ a foreground for good outcomes.``
 
 ## Unreleased
 
+### Added
+
+- `kb/`, an [OKF](https://github.com/open-knowledge-format/open-knowledge-format) knowledge bundle for coding agents: glossary, rules, anti-patterns, packages (with the rules that name each one), examples and docs. It ships in the module, matching the version you build against: `$(go list -m -f '{{.Dir}}' github.com/jsdrews/tuilib)/kb/index.md`. `skills/tuilib/SKILL.md` is an agent skill for finding and reading it; see README § For agents.
+
+### Changed
+
+- `AGENTS.md` is a short pointer (about 370 words, from about 19,500): agents read only what a task needs from `kb/`. The rules and anti-patterns moved, unchanged and with the same numbers, to `.agents/rules/` (one file per rule), and its package notes and layout cheat sheet to `.agents/`. The docs site's "Library rules" page is gone; the guides cover the same ground for people, and the full rules are in `kb/rules/`.
+
+### Fixed
+
+- `CONTEXT.md` called Outlined the default surface; Filled has been the default since v0.46.0.
+- Docs examples that didn't compile against the API: README.md's program was missing the `pkg/palette` import, its `screen.Pop(s.list.Selected())` passed two values, and rule 16 in AGENTS.md (and the `list.Model.IsActivate` doc comment) called `IsActivate` and `Cursor` on `s.menu`, which reads as a `menu.Model`; it is `s.list`. The same comments cited rule 14 for what is rule 16.
+
 ## v0.49.0 - 2026-12-26
 
 ### Changed

@@ -13,6 +13,16 @@ shell.
 
 ## Hosting
 
+<!-- snippet-context
+type Screen struct {
+	snippetBase
+	t      theme.Theme
+	table  table.Model
+	menu   action.Menu
+	menuUp bool
+}
+-->
+
 ```go
 func (s *Screen) openMenu(at *mouse.Msg) {
     opts := s.t.Actions()
@@ -95,12 +105,15 @@ surface swap, so under the shell set `app.Options.ActionGroupStyle`, which is
 handed the current theme each time, instead of `GroupStyle`:
 
 ```go
-ActionGroupStyle: func(group string, t theme.Theme) lipgloss.Style {
-    if group == "write" {
-        return lipgloss.NewStyle().Bold(true).Foreground(t.Warning)
-    }
-    return t.Actions().HeaderStyle
-},
+app.Options{
+    // …
+    ActionGroupStyle: func(group string, t theme.Theme) lipgloss.Style {
+        if group == "write" {
+            return lipgloss.NewStyle().Bold(true).Foreground(t.Warning)
+        }
+        return t.Actions().HeaderStyle
+    },
+}
 ```
 
 `t.Warning` is the palette's warning colour; the app decides which group gets it.

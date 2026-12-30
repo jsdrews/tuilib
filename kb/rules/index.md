@@ -1,0 +1,38 @@
+# Library rules
+
+- [Rule 1: Default to `pkg/app` + `pkg/screen` + `pkg/layout`](./rule-1-default-to-pkg-app-pkg-screen-pkg.md) - Default to `pkg/app` + `pkg/screen` + `pkg/layout`
+- [Rule 2: Describe layout declaratively, not with `m.h - N` math](./rule-2-describe-layout-declaratively-not-with-m-h.md) - Describe layout declaratively, not with `m.h - N` math
+- [Rule 3: Always start from a `theme` builder](./rule-3-always-start-from-a-theme-builder.md) - Always start from a `theme` builder
+- [Rule 4: Rebuild themed components in `SetTheme(t)`, carrying state with `State` / `Restore`](./rule-4-rebuild-themed-components-in-settheme-t-carrying.md) - Rebuild themed components in `SetTheme(t)`, carrying state with `State` / `Restore`
+- [Rule 5: Gate global keys via `IsCapturingKeys()`](./rule-5-gate-global-keys-via-iscapturingkeys.md) - Gate global keys via `IsCapturingKeys()`
+- [Rule 6: Forward every `tea.Msg` to embedded components](./rule-6-forward-every-tea-msg-to-embedded-components.md) - Forward every `tea.Msg` to embedded components
+- [Rule 7: Pass data through the stack, not globals](./rule-7-pass-data-through-the-stack-not-globals.md) - Pass data through the stack, not globals
+- [Rule 8: Interaction should be menu-driven](./rule-8-interaction-should-be-menu-driven.md) - Interaction should be menu-driven
+- [Rule 9: Components own their pane](./rule-9-components-own-their-pane.md) - Components own their pane
+- [Rule 10: Components expose `Help() []key.Binding`](./rule-10-components-expose-help-key-binding.md) - Components expose `Help() []key.Binding`
+- [Rule 11: Run interactive subprocesses through `pkg/runner`](./rule-11-run-interactive-subprocesses-through-pkg-runner.md) - Run interactive subprocesses through `pkg/runner`
+- [Rule 12: Stream any other producer via a chained `tea.Cmd`](./rule-12-stream-any-other-producer-via-a-chained.md) - Stream any other producer via a chained `tea.Cmd`
+- [Rule 13: Cap streaming buffers](./rule-13-cap-streaming-buffers.md) - Cap streaming buffers
+- [Rule 14: Verbose output belongs in the console, not the statusbar](./rule-14-verbose-output-belongs-in-the-console-not.md) - Verbose output belongs in the console, not the statusbar
+- [Rule 15: Capture a subprocess with `runner.Capture`, hand it the terminal with `runner.Run`](./rule-15-capture-a-subprocess-with-runner-capture-hand.md) - Capture a subprocess with `runner.Capture`, hand it the terminal with `runner.Run`
+- [Rule 16: Enter means "open the focused selection."](./rule-16-enter-means-open-the-focused-selection.md) - Enter means "open the focused selection."
+- [Rule 17: Use `SetLoading(b bool) tea.Cmd` while data is in flight](./rule-17-use-setloading-b-bool-tea-cmd-while.md) - Use `SetLoading(b bool) tea.Cmd` while data is in flight
+- [Rule 18: Trust the pane to handle long lines](./rule-18-trust-the-pane-to-handle-long-lines.md) - Trust the pane to handle long lines
+- [Rule 19: Color cells in a table row with `ansi.CellColor`, not full lipgloss backgrounds](./rule-19-color-cells-in-a-table-row-with.md) - Color cells in a table row with `ansi.CellColor`, not full lipgloss backgrounds
+- [Rule 20: Send transient feedback through `app.Info` / `app.Error` / `app.ClearStatus`](./rule-20-send-transient-feedback-through-app-info-app.md) - Send transient feedback through `app.Info` / `app.Error` / `app.ClearStatus`
+- [Rule 21: For tabbed sub-screens, use `pkg/tab`](./rule-21-for-tabbed-sub-screens-use-pkg-tab.md) - For tabbed sub-screens, use `pkg/tab`
+- [Rule 22: For yes/no modals, use `pkg/confirm`](./rule-22-for-yes-no-modals-use-pkg-confirm.md) - For yes/no modals, use `pkg/confirm`
+- [Rule 23: For "stop and acknowledge" modals, use `pkg/alert`](./rule-23-for-stop-and-acknowledge-modals-use-pkg.md) - For "stop and acknowledge" modals, use `pkg/alert`
+- [Rule 24: For auto-refresh, use `pkg/poll` + keyed rows](./rule-24-for-auto-refresh-use-pkg-poll-keyed.md) - For auto-refresh, use `pkg/poll` + keyed rows
+- [Rule 25: Reserve arrows + hjkl for scroll, library-wide](./rule-25-reserve-arrows-hjkl-for-scroll-library-wide.md) - Reserve arrows + hjkl for scroll, library-wide
+- [Rule 26: Override component keybindings via `Options.Keys`](./rule-26-override-component-keybindings-via-options-keys.md) - Override component keybindings via `Options.Keys`
+- [Rule 27: Compose multi-component focus with `pkg/focus`, not an int](./rule-27-compose-multi-component-focus-with-pkg-focus.md) - Compose multi-component focus with `pkg/focus`, not an int
+- [Rule 28: Mouse support comes from rects, not from markers](./rule-28-mouse-support-comes-from-rects-not-from.md) - Mouse support comes from rects, not from markers
+- [Rule 29: Back a table with a remote source via `pkg/source`, and let scrolling be the pagination](./rule-29-back-a-table-with-a-remote-source.md) - Back a table with a remote source via `pkg/source`, and let scrolling be the pagination
+- [Rule 32: For multi-select, set `Options.Markable` and read `Selection()`](./rule-32-for-multi-select-set-options-markable-and.md) - For multi-select, set `Options.Markable` and read `Selection()`
+- [Rule 33: For per-row in-flight state, use `pkg/activity`](./rule-33-for-per-row-in-flight-state-use.md) - For per-row in-flight state, use `pkg/activity`
+- [Rule 34: Choose the component by the data's shape](./rule-34-choose-the-component-by-the-data-s.md) - Choose the component by the data's shape
+- [Rule 35: Let the theme choose the surface form](./rule-35-let-the-theme-choose-the-surface-form.md) - Let the theme choose the surface form
+- [Rule 36: For a set of places to go, use `pkg/menu`; file verbs with `Action.Group`](./rule-36-for-a-set-of-places-to-go.md) - For a set of places to go, use `pkg/menu`; file verbs with `Action.Group`
+- [Rule 37: Record every change a consumer can observe in `CHANGELOG.md`, in the same change](./rule-37-record-every-change-a-consumer-can-observe.md) - Record every change a consumer can observe in `CHANGELOG.md`, in the same change
+- [Rule 38: A form is one card; let it size and place itself](./rule-38-a-form-is-one-card-let-it.md) - A form is one card; let it size and place itself

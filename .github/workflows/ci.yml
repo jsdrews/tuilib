@@ -15,6 +15,11 @@
 # names its version. A push made with GITHUB_TOKEN triggers no workflow,
 # so that commit does not release itself.
 #
+# Every release also re-pins the knowledge bundle's source links (kb/) to
+# the new tag in that same commit, so the bundle in a consumer's module
+# cache links to the code it describes. The kb job fails a change that
+# leaves kb/ stale; same check locally: task kb:ci.
+#
 # When Unreleased is empty (docs, examples, internals), the commit message
 # decides instead, as before:
 #   - patch bump if it (which includes the PR title and, for default merge
@@ -52,20 +57,43 @@ jobs:
       - run: go test ./...
       - run: go test -tags integration ./internal/integration/...
 
+  kb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # the bundle must pin the newest release tag
+      - uses: actions/setup-go@v5
+        with:
+          # The bundle embeds go doc output; generate with the go.mod version.
+          go-version-file: go.mod
+      - uses: arduino/setup-task@v3.0.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: astral-sh/setup-uv@v10.4.2
+      - run: task kb:ci
+
   release:
-    needs: test
+    needs: [test, kb]
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     # Two pushes in quick succession would otherwise both read the same
     # latest tag and race to create the same next one.
     concurrency: release
+    permissions:
+      contents: write
+      statuses: write
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
       - uses: actions/setup-go@v5
         with:
-          go-version: '1.25'
+          go-version-file: go.mod
+      - uses: arduino/setup-task@v3.0.0
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: astral-sh/setup-uv@v10.4.2
       - name: Tag and release
         env:
           COMMIT_MSG: ${{ github.event.head_commit.message }}
@@ -96,9 +124,6 @@ jobs:
             NOTES=$(mktemp)
             $CHANGELOG notes > "$NOTES"
             $CHANGELOG release "$NEXT" "$(date -u +%Y-%m-%d)"
-            git add CHANGELOG.md
-            git commit -m "Release $NEXT [skip ci]"
-            git push origin HEAD:main
           else
             VERSION=${LATEST#v}
             MAJOR=${VERSION%%.*}
@@ -116,7 +141,26 @@ jobs:
             NEXT="v${MAJOR}.${MINOR}.${PATCH}"
           fi
           echo "Previous: ${LATEST:-<none>}  Bump: $BUMP  Next: $NEXT"
+          task kb:generate -- --ref "$NEXT"
+          git add CHANGELOG.md kb
+          COMMITTED=""
+          if ! git diff --cached --quiet; then
+            git commit -m "Release $NEXT [skip ci]"
+            COMMITTED=1
+          fi
           git tag -a "$NEXT" -m "Release $NEXT"
+          if [ -n "$COMMITTED" ]; then
+            # main requires the kb check (.github/rulesets/main.json) and GitHub
+            # Actions can't bypass a personal repo's ruleset, so the release
+            # commit earns it: check it, mark it on a side branch, fast-forward.
+            task kb:ci
+            STAGE="release-staging/$NEXT"
+            git push origin "HEAD:refs/heads/$STAGE"
+            gh api "repos/$GITHUB_REPOSITORY/statuses/$(git rev-parse HEAD)" \
+              -f state=success -f context=kb -f description="task kb:ci in the release job" >/dev/null
+            git push origin HEAD:main
+            git push origin --delete "$STAGE"
+          fi
           git push origin "$NEXT"
           # --notes-file is prepended to the generated notes, so the
           # changelog entries lead and the PR list and compare link follow.

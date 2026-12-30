@@ -1,0 +1,54 @@
+# Go packages
+
+- [demoapi](./demoapi.md) - Package demoapi is a fake API to build TUIs against: applications that can be listed, filtered, paged and sorted, and jobs that run against them and finish after real time has passed.
+- [demoapi/cmd/demoapi](./demoapi-cmd-demoapi.md) - Command demoapi runs the demo API on loopback.
+- [internal/changelog](./internal-changelog.md) - Package changelog reads and rotates CHANGELOG.md, the record a consumer upgrades from.
+- [internal/changelog/cmd/changelog](./internal-changelog-cmd-changelog.md) - Command changelog is the release job's interface to CHANGELOG.md.
+- [internal/cmdtest](./internal-cmdtest.md) - Package cmdtest runs tea commands in tests without waiting on timers.
+- [internal/componenttest](./internal-componenttest.md) - Go package github.com/jsdrews/tuilib/internal/componenttest.
+- [internal/docsnippets](./internal-docsnippets.md) - Go package github.com/jsdrews/tuilib/internal/docsnippets.
+- [internal/grouping](./internal-grouping.md) - Package grouping lays items out under group headers for the two menus that draw them, pkg/menu and pkg/action's Menu, so both follow one set of rules: - headers appear only when the items name two or more groups; - groups appear in the order first seen, header text as written; - items without a gro…
+- [internal/remoteview](./internal-remoteview.md) - Package remoteview is the machinery pkg/table and pkg/eventlog share for showing data that lives behind a slow remote source: which query the items on screen answer, whether that is still the one the user committed, what failed, what the border says about it, and — in Range — which items are reside…
+- [internal/tick](./internal-tick.md) - Package tick is the timer every tuilib component schedules through, and the seam tests use to stop waiting on real time.
+- [pkg/action](./pkg-action.md) - Package action is a screen's verbs: the named things a user can do to whatever is currently selected, declared as data rather than wired up as keypresses.
+- [pkg/activity](./pkg-activity.md) - Package activity is per-row in-flight state: the spinner and status label a table cell, list row or tree node shows while work against that specific row is running.
+- [pkg/alert](./pkg-alert.md) - Package alert provides a modal acknowledgement dialog component.
+- [pkg/ansi](./pkg-ansi.md) - Package ansi holds small, dependency-free ANSI helpers for the corners of the library where lipgloss's full \x1b[0m reset is the wrong tool — most notably cells inside a styled row (e.g.
+- [pkg/app](./pkg-app.md) - Package app is the standard TUI shell: a breadcrumb header, a flex body that renders the active screen's layout, and a statusbar footer.
+- [pkg/banner](./pkg-banner.md) - Package banner draws a title in large block letters with a drop shadow, its faces swept by a colour gradient — the heading of an intro or sign-in screen.
+- [pkg/breadcrumb](./pkg-breadcrumb.md) - Package breadcrumb renders a single-line breadcrumb trail like "Root › Modules › dev" for use as a TUI header bar.
+- [pkg/config](./pkg-config.md) - Package config carries the user-supplied YAML config that any tuilib component can consult: the starting palette and surface, block-glyph support, the double-click window.
+- [pkg/confirm](./pkg-confirm.md) - Package confirm provides a modal yes/no dialog component.
+- [pkg/eventlog](./pkg-eventlog.md) - Package eventlog shows Events and Lines read in order from a remote source too large to hold: an AWX job's events, an Elasticsearch index, a Prefect run's logs.
+- [pkg/filter](./pkg-filter.md) - Package filter provides a single-line textinput wrapped in a pane — the "press / to search, enter to commit, esc to clear" pattern every TUI eventually needs.
+- [pkg/focus](./pkg-focus.md) - Package focus owns "which component currently has the keyboard" for a screen with more than one interactive component.
+- [pkg/form](./pkg-form.md) - Package form is a form drawn as one card: each field a label over its value, a note under it saying what it is for, Submit and Cancel buttons, and a line of the keys that work.
+- [pkg/geom](./pkg-geom.md) - Package geom carries the geometry primitives shared by pkg/layout and the components it places.
+- [pkg/glyph](./pkg-glyph.md) - Package glyph collects the single-character marks tuilib components draw — row cursors, expand arrows, scrollbar thumbs, rules, sort indicators — into one vocabulary so a theme can set them once and every component agrees.
+- [pkg/help](./pkg-help.md) - Package help renders key-binding hints in two shapes: - Model — the one-line footer the app shell paints into the statusbar's left slot.
+- [pkg/input](./pkg-input.md) - Package input provides a single-line text input wrapped in a pane — a theme-styled, bordered text field with a title slot on the border.
+- [pkg/inspector](./pkg-inspector.md) - Package inspector provides a two-column label/value viewer for structured records — pod specs, REST responses, Prefect run details, any "show me the fields of this thing" surface.
+- [pkg/layout](./pkg-layout.md) - Package layout is a tiny declarative engine for composing Bubble Tea view strings.
+- [pkg/list](./pkg-list.md) - Package list provides a cursor-driven, optionally filterable list inside a bordered pane.
+- [pkg/logview](./pkg-logview.md) - Package logview is a streaming text viewer with incremental search and keyboard navigation, wrapped in a pane.
+- [pkg/menu](./pkg-menu.md) - Package menu is a grouped, filterable list of things to open: the sections of an app, the screens a home page leads to.
+- [pkg/metrics](./pkg-metrics.md) - Package metrics renders small inline summaries — status badges, ratios, progress bars, sparklines — sized to fit inside list rows, table cells, or inspector values without breaking outer SGR state.
+- [pkg/mouse](./pkg-mouse.md) - Package mouse carries the mouse event tuilib components actually handle, and the click-counting that turns raw presses into single and double clicks.
+- [pkg/output](./pkg-output.md) - Package output is the app-wide console: one ring buffer of everything the app has said, and a screen for reading it.
+- [pkg/palette](./pkg-palette.md) - Package palette holds the colours an app is drawn in, and the built-in palettes: Dark, Nord, Catppuccin, the base16 schemes and the rest.
+- [pkg/pane](./pkg-pane.md) - Package pane provides a bordered, titled, scrollable region for Bubble Tea TUIs.
+- [pkg/poll](./pkg-poll.md) - Package poll is a thin interval-driven ticker for screens that need to auto-refresh remote state — k8s deployment status, Prefect runs, REST endpoints — without re-implementing the same tea.Tick + generation- counter dance every time.
+- [pkg/query](./pkg-query.md) - Package query parses the filter grammar shared by tuilib's filterable components — the "bare substring / key:value column scope / ~regex" syntax pkg/table exposes in its filter bar.
+- [pkg/remote](./pkg-remote.md) - Package remote binds a component to a remote source, so a screen supplies only what varies between APIs — the fetch — and nothing of the routing between them.
+- [pkg/resume](./pkg-resume.md) - Package resume keeps a line stream resumable when its source can only be asked for "lines since time T", and T is coarser than the lines.
+- [pkg/runner](./pkg-runner.md) - Package runner runs work from inside a Bubble Tea program, in three shapes that differ in what happens to the terminal and to the output.
+- [pkg/screen](./pkg-screen.md) - Package screen defines a richer navigation model for pkg/app.
+- [pkg/source](./pkg-source.md) - Package source coordinates a windowed view over a paged remote source — the bookkeeping between "the user scrolled here" and "ask the server for that range", without ever doing the I/O itself.
+- [pkg/statusbar](./pkg-statusbar.md) - Package statusbar renders a one-line status strip with left/center/right slots, modeled on pug's footer.
+- [pkg/surface](./pkg-surface.md) - Package surface describes how a component's edge and body are drawn — a line border, a filled card, a header band, a drop shadow — as data, and derives the colours that data needs from a palette.
+- [pkg/tab](./pkg-tab.md) - Package tab provides a tabbed container that hosts multiple screen.Screen bodies inside one parent screen.
+- [pkg/table](./pkg-table.md) - Package table provides a cursor-driven, optionally filterable tabular view inside a bordered pane.
+- [pkg/textview](./pkg-textview.md) - Package textview is a read-only viewer for static text content, wrapped in a pane.
+- [pkg/theme](./pkg-theme.md) - Package theme collapses every color used by more than one tuilib component into a single struct.
+- [pkg/toggle](./pkg-toggle.md) - Package toggle provides a yes/no (boolean) selector wrapped in a pane — two labelled buttons rendered side-by-side with the active side highlighted, inside a bordered titled box.
+- [pkg/tree](./pkg-tree.md) - Package tree provides a searchable, expand/collapse hierarchical view inside a bordered pane.

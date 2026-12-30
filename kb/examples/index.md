@@ -1,0 +1,23 @@
+# Example programs
+
+- [examples/appearance](./appearance.md) - Package appearance is the look showcase: palettes, surfaces, glyphs and the components whose subject is how they are drawn, so a change that breaks an older look shows up where you can see it.
+- [examples/appearance/form](./appearance-form.md) - Package form is the pkg/form showcase: a two-step sign-up wizard holding every field kind on one card.
+- [examples/appearance/layouts](./appearance-layouts.md) - Package layouts demonstrates that pkg/layout can describe arbitrary compositions without the caller doing "m.h-2" math.
+- [examples/appearance/look](./appearance-look.md) - Package look is the live look picker: moving a cursor redraws the whole app in that palette (app.SetPalette) or that surface (app.SetSurface) — line border, filled card, header band, drop shadow — and the glyph picker swaps the marks this screen draws with.
+- [examples/appearance/pane](./appearance-pane.md) - Package pane demonstrates pane border styles, title positions, and slot-bracket variants in a single screen.
+- [examples/appearance/textview](./appearance-textview.md) - Package textview demonstrates pkg/textview: a read-only viewer for static text content with search, wrap toggle, and vim-style navigation.
+- [examples/launcher](./launcher.md) - Launcher: the single entry point for tuilib's examples.
+- [examples/liveops](./liveops.md) - Package liveops is the live-data showcase: everything that changes while you watch, on one screen, so a change that breaks an older feature shows up where you can see it.
+- [examples/navigation](./navigation.md) - Package navigation is the navigation showcase: how an app moves between screens, from one home, so a change that breaks an older feature shows up where you can see it.
+- [examples/navigation/drilldown](./navigation-drilldown.md) - Package drilldown demonstrates a master-detail screen with async fetches at both levels, plus a third level via push: - The cities list (left) loads on Init via tea.Tick.
+- [examples/navigation/prescreen](./navigation-prescreen.md) - Package prescreen demonstrates pushing a screen in front of another one on first activation, and taking a result back when it pops — the shape behind "log in before you can use this", "pick a workspace first", or "re-authenticate, that token expired".
+- [examples/navigation/stack](./navigation-stack.md) - Package stack demonstrates a screen stack: how screens are pushed and popped, how data flows between them, and how a screen replaces itself.
+- [examples/navigation/tabs](./navigation-tabs.md) - Package tabs demonstrates pkg/tab as the layout primitive of a host screen.
+- [examples/processes](./processes.md) - Package processes is the subprocess showcase: running commands, streaming their output, handing the terminal over, and the app-wide console that keeps everything said — on one screen, so a change that breaks an older feature shows up where you can see it.
+- [examples/quickstart](./quickstart.md) - Command quickstart is the program the documentation's quick start builds: a filterable list of cities that opens a detail screen for the one you pick, running under the app shell.
+- [examples/remotedata](./remotedata.md) - Package remotedata is the remote-data showcase: data too large for one request, one tab per shape (rule 34), each read from demoapi over HTTP the way the real API is read.
+- [examples/remotedata/anchored](./remotedata-anchored.md) - Package anchored demonstrates pkg/eventlog over Anchored data: a log index read the way Elasticsearch (behind ECK) is read past its first 10,000 hits — with searchafter, over HTTP, against demoapi's POST /logs-app/search.
+- [examples/remotedata/events](./remotedata-events.md) - Package events demonstrates pkg/eventlog over Seekable, Growing data: an AWX job's events, read over HTTP from demoapi's AWX-shaped endpoints (/api/v2/jobs/{id}/jobevents/).
+- [examples/remotedata/podlogs](./remotedata-podlogs.md) - Package podlogs demonstrates Streamed data: a pod's log, read the way the Kubernetes API offers it — a tail, then a follow, and nothing else.
+- [examples/remotedata/records](./remotedata-records.md) - Package records demonstrates a table over a real paged HTTP API, bound with pkg/remote: the screen writes the HTTP call and nothing else.
+- [examples/workbench](./workbench.md) - Package workbench is the local-data showcase: every row component on one screen, cooperating, so a change that breaks an older feature shows up where you can see it.

@@ -1,0 +1,260 @@
+# Authored layer of the bundle in kb/. generate.py reads this file.
+#
+# Each concept: id (bundle path without .md), type, title, description, tags,
+# body (hand-written framing; keep it short and link generously), and embed
+# (verbatim sections lifted from the repo, with links rewritten). Prose here
+# must be checkable against the cited sources: don't add a claim you can't
+# point at. `module` names a go.mod requirement; its version is filled into
+# `{version}` and x-okfgen-version, so a dependency bump can't leave a stub stale.
+
+bundle:
+  title: tuilib knowledge bundle
+  description: >-
+    Vocabulary, rules, anti-patterns, packages, examples and docs for tuilib, a Go
+    library for terminal UIs built on Bubble Tea. Use it to answer how-do-I and why
+    questions while building an app with tuilib or working on tuilib itself.
+
+author_actor: pi/claude-opus-5-5
+
+externals_by_module:
+  github.com/charmbracelet/bubbletea: external/bubbletea.md
+  github.com/charmbracelet/bubbles: external/bubbles.md
+  github.com/charmbracelet/lipgloss: external/lipgloss.md
+  github.com/charmbracelet/x/ansi: external/charmbracelet-x-ansi.md
+  github.com/muesli/termenv: external/termenv.md
+  github.com/lucasb-eyer/go-colorful: external/go-colorful.md
+
+# docs/components/<page>.md pages that document packages other than pkg/<page>.
+component_docs:
+  bars: [pkg/breadcrumb, pkg/statusbar]
+  tabs: [pkg/tab]
+  action-menu: [pkg/action]
+
+dirs:
+  "":
+    intro: |
+      This bundle describes [tuilib](./overview.md), the Go component library for
+      terminal UIs, built on [Bubble Tea](./external/bubbletea.md). It is generated
+      from the tuilib repo (`.agents/`, CONTEXT.md, `docs/`, Go doc comments and
+      `examples/`) and ships in the Go module, so each tuilib version carries its own
+      edition.
+
+      ## Using this bundle
+
+      **Read the edition that matches the code.** In a project that requires tuilib,
+      that is `$(go list -m -f '{{.Dir}}' github.com/jsdrews/tuilib)/kb`. If you
+      reached this copy some other way (a knowledge aggregate, a clone of `main`),
+      compare `x-tuilib-version` above with the tuilib version in the project's
+      `go.mod`, and switch to the module's copy if they differ.
+
+      **Before writing code**, read, in this order and nothing more:
+
+      1. The [rules](./rules/index.md) and [anti-patterns](./anti-patterns/index.md)
+         indexes (about 1,600 words together). Open a rule when its line touches
+         the task.
+      2. The page for each package you will use, under [packages](./packages/index.md).
+         Its **Guidance** section links the component guide and every rule and
+         anti-pattern that names the package; its **Exported API** is the real
+         signature list.
+      3. The closest [example program](./examples/index.md), then its source.
+
+      **Find things by grep, not by reading indexes.** Frontmatter is one line per
+      field:
+
+      ```sh
+      grep -rl '^type: Anti-pattern' .
+      grep -rli '^description:.*settheme' .
+      grep -rl 'pkg/table' rules anti-patterns
+      ```
+
+      **Read large pages by section.** A few docs pages run to thousands of words
+      (`docs/activity.md`, `docs/actions.md`); list their headings with
+      `grep -n '^#'` and read the section you need.
+
+      **Trust.** No concept is human-`verified`. When a concept and the code
+      disagree, the code is right; say which concept was wrong. Pages with
+      `status: draft` are design proposals, not current behaviour.
+
+      **Corrections** go to the tuilib sources named above, never to `kb/`, which is
+      regenerated from them.
+
+      Source links point at the tag in `x-tuilib-version`. On that tag the bundle
+      matches the code exactly; on `main` it can be ahead of the tag it links to.
+      **Extracted** concepts (`generated.by: okfgen/0.2`) are lifted verbatim from
+      the repo; **authored** ones (`generated.by: pi/claude-opus-5-5`) are short
+      framing prose with cited excerpts. Projects tuilib depends on are under
+      `external/` as reference stubs.
+  glossary:
+    title: Glossary
+    description: The library's vocabulary (CONTEXT.md), one term per concept.
+  rules:
+    title: Library rules
+    description: The numbered rules (.agents/rules/), verbatim.
+  anti-patterns:
+    title: Anti-patterns
+    description: The "don't" list (.agents/rules/anti-patterns.md).
+  packages:
+    title: Go packages
+    description: Every package, with its doc comment, imports, importers, the rules that name it, and its API.
+  examples:
+    title: Example programs
+    description: The runnable programs under examples/.
+  notes:
+    title: Agent notes
+    description: Where each part of the library is documented, and the layout cheat sheet (.agents/).
+  docs:
+    title: Documentation
+    description: Guides, component pages, reference, design documents and the changelog, verbatim.
+  external:
+    title: External projects
+    description: Reference stubs for third-party projects tuilib depends on.
+    intro: >-
+      These concepts describe projects this bundle does not own. Each says what the
+      project is, which version tuilib pins, and how tuilib uses it, and points
+      upstream for everything else. If an upstream project ever publishes its own
+      bundle, the stub here should be marked `status: deprecated` with
+      `superseded_by` pointing at the upstream concept.
+
+concepts:
+
+- id: overview
+  type: Project
+  title: tuilib
+  description: A Go library for building terminal UIs over remote systems — themed components, a screen stack, and an app shell that owns the chrome around them — built on Bubble Tea.
+  tags: [tuilib, overview, architecture]
+  resource: https://github.com/jsdrews/tuilib
+  body: |
+    tuilib is built on [Bubble Tea](/external/bubbletea.md): every component is a synchronous
+    Bubble Tea-style model, and the [app shell](/packages/pkg-app.md) is the
+    `tea.Model` handed to `tea.NewProgram`. It styles with [Lip Gloss](/external/lipgloss.md)
+    and reuses a few [Bubbles](/external/bubbles.md) pieces (key bindings, text input,
+    spinner, viewport).
+
+    The layers are in [architecture](/docs/architecture.md). The vocabulary is in the
+    [glossary](/glossary/index.md), and the conventions every app should follow are the
+    [rules](/rules/index.md) and [anti-patterns](/anti-patterns/index.md).
+    Packages are listed under [packages](/packages/index.md); start with
+    [pkg/app](/packages/pkg-app.md), [pkg/screen](/packages/pkg-screen.md)
+    and [pkg/layout](/packages/pkg-layout.md)
+    ([rule 1](/rules/rule-1-default-to-pkg-app-pkg-screen-pkg.md)). The guides start
+    at the [docs home](/docs/home.md) and the [quickstart](/docs/quickstart.md);
+    the [changelog](/docs/changelog.md) records every consumer-visible change
+    ([rule 37](/rules/rule-37-record-every-change-a-consumer-can-observe.md)).
+
+    Rules 30 and 31 have no page: they are reserved by the
+    [actions design doc](/docs/actions.md) for `pkg/action` and the reserved-key table
+    ([rule 32](/rules/rule-32-for-multi-select-set-options-markable-and.md)).
+  embed:
+    - {repo: tuilib, file: docs/architecture.md, heading: "## How messages flow", as: How messages flow}
+    - {repo: tuilib, file: docs/architecture.md, heading: "## Package map", as: Package map}
+
+# ============================================================ external
+
+- id: external/bubbletea
+  type: External Project
+  title: Bubble Tea
+  description: Charm's Go framework for terminal applications based on The Elm Architecture; tuilib's foundation.
+  tags: [external, go, tui, charmbracelet]
+  resource: https://github.com/charmbracelet/bubbletea
+  module: github.com/charmbracelet/bubbletea
+  extra: {x-okfgen-ownership: external}
+  sources:
+    - {id: bubbletea-repo, resource: https://github.com/charmbracelet/bubbletea, title: charmbracelet/bubbletea}
+    - {id: bubbletea-pkg, resource: "https://pkg.go.dev/github.com/charmbracelet/bubbletea@{version}", title: "bubbletea {version} API reference"}
+  body: |
+    Not owned by this bundle. Upstream: [charmbracelet/bubbletea](https://github.com/charmbracelet/bubbletea).[^bubbletea-repo]
+    tuilib pins `github.com/charmbracelet/bubbletea {version}` in `go.mod`.
+
+    A Bubble Tea program is a model with `Init`, `Update(msg)` and `View`: messages
+    (`tea.Msg`) go in, `Update` returns the new model and an optional command (`tea.Cmd`) whose
+    result arrives later as another message, and `View` renders a string. See the
+    [API reference](https://pkg.go.dev/github.com/charmbracelet/bubbletea@{version}).[^bubbletea-pkg]
+
+    **How tuilib uses it.** [pkg/app](/packages/pkg-app.md) returns the `tea.Model`
+    handed to `tea.NewProgram`, and routes every message to screens and components
+    ([overview § How messages flow](/overview.md)). Components never spawn goroutines
+    that touch a model; long work runs in a `tea.Cmd`
+    ([rule 12](/rules/rule-12-stream-any-other-producer-via-a-chained.md)). The shell
+    turns `tea.MouseMsg` into [pkg/mouse](/packages/pkg-mouse.md) messages. tuilib rules
+    steer apps away from some raw Bubble Tea calls: don't call `tea.ExecProcess` directly
+    ([anti-pattern](/anti-patterns/don-t-call-tea-execprocess-directly-for.md)), and don't
+    schedule library timers with `tea.Tick`
+    ([anti-pattern](/anti-patterns/don-t-schedule-a-library-timer-with.md)).
+
+    [^bubbletea-repo]: charmbracelet/bubbletea
+    [^bubbletea-pkg]: bubbletea {version} API reference
+
+- id: external/bubbles
+  type: External Project
+  title: Bubbles
+  description: Charm's library of ready-made Bubble Tea components (text input, viewport, spinner, key bindings, table, …).
+  tags: [external, go, tui, charmbracelet]
+  resource: https://github.com/charmbracelet/bubbles
+  module: github.com/charmbracelet/bubbles
+  extra: {x-okfgen-ownership: external}
+  body: |
+    Not owned by this bundle. Upstream: [charmbracelet/bubbles](https://github.com/charmbracelet/bubbles).
+    tuilib pins {version}. It uses `bubbles/key` for every component's bindings
+    ([rule 10](/rules/rule-10-components-expose-help-key-binding.md)) and wraps
+    `textinput`, `spinner`, `viewport` and `textarea` inside its own components. It tells apps
+    not to use some Bubbles components directly:
+    [don't use bubbles/table](/anti-patterns/don-t-use-bubbles-table-directly.md),
+    [don't instantiate textinput.New](/anti-patterns/don-t-instantiate-textinput-new-directly.md).
+
+- id: external/lipgloss
+  type: External Project
+  title: Lip Gloss
+  description: Charm's style, colour and layout-string library for terminal rendering.
+  tags: [external, go, tui, charmbracelet]
+  resource: https://github.com/charmbracelet/lipgloss
+  module: github.com/charmbracelet/lipgloss
+  extra: {x-okfgen-ownership: external}
+  body: |
+    Not owned by this bundle. Upstream: [charmbracelet/lipgloss](https://github.com/charmbracelet/lipgloss).
+    tuilib pins {version}. Components accept `lipgloss.Style` values, but apps should
+    get them from [theme builders](/rules/rule-3-always-start-from-a-theme-builder.md)
+    rather than literals ([anti-pattern](/anti-patterns/don-t-set-colors-in-options-literals.md)).
+    Its full reset escape is the wrong tool inside a styled table row, which is why
+    [pkg/ansi](/packages/pkg-ansi.md) exists.
+
+- id: external/charmbracelet-x-ansi
+  type: External Project
+  title: charmbracelet/x/ansi
+  description: Charm's ANSI-aware string utilities (cutting, stripping and measuring text with escape sequences).
+  tags: [external, go, ansi, charmbracelet]
+  resource: https://github.com/charmbracelet/x/tree/main/ansi
+  module: github.com/charmbracelet/x/ansi
+  extra: {x-okfgen-ownership: external}
+  body: |
+    Not owned by this bundle. Upstream: [charmbracelet/x](https://github.com/charmbracelet/x).
+    tuilib pins `github.com/charmbracelet/x/ansi {version}`. [pkg/table](/packages/pkg-table.md)
+    and [pkg/pane](/packages/pkg-pane.md) truncate coloured text with `ansi.Cut`
+    ([rule 18](/rules/rule-18-trust-the-pane-to-handle-long-lines.md),
+    [rule 19](/rules/rule-19-color-cells-in-a-table-row-with.md)).
+
+- id: external/termenv
+  type: External Project
+  title: termenv
+  description: Terminal capability and colour-profile detection for Go.
+  tags: [external, go, terminal]
+  resource: https://github.com/muesli/termenv
+  module: github.com/muesli/termenv
+  extra: {x-okfgen-ownership: external}
+  body: |
+    Not owned by this bundle. Upstream: [muesli/termenv](https://github.com/muesli/termenv).
+    tuilib pins {version}. Its test guidance is to force a colour profile in any test
+    that asserts on styling ([anti-pattern](/anti-patterns/force-a-colour-profile-in-any-test.md)).
+
+- id: external/go-colorful
+  type: External Project
+  title: go-colorful
+  description: A Go library for colour spaces and colour arithmetic.
+  tags: [external, go, color]
+  resource: https://github.com/lucasb-eyer/go-colorful
+  module: github.com/lucasb-eyer/go-colorful
+  extra: {x-okfgen-ownership: external}
+  body: |
+    Not owned by this bundle. Upstream: [lucasb-eyer/go-colorful](https://github.com/lucasb-eyer/go-colorful).
+    tuilib pins {version}. Surface roles are derived from a palette's two
+    [seeds](/glossary/seed.md) ([pkg/palette](/packages/pkg-palette.md),
+    [surfaces spec](/docs/surfaces.md)).

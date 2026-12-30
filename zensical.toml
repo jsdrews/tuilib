@@ -51,7 +51,6 @@ nav = [
     { "Packages" = "reference/packages.md" },
     { "Default key bindings" = "reference/keys.md" },
     { "Theme tokens" = "reference/theme.md" },
-    { "Library rules" = "reference/rules.md" },
   ] },
   { "Examples" = "examples.md" },
   { "Design notes" = [

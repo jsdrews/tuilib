@@ -36,6 +36,9 @@ usability/
 # .idea/
 # .vscode/
 
+# Pinned OKF tooling (task okf:validator)
+/.cache/
+
 # Zensical output and its local virtualenv
 /site/
 /.venv-docs/

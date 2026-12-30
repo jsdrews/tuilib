@@ -160,14 +160,14 @@ How a component's edge and body are drawn: whether it has a line, a fill, a head
 _Avoid_: theme (a palette plus chrome), style (a lipgloss.Style), skin, card style
 
 **Outlined**:
-The surface of a line border around an unfilled body, and the default. It draws byte for byte what tuilib drew before surfaces existed.
+The surface of a line border around an unfilled body. It draws byte for byte what tuilib drew before surfaces existed.
 
 **Lined surface**:
 Outlined or a variant of it — a single ring of lines around an unfilled body. A pane draws a lined surface as the line border it always drew, which is what keeps Outlined byte-identical.
 _Avoid_: outlined, when a rounded or thick variant is also meant
 
 **Filled**:
-The surface of a solid fill whose half-block rows are its own edge, with no line.
+The surface of a solid fill whose half-block rows are its own edge, with no line, and the default.
 
 **Banded**:
 The surface of a fill under a header band that carries the title, where focus colours the band.
