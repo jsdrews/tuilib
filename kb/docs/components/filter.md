@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Filter
 description: '`pkg/filter` is a single-line text field with the "press `/` to search, `enter` to commit, `esc` to clear" behavior.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/filter.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/filter.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T21:08:44Z'
 sources:
 - id: tuilib-docs-components-filter-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/filter.md
-  title: 'tuilib: docs/components/filter.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/filter.md
+  title: 'tuilib: docs/components/filter.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/filter.md
 ---
 

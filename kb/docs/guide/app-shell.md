@@ -2,7 +2,7 @@
 type: Documentation Page
 title: The app shell
 description: '`pkg/app` is the standard frame for a tuilib program: a breadcrumb on top, the active screen''s layout in the middle, a statusbar at the bottom, and every app-wide behavior around them.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/app-shell.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/app-shell.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-app-shell-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/app-shell.md
-  title: 'tuilib: docs/guide/app-shell.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/app-shell.md
+  title: 'tuilib: docs/guide/app-shell.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/app-shell.md
 ---
 

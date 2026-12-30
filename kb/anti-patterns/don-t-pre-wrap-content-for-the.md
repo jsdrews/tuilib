@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-anti-patterns-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md
-  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md
+  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.50.0'
 ---
 
 # Don't pre-wrap content for the pane
@@ -22,4 +22,4 @@ offers horizontal scroll. Pre-wrapping with `wordwrap.WrapString` or
 manual `\n` insertion just makes content harder to read at narrow
 widths. Pre-wrap only when the content is genuinely paragraph prose.
 
-From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md).
+From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md).

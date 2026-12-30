@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/alert
 description: Package alert provides a modal acknowledgement dialog component.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/alert
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/alert
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-alert-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/alert
-  title: github.com/jsdrews/tuilib/pkg/alert source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/alert
+  title: github.com/jsdrews/tuilib/pkg/alert source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/alert
 ---
 
@@ -94,4 +94,4 @@ type Model struct{ ... }
 type Options struct{ ... }
 ```
 
-Source: [pkg/alert](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/alert) at v0.49.0.
+Source: [pkg/alert](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/alert) at v0.50.0.

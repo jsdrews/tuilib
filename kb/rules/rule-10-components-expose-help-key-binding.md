@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-10-components-expose-help-key-binding-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/10-components-expose-help-key-binding.md
-  title: 'tuilib: .agents/rules/10-components-expose-help-key-binding.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/10-components-expose-help-key-binding.md
+  title: 'tuilib: .agents/rules/10-components-expose-help-key-binding.md @ v0.50.0'
 ---
 
 # Rule 10: Components expose `Help() []key.Binding`
@@ -82,4 +82,4 @@ cycle. It is a leaf below `help`, not an oversight — its two bindings
 reach the overlay through whichever component embeds it, each of
 which groups them under `Filter` or `Search` itself.
 
-From [.agents/rules/10-components-expose-help-key-binding.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/10-components-expose-help-key-binding.md).
+From [.agents/rules/10-components-expose-help-key-binding.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/10-components-expose-help-key-binding.md).

@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/source
 description: Package source coordinates a windowed view over a paged remote source — the bookkeeping between "the user scrolled here" and "ask the server for that range", without ever doing the I/O itself.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/source
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/source
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-source-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/source
-  title: github.com/jsdrews/tuilib/pkg/source source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/source
+  title: github.com/jsdrews/tuilib/pkg/source source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/source
 ---
 
@@ -122,4 +122,4 @@ type QueryRecoveredMsg struct{ ... }
 type RequestMsg struct{ ... }
 ```
 
-Source: [pkg/source](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/source) at v0.49.0.
+Source: [pkg/source](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/source) at v0.50.0.

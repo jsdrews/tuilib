@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Help and key hints
 description: 'The shell shows key hints in two places:'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/help.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/help.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-help-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/help.md
-  title: 'tuilib: docs/guide/help.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/help.md
+  title: 'tuilib: docs/guide/help.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/help.md
 ---
 

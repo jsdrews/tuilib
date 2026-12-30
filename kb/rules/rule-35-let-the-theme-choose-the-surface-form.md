@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-35-let-the-theme-choose-the-surface-form-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/35-let-the-theme-choose-the-surface-form.md
-  title: 'tuilib: .agents/rules/35-let-the-theme-choose-the-surface-form.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/35-let-the-theme-choose-the-surface-form.md
+  title: 'tuilib: .agents/rules/35-let-the-theme-choose-the-surface-form.md @ v0.50.0'
 ---
 
 # Rule 35: Let the theme choose the surface form
@@ -64,4 +64,4 @@ way an app that names no surface is (regenerate with `-run Filled
 Outlined too (`theme.Compose(p, surface.Outlined, caps)`) rather than
 leaning on the default. See `docs/surfaces.md`.
 
-From [.agents/rules/35-let-the-theme-choose-the-surface-form.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/35-let-the-theme-choose-the-surface-form.md).
+From [.agents/rules/35-let-the-theme-choose-the-surface-form.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/35-let-the-theme-choose-the-surface-form.md).

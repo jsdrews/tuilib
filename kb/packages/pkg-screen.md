@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/screen
 description: Package screen defines a richer navigation model for pkg/app.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/screen
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/screen
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-screen-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/screen
-  title: github.com/jsdrews/tuilib/pkg/screen source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/screen
+  title: github.com/jsdrews/tuilib/pkg/screen source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/screen
 ---
 
@@ -54,4 +54,4 @@ type Stack struct{ ... }
     func NewStack(root Screen) Stack
 ```
 
-Source: [pkg/screen](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/screen) at v0.49.0.
+Source: [pkg/screen](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/screen) at v0.50.0.

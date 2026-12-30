@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/form
 description: 'Package form is a form drawn as one card: each field a label over its value, a note under it saying what it is for, Submit and Cancel buttons, and a line of the keys that work.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/form
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/form
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-form-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/form
-  title: github.com/jsdrews/tuilib/pkg/form source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/form
+  title: github.com/jsdrews/tuilib/pkg/form source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/form
 ---
 
@@ -106,4 +106,4 @@ type TextOptions struct{ ... }
 type Values map[string]any
 ```
 
-Source: [pkg/form](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/form) at v0.49.0.
+Source: [pkg/form](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/form) at v0.50.0.

@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Keys, focus and mouse
 description: The same keys mean the same thing in every component.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/input.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/input.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T21:08:44Z'
 sources:
 - id: tuilib-docs-guide-input-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/input.md
-  title: 'tuilib: docs/guide/input.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/input.md
+  title: 'tuilib: docs/guide/input.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/input.md
 ---
 

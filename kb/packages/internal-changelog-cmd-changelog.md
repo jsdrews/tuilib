@@ -2,7 +2,7 @@
 type: Go Command
 title: internal/changelog/cmd/changelog
 description: Command changelog is the release job's interface to CHANGELOG.md.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog/cmd/changelog
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog/cmd/changelog
 tags:
 - go-command
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-changelog-cmd-changelog-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog/cmd/changelog
-  title: github.com/jsdrews/tuilib/internal/changelog/cmd/changelog source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog/cmd/changelog
+  title: github.com/jsdrews/tuilib/internal/changelog/cmd/changelog source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/changelog/cmd/changelog
 ---
 
@@ -36,4 +36,4 @@ Command changelog is the release job's interface to CHANGELOG.md.
 
 It imports [internal/changelog](/packages/internal-changelog.md).
 
-Source: [internal/changelog/cmd/changelog](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog/cmd/changelog) at v0.49.0.
+Source: [internal/changelog/cmd/changelog](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog/cmd/changelog) at v0.50.0.

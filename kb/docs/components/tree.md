@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Tree
 description: '`pkg/tree` is an expand/collapse view over any hierarchy, with search that highlights matches and a filter mode that hides non-matching subtrees while keeping their ancestors visible.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/tree.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/tree.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-tree-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/tree.md
-  title: 'tuilib: docs/components/tree.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/tree.md
+  title: 'tuilib: docs/components/tree.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/tree.md
 ---
 

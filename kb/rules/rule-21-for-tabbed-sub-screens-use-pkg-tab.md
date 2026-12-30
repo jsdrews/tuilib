@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-21-for-tabbed-sub-screens-use-pkg-tab-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md
-  title: 'tuilib: .agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md
+  title: 'tuilib: .agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md @ v0.50.0'
 ---
 
 # Rule 21: For tabbed sub-screens, use `pkg/tab`
@@ -57,4 +57,4 @@ strip regardless of position. Reach for `StripBottom` in dashboard
 shapes where the primary content is above the fold and tab switching
 is a secondary affordance.
 
-From [.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md).
+From [.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/21-for-tabbed-sub-screens-use-pkg-tab.md).

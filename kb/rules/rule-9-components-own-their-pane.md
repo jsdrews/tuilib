@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-09-components-own-their-pane-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/09-components-own-their-pane.md
-  title: 'tuilib: .agents/rules/09-components-own-their-pane.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/09-components-own-their-pane.md
+  title: 'tuilib: .agents/rules/09-components-own-their-pane.md @ v0.50.0'
 ---
 
 # Rule 9: Components own their pane
@@ -45,4 +45,4 @@ Nothing outside the component knows where its rows, glyphs or buttons
 are, which is exactly why the component has to be the one to decide a
 click was its own.
 
-From [.agents/rules/09-components-own-their-pane.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/09-components-own-their-pane.md).
+From [.agents/rules/09-components-own-their-pane.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/09-components-own-their-pane.md).

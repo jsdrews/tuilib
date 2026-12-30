@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Breadcrumb and statusbar
 description: The app shell's header and footer.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/bars.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/bars.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-bars-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/bars.md
-  title: 'tuilib: docs/components/bars.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/bars.md
+  title: 'tuilib: docs/components/bars.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/bars.md
 ---
 

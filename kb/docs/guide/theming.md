@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Theming and state
 description: 'An app is drawn in a palette (the colours) with a surface (how each component''s edge and body are drawn: a line border, a filled card, a header band, a drop shadow).'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/theming.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/theming.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-theming-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/theming.md
-  title: 'tuilib: docs/guide/theming.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/theming.md
+  title: 'tuilib: docs/guide/theming.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/theming.md
 ---
 

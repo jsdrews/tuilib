@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/textview
 description: Package textview is a read-only viewer for static text content, wrapped in a pane.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/textview
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/textview
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-textview-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/textview
-  title: github.com/jsdrews/tuilib/pkg/textview source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/textview
+  title: github.com/jsdrews/tuilib/pkg/textview source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/textview
 ---
 
@@ -69,4 +69,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/textview](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/textview) at v0.49.0.
+Source: [pkg/textview](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/textview) at v0.50.0.

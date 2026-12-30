@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/theme
 description: Package theme collapses every color used by more than one tuilib component into a single struct.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/theme
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/theme
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-theme-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/theme
-  title: github.com/jsdrews/tuilib/pkg/theme source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/theme
+  title: github.com/jsdrews/tuilib/pkg/theme source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/theme
 ---
 
@@ -52,4 +52,4 @@ type Theme struct{ ... }
     func New(p palette.Palette) Theme
 ```
 
-Source: [pkg/theme](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/theme) at v0.49.0.
+Source: [pkg/theme](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/theme) at v0.50.0.

@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-anti-patterns-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md
-  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md
+  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.50.0'
 ---
 
 # Don't write per-component reset codes
@@ -20,4 +20,4 @@ sources:
 embedded segments, the fix is usually "make sure every embedded style
 sets the same `Background()`," not a manual `\x1b[0m`.
 
-From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md).
+From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md).

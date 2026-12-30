@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/ansi
 description: Package ansi holds small, dependency-free ANSI helpers for the corners of the library where lipgloss's full \x1b[0m reset is the wrong tool — most notably cells inside a styled row (e.g.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/ansi
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/ansi
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-ansi-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/ansi
-  title: github.com/jsdrews/tuilib/pkg/ansi source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/ansi
+  title: github.com/jsdrews/tuilib/pkg/ansi source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/ansi
 ---
 
@@ -52,4 +52,4 @@ func Hyperlink(url, text string) string
 func RenderFill(render func(...string) string, s string) string
 ```
 
-Source: [pkg/ansi](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/ansi) at v0.49.0.
+Source: [pkg/ansi](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/ansi) at v0.50.0.

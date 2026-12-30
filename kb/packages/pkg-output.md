@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/output
 description: 'Package output is the app-wide console: one ring buffer of everything the app has said, and a screen for reading it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/output
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/output
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-pkg-output-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/output
-  title: github.com/jsdrews/tuilib/pkg/output source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/output
+  title: github.com/jsdrews/tuilib/pkg/output source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/output
 ---
 
@@ -86,4 +86,4 @@ type Screen struct{ ... }
     func NewScreen(buf *Buffer, opts Options) *Screen
 ```
 
-Source: [pkg/output](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/output) at v0.49.0.
+Source: [pkg/output](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/output) at v0.50.0.

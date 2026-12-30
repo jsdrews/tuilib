@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Examples
 description: 'The repository ships a launcher hosting every demo as a child screen:'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/examples.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/examples.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-examples-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/examples.md
-  title: 'tuilib: docs/examples.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/examples.md
+  title: 'tuilib: docs/examples.md @ v0.50.0'
 x-okfgen-repo-path: docs/examples.md
 ---
 

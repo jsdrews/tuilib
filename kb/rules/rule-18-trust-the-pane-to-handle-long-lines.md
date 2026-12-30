@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-18-trust-the-pane-to-handle-long-lines-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/18-trust-the-pane-to-handle-long-lines.md
-  title: 'tuilib: .agents/rules/18-trust-the-pane-to-handle-long-lines.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/18-trust-the-pane-to-handle-long-lines.md
+  title: 'tuilib: .agents/rules/18-trust-the-pane-to-handle-long-lines.md @ v0.50.0'
 ---
 
 # Rule 18: Trust the pane to handle long lines
@@ -27,4 +27,4 @@ otherwise let truncation + horizontal scroll do the work.
 `theme.Logview()` enables `HScrollbar` by default since long log
 lines are common.
 
-From [.agents/rules/18-trust-the-pane-to-handle-long-lines.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/18-trust-the-pane-to-handle-long-lines.md).
+From [.agents/rules/18-trust-the-pane-to-handle-long-lines.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/18-trust-the-pane-to-handle-long-lines.md).

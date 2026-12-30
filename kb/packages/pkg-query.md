@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/query
 description: Package query parses the filter grammar shared by tuilib's filterable components — the "bare substring / key:value column scope / ~regex" syntax pkg/table exposes in its filter bar.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/query
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/query
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-query-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/query
-  title: github.com/jsdrews/tuilib/pkg/query source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/query
+  title: github.com/jsdrews/tuilib/pkg/query source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/query
 ---
 
@@ -80,4 +80,4 @@ type Term struct{ ... }
     func Parse(input string, columns []string) []Term
 ```
 
-Source: [pkg/query](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/query) at v0.49.0.
+Source: [pkg/query](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/query) at v0.50.0.

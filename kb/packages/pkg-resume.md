@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/resume
 description: Package resume keeps a line stream resumable when its source can only be asked for "lines since time T", and T is coarser than the lines.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/resume
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/resume
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-resume-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/resume
-  title: github.com/jsdrews/tuilib/pkg/resume source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/resume
+  title: github.com/jsdrews/tuilib/pkg/resume source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/resume
 ---
 
@@ -60,4 +60,4 @@ type Tracker struct{ ... }
     func New(opts Options) Tracker
 ```
 
-Source: [pkg/resume](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/resume) at v0.49.0.
+Source: [pkg/resume](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/resume) at v0.50.0.

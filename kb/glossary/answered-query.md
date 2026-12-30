@@ -11,7 +11,7 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-context-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md
   title: tuilib glossary (CONTEXT.md)
 ---
 
@@ -21,4 +21,4 @@ The query the rows on screen are the source's answer to. It trails the [committe
 
 **Avoid:** showing query, displayed query
 
-Glossary section: Remote queries. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md).
+Glossary section: Remote queries. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md).

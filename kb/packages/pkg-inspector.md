@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/inspector
 description: Package inspector provides a two-column label/value viewer for structured records — pod specs, REST responses, Prefect run details, any "show me the fields of this thing" surface.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/inspector
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/inspector
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-inspector-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/inspector
-  title: github.com/jsdrews/tuilib/pkg/inspector source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/inspector
+  title: github.com/jsdrews/tuilib/pkg/inspector source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/inspector
 ---
 
@@ -67,4 +67,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/inspector](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/inspector) at v0.49.0.
+Source: [pkg/inspector](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/inspector) at v0.50.0.

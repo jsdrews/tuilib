@@ -2,7 +2,7 @@
 type: Go Package
 title: internal/tick
 description: Package tick is the timer every tuilib component schedules through, and the seam tests use to stop waiting on real time.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/tick
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/tick
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-tick-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/tick
-  title: github.com/jsdrews/tuilib/internal/tick source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/tick
+  title: github.com/jsdrews/tuilib/internal/tick source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/tick
 ---
 
@@ -51,4 +51,4 @@ func Instant(t Cleaner)
 type Cleaner interface{ ... }
 ```
 
-Source: [internal/tick](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/tick) at v0.49.0.
+Source: [internal/tick](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/tick) at v0.50.0.

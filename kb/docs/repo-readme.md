@@ -2,7 +2,7 @@
 type: Documentation Page
 title: tuilib
 description: A component library for building Bubble Tea TUIs quickly and reliably.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/README.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/README.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-readme-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/README.md
-  title: 'tuilib: README.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/README.md
+  title: 'tuilib: README.md @ v0.50.0'
 x-okfgen-repo-path: README.md
 ---
 
@@ -419,9 +419,9 @@ can be read, copied and tested alone.
 
 ### For agents
 
-Most coding agents auto-load [`AGENTS.md`](https://github.com/jsdrews/tuilib/blob/v0.49.0/AGENTS.md). It is short: it
-sends them to the knowledge bundle in [`kb/`](https://github.com/jsdrews/tuilib/blob/v0.49.0/kb/index.md), which holds
-the [rules](https://github.com/jsdrews/tuilib/blob/v0.49.0/kb/rules/index.md) and [anti-patterns](https://github.com/jsdrews/tuilib/blob/v0.49.0/kb/anti-patterns/index.md)
+Most coding agents auto-load [`AGENTS.md`](https://github.com/jsdrews/tuilib/blob/v0.50.0/AGENTS.md). It is short: it
+sends them to the knowledge bundle in [`kb/`](https://github.com/jsdrews/tuilib/blob/v0.50.0/kb/index.md), which holds
+the [rules](https://github.com/jsdrews/tuilib/blob/v0.50.0/kb/rules/index.md) and [anti-patterns](https://github.com/jsdrews/tuilib/blob/v0.50.0/kb/anti-patterns/index.md)
 that keep generated code consistent with the library's design. Agents write
 and keep those in [`.agents/rules/`](/rules/index.md); the bundle is built
 from them.
@@ -429,7 +429,7 @@ from them.
 Beyond that, the library is structured to be discoverable by reading, not by
 convention. In order of signal density:
 
-1. [`kb/rules/`](https://github.com/jsdrews/tuilib/blob/v0.49.0/kb/rules/index.md) — the rules and anti-patterns.
+1. [`kb/rules/`](https://github.com/jsdrews/tuilib/blob/v0.50.0/kb/rules/index.md) — the rules and anti-patterns.
 2. `go doc ./pkg/<name>` — package overview + every exported symbol with
    its doc comment. The most complete single source.
 3. `pkg/<name>/<name>.go` top-of-file comment — the "what and why."
@@ -443,7 +443,7 @@ convention. In order of signal density:
 A good first move for any new task is: find the closest example, read it
 end-to-end, then adapt.
 
-All of the above is also in [`kb/`](https://github.com/jsdrews/tuilib/blob/v0.49.0/kb/index.md), an
+All of the above is also in [`kb/`](https://github.com/jsdrews/tuilib/blob/v0.50.0/kb/index.md), an
 [OKF](https://github.com/open-knowledge-format/open-knowledge-format)
 knowledge bundle for agents working *outside* this repo: one concept per
 rule, anti-pattern, glossary term, package, example and docs page, with
@@ -451,7 +451,7 @@ indexes to read top-down. It ships in the module, so an app gets the edition
 matching its `go.mod`: `$(go list -m -f '{{.Dir}}' github.com/jsdrews/tuilib)/kb`.
 It is generated (`task kb:generate`); see `scripts/kb/`.
 
-The [`tuilib` skill](https://github.com/jsdrews/tuilib/blob/v0.49.0/skills/tuilib/SKILL.md) tells an agent how to find
+The [`tuilib` skill](https://github.com/jsdrews/tuilib/blob/v0.50.0/skills/tuilib/SKILL.md) tells an agent how to find
 the right edition and read it. Copy it into a project from the module cache
 (`.agents/skills` for pi and other Agent Skills tools, `.claude/skills` for
 Claude Code):

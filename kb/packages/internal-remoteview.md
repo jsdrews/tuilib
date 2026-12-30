@@ -2,7 +2,7 @@
 type: Go Package
 title: internal/remoteview
 description: 'Package remoteview is the machinery pkg/table and pkg/eventlog share for showing data that lives behind a slow remote source: which query the items on screen answer, whether that is still the one the user committed, what failed, what the border says about it, and — in Range — which items are reside…'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/remoteview
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/remoteview
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-remoteview-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/remoteview
-  title: github.com/jsdrews/tuilib/internal/remoteview source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/remoteview
+  title: github.com/jsdrews/tuilib/internal/remoteview source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/remoteview
 ---
 
@@ -51,4 +51,4 @@ type Status struct{ ... }
 type TickMsg struct{ ... }
 ```
 
-Source: [internal/remoteview](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/remoteview) at v0.49.0.
+Source: [internal/remoteview](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/remoteview) at v0.50.0.

@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-13-cap-streaming-buffers-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/13-cap-streaming-buffers.md
-  title: 'tuilib: .agents/rules/13-cap-streaming-buffers.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/13-cap-streaming-buffers.md
+  title: 'tuilib: .agents/rules/13-cap-streaming-buffers.md @ v0.50.0'
 ---
 
 # Rule 13: Cap streaming buffers
@@ -22,4 +22,4 @@ producer can't grow memory without limit. When wiring up a streaming
 component, decide on an explicit cap if the default isn't right;
 only set `-1` (unbounded) when the producer is itself bounded.
 
-From [.agents/rules/13-cap-streaming-buffers.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/13-cap-streaming-buffers.md).
+From [.agents/rules/13-cap-streaming-buffers.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/13-cap-streaming-buffers.md).

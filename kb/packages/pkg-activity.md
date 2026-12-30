@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/activity
 description: 'Package activity is per-row in-flight state: the spinner and status label a table cell, list row or tree node shows while work against that specific row is running.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/activity
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/activity
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-pkg-activity-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/activity
-  title: github.com/jsdrews/tuilib/pkg/activity source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/activity
+  title: github.com/jsdrews/tuilib/pkg/activity source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/activity
 ---
 
@@ -103,4 +103,4 @@ type State struct{ ... }
 type UnobservedMsg struct{ ... }
 ```
 
-Source: [pkg/activity](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/activity) at v0.49.0.
+Source: [pkg/activity](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/activity) at v0.50.0.

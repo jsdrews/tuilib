@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Alert
 description: '`pkg/alert` is an acknowledge-this modal: a message and a single OK button, resolving to `DismissedMsg`.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/alert.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/alert.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-alert-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/alert.md
-  title: 'tuilib: docs/components/alert.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/alert.md
+  title: 'tuilib: docs/components/alert.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/alert.md
 ---
 

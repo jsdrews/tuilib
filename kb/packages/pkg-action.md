@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/action
 description: 'Package action is a screen''s verbs: the named things a user can do to whatever is currently selected, declared as data rather than wired up as keypresses.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/action
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/action
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-action-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/action
-  title: github.com/jsdrews/tuilib/pkg/action source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/action
+  title: github.com/jsdrews/tuilib/pkg/action source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/action
 ---
 
@@ -95,4 +95,4 @@ type RetargetMsg struct{ ... }
 type Set struct{ ... }
 ```
 
-Source: [pkg/action](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/action) at v0.49.0.
+Source: [pkg/action](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/action) at v0.50.0.

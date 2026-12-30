@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/table
 description: Package table provides a cursor-driven, optionally filterable tabular view inside a bordered pane.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/table
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/table
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-table-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/table
-  title: github.com/jsdrews/tuilib/pkg/table source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/table
+  title: github.com/jsdrews/tuilib/pkg/table source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/table
 ---
 
@@ -141,4 +141,4 @@ type State struct{ ... }
 type ViewportChangedMsg struct{ ... }
 ```
 
-Source: [pkg/table](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/table) at v0.49.0.
+Source: [pkg/table](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/table) at v0.50.0.

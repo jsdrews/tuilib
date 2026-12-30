@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/palette
 description: 'Package palette holds the colours an app is drawn in, and the built-in palettes: Dark, Nord, Catppuccin, the base16 schemes and the rest.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/palette
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/palette
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-palette-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/palette
-  title: github.com/jsdrews/tuilib/pkg/palette source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/palette
+  title: github.com/jsdrews/tuilib/pkg/palette source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/palette
 ---
 
@@ -68,4 +68,4 @@ type Palette struct{ ... }
     func TokyoNight() Palette
 ```
 
-Source: [pkg/palette](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/palette) at v0.49.0.
+Source: [pkg/palette](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/palette) at v0.50.0.

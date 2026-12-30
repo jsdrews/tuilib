@@ -2,17 +2,17 @@
 type: Changelog
 title: Changelog
 description: Every change to tuilib's public API (`pkg/`) is recorded here, newest first.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CHANGELOG.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CHANGELOG.md
 tags:
 - docs
 - tuilib
 generated:
   by: okfgen/0.2
-  at: '2026-12-29T23:53:51Z'
+  at: '2026-12-30T01:15:08Z'
 sources:
 - id: tuilib-changelog-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CHANGELOG.md
-  title: 'tuilib: CHANGELOG.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CHANGELOG.md
+  title: 'tuilib: CHANGELOG.md @ v0.50.0'
 x-okfgen-repo-path: CHANGELOG.md
 ---
 
@@ -77,6 +77,8 @@ Other sections are bullets naming the symbol: ``- `palette.Palette.Success`:
 a foreground for good outcomes.``
 
 ## Unreleased
+
+## v0.50.0 - 2026-12-30
 
 ### Added
 

@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-01-default-to-pkg-app-pkg-screen-pkg-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md
-  title: 'tuilib: .agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md
+  title: 'tuilib: .agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md @ v0.50.0'
 ---
 
 # Rule 1: Default to `pkg/app` + `pkg/screen` + `pkg/layout`
@@ -25,4 +25,4 @@ and handles its own state in `Update`. Only drop to a bare
 the shell's shape (rare). See `examples/navigation/stack/stack.go` and
 `examples/appearance/layouts/layouts.go`.
 
-From [.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md).
+From [.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/01-default-to-pkg-app-pkg-screen-pkg.md).

@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/navigation
 description: 'Package navigation is the navigation showcase: how an app moves between screens, from one home, so a change that breaks an older feature shows up where you can see it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-navigation
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation
-  title: tuilib examples/navigation @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation
+  title: tuilib examples/navigation @ v0.50.0
 ---
 
 # examples/navigation
@@ -44,4 +44,4 @@ and clicking a crumb unwinds to it.
 
 It builds on [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/menu](/packages/pkg-menu.md), [pkg/screen](/packages/pkg-screen.md), [pkg/textview](/packages/pkg-textview.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/navigation` from the tuilib repo. Files: [navigation.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/navigation/navigation.go).
+Run it with `go run ./examples/navigation` from the tuilib repo. Files: [navigation.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/navigation/navigation.go).

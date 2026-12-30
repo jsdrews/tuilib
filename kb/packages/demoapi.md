@@ -2,7 +2,7 @@
 type: Go Package
 title: demoapi
 description: 'Package demoapi is a fake API to build TUIs against: applications that can be listed, filtered, paged and sorted, and jobs that run against them and finish after real time has passed.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-demoapi-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi
-  title: github.com/jsdrews/tuilib/demoapi source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi
+  title: github.com/jsdrews/tuilib/demoapi source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/demoapi
 ---
 
@@ -135,4 +135,4 @@ type Target struct{ ... }
     func From(opts Options) Target
 ```
 
-Source: [demoapi](https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi) at v0.49.0.
+Source: [demoapi](https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi) at v0.50.0.

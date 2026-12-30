@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Quick start
 description: 'This page builds a small app: a filterable list of cities that opens a detail screen for the one you pick.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/quickstart.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/quickstart.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-quickstart-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/quickstart.md
-  title: 'tuilib: docs/quickstart.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/quickstart.md
+  title: 'tuilib: docs/quickstart.md @ v0.50.0'
 x-okfgen-repo-path: docs/quickstart.md
 ---
 

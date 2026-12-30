@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-anti-patterns-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md
-  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md
+  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.50.0'
 ---
 
 # Don't animate a row by re-pushing the rows
@@ -22,4 +22,4 @@ else writes those rows — usually a `pkg/poll` refresh two seconds away — and
 whichever ran last wins. `pkg/activity` is an overlay on render: the rows are
 pushed when the data changes, and the component animates on top of them.
 
-From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md).
+From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md).

@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/remotedata/podlogs
 description: 'Package podlogs demonstrates Streamed data: a pod''s log, read the way the Kubernetes API offers it — a tail, then a follow, and nothing else.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/podlogs
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/podlogs
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-examples-remotedata-podlogs
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/podlogs
-  title: tuilib examples/remotedata/podlogs @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/podlogs
+  title: tuilib examples/remotedata/podlogs @ v0.50.0
 ---
 
 # examples/remotedata/podlogs
@@ -40,4 +40,4 @@ The fake kubelet here behaves like the real one where it matters:
 
 It builds on [pkg/app](/packages/pkg-app.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/logview](/packages/pkg-logview.md), [pkg/resume](/packages/pkg-resume.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/remotedata/podlogs` from the tuilib repo. Files: [podlogs.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/remotedata/podlogs/podlogs.go).
+Run it with `go run ./examples/remotedata/podlogs` from the tuilib repo. Files: [podlogs.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/remotedata/podlogs/podlogs.go).

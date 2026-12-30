@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Layout
 description: '`pkg/layout` describes what goes where; the engine divides the cells.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/layout.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/layout.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-layout-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/layout.md
-  title: 'tuilib: docs/guide/layout.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/layout.md
+  title: 'tuilib: docs/guide/layout.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/layout.md
 ---
 

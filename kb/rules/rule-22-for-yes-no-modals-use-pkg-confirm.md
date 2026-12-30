@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-22-for-yes-no-modals-use-pkg-confirm-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md
-  title: 'tuilib: .agents/rules/22-for-yes-no-modals-use-pkg-confirm.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md
+  title: 'tuilib: .agents/rules/22-for-yes-no-modals-use-pkg-confirm.md @ v0.50.0'
 ---
 
 # Rule 22: For yes/no modals, use `pkg/confirm`
@@ -32,4 +32,4 @@ Don't roll your own ZStack + toggle + key-routing — it re-implements
 what `pkg/confirm` already gets right (selection movement, y/n/esc
 shortcuts, theme-aware styling).
 
-From [.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md).
+From [.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/22-for-yes-no-modals-use-pkg-confirm.md).

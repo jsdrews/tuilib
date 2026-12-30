@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/liveops
 description: 'Package liveops is the live-data showcase: everything that changes while you watch, on one screen, so a change that breaks an older feature shows up where you can see it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/liveops
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/liveops
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-liveops
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/liveops
-  title: tuilib examples/liveops @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/liveops
+  title: tuilib examples/liveops @ v0.50.0
 ---
 
 # examples/liveops
@@ -58,4 +58,4 @@ What it exercises:
 
 It builds on [pkg/action](/packages/pkg-action.md), [pkg/activity](/packages/pkg-activity.md), [pkg/ansi](/packages/pkg-ansi.md), [pkg/app](/packages/pkg-app.md), [pkg/focus](/packages/pkg-focus.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/logview](/packages/pkg-logview.md), [pkg/metrics](/packages/pkg-metrics.md), [pkg/poll](/packages/pkg-poll.md), [pkg/runner](/packages/pkg-runner.md), [pkg/screen](/packages/pkg-screen.md), [pkg/table](/packages/pkg-table.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/liveops` from the tuilib repo. Files: [apps.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/liveops/apps.go), [liveops.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/liveops/liveops.go), [workloads.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/liveops/workloads.go).
+Run it with `go run ./examples/liveops` from the tuilib repo. Files: [apps.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/liveops/apps.go), [liveops.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/liveops/liveops.go), [workloads.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/liveops/workloads.go).

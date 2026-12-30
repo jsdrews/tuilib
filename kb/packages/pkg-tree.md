@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/tree
 description: Package tree provides a searchable, expand/collapse hierarchical view inside a bordered pane.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tree
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tree
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-tree-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tree
-  title: github.com/jsdrews/tuilib/pkg/tree source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tree
+  title: github.com/jsdrews/tuilib/pkg/tree source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/tree
 ---
 
@@ -74,4 +74,4 @@ type SelectedChangedMsg struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/tree](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tree) at v0.49.0.
+Source: [pkg/tree](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tree) at v0.50.0.

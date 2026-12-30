@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-04-rebuild-themed-components-in-settheme-t-carrying-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md
-  title: 'tuilib: .agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md
+  title: 'tuilib: .agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md @ v0.50.0'
 ---
 
 # Rule 4: Rebuild themed components in `SetTheme(t)`, carrying state with `State` / `Restore`
@@ -49,4 +49,4 @@ inside. The app shell calls `SetTheme` on the current screen during
 theme swaps. Under the app shell you do *not* need a resize handler —
 layout takes care of it.
 
-From [.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md).
+From [.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/04-rebuild-themed-components-in-settheme-t-carrying.md).

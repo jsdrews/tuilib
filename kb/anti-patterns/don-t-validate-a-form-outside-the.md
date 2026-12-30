@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-anti-patterns-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md
-  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md
+  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.50.0'
 ---
 
 # Don't validate a form outside the form
@@ -35,4 +35,4 @@ complaint. A wizard validates each step as the user leaves it, and every
 step again on submit. Cross-field rules (password confirmation, date
 ranges) are not supported: they have no field to attach to.
 
-From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md).
+From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md).

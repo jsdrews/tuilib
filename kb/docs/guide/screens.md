@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Screens and navigation
 description: Implement screens as pointer types so `Update`, `OnEnter` and `SetTheme` can mutate fields.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/screens.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/screens.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-screens-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/screens.md
-  title: 'tuilib: docs/guide/screens.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/screens.md
+  title: 'tuilib: docs/guide/screens.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/screens.md
 ---
 

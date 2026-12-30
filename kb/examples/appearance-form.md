@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/appearance/form
 description: 'Package form is the pkg/form showcase: a two-step sign-up wizard holding every field kind on one card.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance/form
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance/form
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-appearance-form
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance/form
-  title: tuilib examples/appearance/form @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance/form
+  title: tuilib examples/appearance/form @ v0.50.0
 ---
 
 # examples/appearance/form
@@ -31,4 +31,4 @@ every answer, the step and the focus (rule 4).
 
 It builds on [pkg/app](/packages/pkg-app.md), [pkg/form](/packages/pkg-form.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/appearance/form` from the tuilib repo. Files: [form.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/appearance/form/form.go).
+Run it with `go run ./examples/appearance/form` from the tuilib repo. Files: [form.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/appearance/form/form.go).

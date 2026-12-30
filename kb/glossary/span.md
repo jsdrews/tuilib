@@ -11,7 +11,7 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-context-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md
   title: tuilib glossary (CONTEXT.md)
 ---
 
@@ -21,4 +21,4 @@ The contiguous items a component holds of [Anchored](/glossary/anchored.md) data
 
 **Avoid:** run (a flow or job run), window, buffer
 
-Glossary section: Remote data shapes. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md).
+Glossary section: Remote data shapes. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md).

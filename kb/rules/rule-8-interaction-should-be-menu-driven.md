@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-08-interaction-should-be-menu-driven-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/08-interaction-should-be-menu-driven.md
-  title: 'tuilib: .agents/rules/08-interaction-should-be-menu-driven.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/08-interaction-should-be-menu-driven.md
+  title: 'tuilib: .agents/rules/08-interaction-should-be-menu-driven.md @ v0.50.0'
 ---
 
 # Rule 8: Interaction should be menu-driven
@@ -23,4 +23,4 @@ single-letter keys for app-wide affordances (`q`, `t`, `/`, `?`,
 under "Where to learn more"). This keeps `Help()` honest and avoids
 shortcut collisions across screens.
 
-From [.agents/rules/08-interaction-should-be-menu-driven.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/08-interaction-should-be-menu-driven.md).
+From [.agents/rules/08-interaction-should-be-menu-driven.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/08-interaction-should-be-menu-driven.md).

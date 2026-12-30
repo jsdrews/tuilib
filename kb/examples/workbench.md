@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/workbench
 description: 'Package workbench is the local-data showcase: every row component on one screen, cooperating, so a change that breaks an older feature shows up where you can see it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/workbench
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/workbench
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-workbench
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/workbench
-  title: tuilib examples/workbench @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/workbench
+  title: tuilib examples/workbench @ v0.50.0
 ---
 
 # examples/workbench
@@ -56,4 +56,4 @@ What it exercises:
 
 It builds on [pkg/action](/packages/pkg-action.md), [pkg/alert](/packages/pkg-alert.md), [pkg/ansi](/packages/pkg-ansi.md), [pkg/app](/packages/pkg-app.md), [pkg/confirm](/packages/pkg-confirm.md), [pkg/focus](/packages/pkg-focus.md), [pkg/help](/packages/pkg-help.md), [pkg/inspector](/packages/pkg-inspector.md), [pkg/layout](/packages/pkg-layout.md), [pkg/list](/packages/pkg-list.md), [pkg/menu](/packages/pkg-menu.md), [pkg/screen](/packages/pkg-screen.md), [pkg/table](/packages/pkg-table.md), [pkg/theme](/packages/pkg-theme.md), [pkg/tree](/packages/pkg-tree.md).
 
-Run it with `go run ./examples/workbench` from the tuilib repo. Files: [actions.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/workbench/actions.go), [data.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/workbench/data.go), [ops.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/workbench/ops.go), [workbench.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/workbench/workbench.go).
+Run it with `go run ./examples/workbench` from the tuilib repo. Files: [actions.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/workbench/actions.go), [data.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/workbench/data.go), [ops.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/workbench/ops.go), [workbench.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/workbench/workbench.go).

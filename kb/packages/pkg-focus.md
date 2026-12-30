@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/focus
 description: Package focus owns "which component currently has the keyboard" for a screen with more than one interactive component.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/focus
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/focus
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-focus-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/focus
-  title: github.com/jsdrews/tuilib/pkg/focus source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/focus
+  title: github.com/jsdrews/tuilib/pkg/focus source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/focus
 ---
 
@@ -84,4 +84,4 @@ type Token *struct{ name string }
     func NewToken() Token
 ```
 
-Source: [pkg/focus](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/focus) at v0.49.0.
+Source: [pkg/focus](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/focus) at v0.50.0.

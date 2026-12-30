@@ -11,7 +11,7 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-context-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md
   title: tuilib glossary (CONTEXT.md)
 ---
 
@@ -21,4 +21,4 @@ One cell's depth of [edge](/glossary/edge-surfaces.md), listed outermost first. 
 
 **Avoid:** layer, border
 
-Glossary section: Surfaces. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md).
+Glossary section: Surfaces. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md).

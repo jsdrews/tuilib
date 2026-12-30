@@ -2,7 +2,7 @@
 type: Go Command
 title: demoapi/cmd/demoapi
 description: Command demoapi runs the demo API on loopback.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi/cmd/demoapi
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi/cmd/demoapi
 tags:
 - go-command
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-demoapi-cmd-demoapi-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi/cmd/demoapi
-  title: github.com/jsdrews/tuilib/demoapi/cmd/demoapi source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi/cmd/demoapi
+  title: github.com/jsdrews/tuilib/demoapi/cmd/demoapi source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/demoapi/cmd/demoapi
 ---
 
@@ -37,4 +37,4 @@ non-loopback address takes --unsafe-bind, and says why.
 
 It imports [demoapi](/packages/demoapi.md).
 
-Source: [demoapi/cmd/demoapi](https://github.com/jsdrews/tuilib/tree/v0.49.0/demoapi/cmd/demoapi) at v0.49.0.
+Source: [demoapi/cmd/demoapi](https://github.com/jsdrews/tuilib/tree/v0.50.0/demoapi/cmd/demoapi) at v0.50.0.

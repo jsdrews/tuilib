@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-anti-patterns-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md
-  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md
+  title: 'tuilib: .agents/rules/anti-patterns.md @ v0.50.0'
 ---
 
 # Don't compute a component's scroll window in two places
@@ -23,4 +23,4 @@ pointer — and it only shows up once the content is long enough to
 scroll. Extract the decision (`viewStart()`, `elideStart()`) and call
 it from both.
 
-From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/anti-patterns.md).
+From [.agents/rules/anti-patterns.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/anti-patterns.md).

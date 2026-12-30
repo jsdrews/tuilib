@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/eventlog
 description: 'Package eventlog shows Events and Lines read in order from a remote source too large to hold: an AWX job''s events, an Elasticsearch index, a Prefect run''s logs.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/eventlog
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/eventlog
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-pkg-eventlog-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/eventlog
-  title: github.com/jsdrews/tuilib/pkg/eventlog source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/eventlog
+  title: github.com/jsdrews/tuilib/pkg/eventlog source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/eventlog
 ---
 
@@ -86,4 +86,4 @@ type State struct{ ... }
 type ViewportChangedMsg struct{ ... }
 ```
 
-Source: [pkg/eventlog](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/eventlog) at v0.49.0.
+Source: [pkg/eventlog](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/eventlog) at v0.50.0.

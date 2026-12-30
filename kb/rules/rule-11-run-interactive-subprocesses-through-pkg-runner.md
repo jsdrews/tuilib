@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-11-run-interactive-subprocesses-through-pkg-runner-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md
-  title: 'tuilib: .agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md
+  title: 'tuilib: .agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md @ v0.50.0'
 ---
 
 # Rule 11: Run interactive subprocesses through `pkg/runner`
@@ -41,4 +41,4 @@ the key does nothing. It is suppressed while a screen is capturing
 keys — suspending mid-filter would strand the query — and ignored on
 Windows, where bubbletea has no suspend support.
 
-From [.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md).
+From [.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/11-run-interactive-subprocesses-through-pkg-runner.md).

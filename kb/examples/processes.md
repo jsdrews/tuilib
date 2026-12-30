@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/processes
 description: 'Package processes is the subprocess showcase: running commands, streaming their output, handing the terminal over, and the app-wide console that keeps everything said — on one screen, so a change that breaks an older feature shows up where you can see it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/processes
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/processes
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-processes
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/processes
-  title: tuilib examples/processes @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/processes
+  title: tuilib examples/processes @ v0.50.0
 ---
 
 # examples/processes
@@ -51,4 +51,4 @@ What it exercises:
 
 It builds on [pkg/action](/packages/pkg-action.md), [pkg/app](/packages/pkg-app.md), [pkg/focus](/packages/pkg-focus.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/logview](/packages/pkg-logview.md), [pkg/menu](/packages/pkg-menu.md), [pkg/runner](/packages/pkg-runner.md), [pkg/screen](/packages/pkg-screen.md), [pkg/textview](/packages/pkg-textview.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/processes` from the tuilib repo. Files: [commands.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/processes/commands.go), [processes.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/processes/processes.go).
+Run it with `go run ./examples/processes` from the tuilib repo. Files: [commands.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/processes/commands.go), [processes.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/processes/processes.go).

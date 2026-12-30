@@ -2,7 +2,7 @@
 type: Documentation Page
 title: tuilib
 description: 'A component library for building Bubble Tea terminal UIs quickly and reliably, aimed at TUIs over remote systems: Kubernetes, CI runs, job schedulers, REST APIs.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/index.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/index.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-index-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/index.md
-  title: 'tuilib: docs/index.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/index.md
+  title: 'tuilib: docs/index.md @ v0.50.0'
 x-okfgen-repo-path: docs/index.md
 ---
 

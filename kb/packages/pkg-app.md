@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/app
 description: 'Package app is the standard TUI shell: a breadcrumb header, a flex body that renders the active screen''s layout, and a statusbar footer.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/app
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/app
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-app-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/app
-  title: github.com/jsdrews/tuilib/pkg/app source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/app
+  title: github.com/jsdrews/tuilib/pkg/app source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/app
 ---
 
@@ -66,4 +66,4 @@ type StatusErrorMsg struct{ ... }
 type StatusInfoMsg struct{ ... }
 ```
 
-Source: [pkg/app](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/app) at v0.49.0.
+Source: [pkg/app](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/app) at v0.50.0.

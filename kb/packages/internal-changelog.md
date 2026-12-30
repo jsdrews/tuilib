@@ -2,7 +2,7 @@
 type: Go Package
 title: internal/changelog
 description: Package changelog reads and rotates CHANGELOG.md, the record a consumer upgrades from.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-changelog-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog
-  title: github.com/jsdrews/tuilib/internal/changelog source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog
+  title: github.com/jsdrews/tuilib/internal/changelog source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/changelog
 ---
 
@@ -42,4 +42,4 @@ type Log struct{ ... }
     func Parse(text string) (Log, error)
 ```
 
-Source: [internal/changelog](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/changelog) at v0.49.0.
+Source: [internal/changelog](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/changelog) at v0.50.0.

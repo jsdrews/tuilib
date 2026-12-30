@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Table
 description: '`pkg/table` is a cursor-driven table of records inside a pane: a pinned header, sortable columns, fixed / content-sized / flex widths, a filter with column-scoped and regex terms, multi-select, row activity, and remote paging where scrolling is the pagination.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/table.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/table.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-table-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/table.md
-  title: 'tuilib: docs/components/table.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/table.md
+  title: 'tuilib: docs/components/table.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/table.md
 ---
 

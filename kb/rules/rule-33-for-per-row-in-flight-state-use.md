@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-33-for-per-row-in-flight-state-use-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/33-for-per-row-in-flight-state-use.md
-  title: 'tuilib: .agents/rules/33-for-per-row-in-flight-state-use.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/33-for-per-row-in-flight-state-use.md
+  title: 'tuilib: .agents/rules/33-for-per-row-in-flight-state-use.md @ v0.50.0'
 ---
 
 # Rule 33: For per-row in-flight state, use `pkg/activity`
@@ -208,4 +208,4 @@ see "Migrating from the first API" in `docs/activity-guide.md`.
 See `examples/liveops` (every shape as a verb on one table, with marking
 and the output console) and `docs/activity-v2.md`.
 
-From [.agents/rules/33-for-per-row-in-flight-state-use.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/33-for-per-row-in-flight-state-use.md).
+From [.agents/rules/33-for-per-row-in-flight-state-use.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/33-for-per-row-in-flight-state-use.md).

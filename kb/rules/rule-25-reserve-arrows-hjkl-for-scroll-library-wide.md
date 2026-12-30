@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-25-reserve-arrows-hjkl-for-scroll-library-wide-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md
-  title: 'tuilib: .agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md
+  title: 'tuilib: .agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md @ v0.50.0'
 ---
 
 # Rule 25: Reserve arrows + hjkl for scroll, library-wide
@@ -45,4 +45,4 @@ and `E`/`C` to expand/collapse all. Drilling into a child is two
 keystrokes (`space` then `↓`/`j`), which keeps the scroll convention
 consistent across the library.
 
-From [.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md).
+From [.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/25-reserve-arrows-hjkl-for-scroll-library-wide.md).

@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/navigation/tabs
 description: Package tabs demonstrates pkg/tab as the layout primitive of a host screen.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/tabs
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/tabs
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-navigation-tabs
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/tabs
-  title: tuilib examples/navigation/tabs @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/tabs
+  title: tuilib examples/navigation/tabs @ v0.50.0
 ---
 
 # examples/navigation/tabs
@@ -31,4 +31,4 @@ keys while the active body is capturing input.
 
 It builds on [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/list](/packages/pkg-list.md), [pkg/logview](/packages/pkg-logview.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/tab](/packages/pkg-tab.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/navigation/tabs` from the tuilib repo. Files: [tabs.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/navigation/tabs/tabs.go).
+Run it with `go run ./examples/navigation/tabs` from the tuilib repo. Files: [tabs.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/navigation/tabs/tabs.go).

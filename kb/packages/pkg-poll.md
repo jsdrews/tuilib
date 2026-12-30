@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/poll
 description: Package poll is a thin interval-driven ticker for screens that need to auto-refresh remote state — k8s deployment status, Prefect runs, REST endpoints — without re-implementing the same tea.Tick + generation- counter dance every time.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/poll
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/poll
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-pkg-poll-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/poll
-  title: github.com/jsdrews/tuilib/pkg/poll source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/poll
+  title: github.com/jsdrews/tuilib/pkg/poll source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/poll
 ---
 
@@ -74,4 +74,4 @@ type Options struct{ ... }
 type RefreshMsg struct{}
 ```
 
-Source: [pkg/poll](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/poll) at v0.49.0.
+Source: [pkg/poll](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/poll) at v0.50.0.

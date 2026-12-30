@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Menu
 description: '`pkg/menu` is a grouped, filterable list of things to open: the sections of an app, the screens a home page leads to.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/menu.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/menu.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-menu-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/menu.md
-  title: 'tuilib: docs/components/menu.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/menu.md
+  title: 'tuilib: docs/components/menu.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/menu.md
 ---
 

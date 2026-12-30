@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Banner
 description: '`pkg/banner` draws a title in large block letters with a drop shadow.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/banner.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/banner.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-banner-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/banner.md
-  title: 'tuilib: docs/components/banner.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/banner.md
+  title: 'tuilib: docs/components/banner.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/banner.md
 ---
 

@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/breadcrumb
 description: Package breadcrumb renders a single-line breadcrumb trail like "Root › Modules › dev" for use as a TUI header bar.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/breadcrumb
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/breadcrumb
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-breadcrumb-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/breadcrumb
-  title: github.com/jsdrews/tuilib/pkg/breadcrumb source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/breadcrumb
+  title: github.com/jsdrews/tuilib/pkg/breadcrumb source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/breadcrumb
 ---
 
@@ -47,4 +47,4 @@ type Model struct{ ... }
 type Options struct{ ... }
 ```
 
-Source: [pkg/breadcrumb](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/breadcrumb) at v0.49.0.
+Source: [pkg/breadcrumb](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/breadcrumb) at v0.50.0.

@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/navigation/stack
 description: 'Package stack demonstrates a screen stack: how screens are pushed and popped, how data flows between them, and how a screen replaces itself.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/stack
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/stack
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-navigation-stack
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/stack
-  title: tuilib examples/navigation/stack @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/stack
+  title: tuilib examples/navigation/stack @ v0.50.0
 ---
 
 # examples/navigation/stack
@@ -34,4 +34,4 @@ children look like — it just hosts layout.Node trees.
 
 It builds on [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/list](/packages/pkg-list.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/navigation/stack` from the tuilib repo. Files: [stack.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/navigation/stack/stack.go).
+Run it with `go run ./examples/navigation/stack` from the tuilib repo. Files: [stack.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/navigation/stack/stack.go).

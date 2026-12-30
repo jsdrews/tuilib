@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Eventlog
 description: '`pkg/eventlog` shows events and lines read in order from a source too large to hold: an AWX job''s events, an Elasticsearch index, a run''s logs.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/eventlog.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/eventlog.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T21:08:44Z'
 sources:
 - id: tuilib-docs-components-eventlog-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/eventlog.md
-  title: 'tuilib: docs/components/eventlog.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/eventlog.md
+  title: 'tuilib: docs/components/eventlog.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/eventlog.md
 ---
 

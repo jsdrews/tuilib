@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/navigation/prescreen
 description: Package prescreen demonstrates pushing a screen in front of another one on first activation, and taking a result back when it pops — the shape behind "log in before you can use this", "pick a workspace first", or "re-authenticate, that token expired".
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/prescreen
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/prescreen
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-navigation-prescreen
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/prescreen
-  title: tuilib examples/navigation/prescreen @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/prescreen
+  title: tuilib examples/navigation/prescreen @ v0.50.0
 ---
 
 # examples/navigation/prescreen
@@ -47,4 +47,4 @@ residency.
 
 It builds on [pkg/form](/packages/pkg-form.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/navigation/prescreen` from the tuilib repo. Files: [prescreen.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/navigation/prescreen/prescreen.go).
+Run it with `go run ./examples/navigation/prescreen` from the tuilib repo. Files: [prescreen.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/navigation/prescreen/prescreen.go).

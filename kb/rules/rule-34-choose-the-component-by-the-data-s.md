@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-34-choose-the-component-by-the-data-s-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/34-choose-the-component-by-the-data-s.md
-  title: 'tuilib: .agents/rules/34-choose-the-component-by-the-data-s.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/34-choose-the-component-by-the-data-s.md
+  title: 'tuilib: .agents/rules/34-choose-the-component-by-the-data-s.md @ v0.50.0'
 ---
 
 # Rule 34: Choose the component by the data's shape
@@ -69,4 +69,4 @@ Per-source classification (Prefect runs and logs, AWX job events,
 Elasticsearch, pod logs, generic REST), and the API facts behind
 each, are in `docs/remote-data.md`.
 
-From [.agents/rules/34-choose-the-component-by-the-data-s.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/34-choose-the-component-by-the-data-s.md).
+From [.agents/rules/34-choose-the-component-by-the-data-s.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/34-choose-the-component-by-the-data-s.md).

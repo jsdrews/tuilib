@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/help
 description: 'Package help renders key-binding hints in two shapes: - Model — the one-line footer the app shell paints into the statusbar''s left slot.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/help
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/help
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-help-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/help
-  title: github.com/jsdrews/tuilib/pkg/help source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/help
+  title: github.com/jsdrews/tuilib/pkg/help source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/help
 ---
 
@@ -80,4 +80,4 @@ type Section struct{ ... }
 type Sectioned interface{ ... }
 ```
 
-Source: [pkg/help](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/help) at v0.49.0.
+Source: [pkg/help](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/help) at v0.50.0.

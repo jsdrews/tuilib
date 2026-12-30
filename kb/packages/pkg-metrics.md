@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/metrics
 description: Package metrics renders small inline summaries — status badges, ratios, progress bars, sparklines — sized to fit inside list rows, table cells, or inspector values without breaking outer SGR state.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/metrics
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/metrics
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-metrics-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/metrics
-  title: github.com/jsdrews/tuilib/pkg/metrics source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/metrics
+  title: github.com/jsdrews/tuilib/pkg/metrics source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/metrics
 ---
 
@@ -58,4 +58,4 @@ func Spark(values []float64, width int) string
 func SparkStyled(values []float64, width int, color int) string
 ```
 
-Source: [pkg/metrics](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/metrics) at v0.49.0.
+Source: [pkg/metrics](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/metrics) at v0.50.0.

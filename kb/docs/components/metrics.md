@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Metrics
 description: '`pkg/metrics` renders small inline summaries that fit in a list row, a table cell or an inspector value.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/metrics.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/metrics.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-metrics-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/metrics.md
-  title: 'tuilib: docs/components/metrics.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/metrics.md
+  title: 'tuilib: docs/components/metrics.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/metrics.md
 ---
 

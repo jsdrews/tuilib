@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-02-describe-layout-declaratively-not-with-m-h-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/02-describe-layout-declaratively-not-with-m-h.md
-  title: 'tuilib: .agents/rules/02-describe-layout-declaratively-not-with-m-h.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/02-describe-layout-declaratively-not-with-m-h.md
+  title: 'tuilib: .agents/rules/02-describe-layout-declaratively-not-with-m-h.md @ v0.50.0'
 ---
 
 # Rule 2: Describe layout declaratively, not with `m.h - N` math
@@ -28,4 +28,4 @@ A rect carries absolute position as well as size, which is what lets
 components answer mouse events without any marker injection — see
 rule 28.
 
-From [.agents/rules/02-describe-layout-declaratively-not-with-m-h.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/02-describe-layout-declaratively-not-with-m-h.md).
+From [.agents/rules/02-describe-layout-declaratively-not-with-m-h.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/02-describe-layout-declaratively-not-with-m-h.md).

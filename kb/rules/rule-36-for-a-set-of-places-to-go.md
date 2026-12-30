@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-36-for-a-set-of-places-to-go-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/36-for-a-set-of-places-to-go.md
-  title: 'tuilib: .agents/rules/36-for-a-set-of-places-to-go.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/36-for-a-set-of-places-to-go.md
+  title: 'tuilib: .agents/rules/36-for-a-set-of-places-to-go.md @ v0.50.0'
 ---
 
 # Rule 36: For a set of places to go, use `pkg/menu`; file verbs with `Action.Group`
@@ -68,4 +68,4 @@ which is called against each new theme. Likewise `app.Options.Glyphs`
 rides on every theme the shell composes, so its own overlays match. See `examples/navigation` and
 `docs/components/menu.md`.
 
-From [.agents/rules/36-for-a-set-of-places-to-go.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/36-for-a-set-of-places-to-go.md).
+From [.agents/rules/36-for-a-set-of-places-to-go.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/36-for-a-set-of-places-to-go.md).

@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-16-enter-means-open-the-focused-selection-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/16-enter-means-open-the-focused-selection.md
-  title: 'tuilib: .agents/rules/16-enter-means-open-the-focused-selection.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/16-enter-means-open-the-focused-selection.md
+  title: 'tuilib: .agents/rules/16-enter-means-open-the-focused-selection.md @ v0.50.0'
 ---
 
 # Rule 16: Enter means "open the focused selection."
@@ -52,4 +52,4 @@ an enter `KeyMsg` will silently do nothing on double click. A
 *single* click only focuses and moves the cursor — it must always be
 safe to explore with.
 
-From [.agents/rules/16-enter-means-open-the-focused-selection.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/16-enter-means-open-the-focused-selection.md).
+From [.agents/rules/16-enter-means-open-the-focused-selection.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/16-enter-means-open-the-focused-selection.md).

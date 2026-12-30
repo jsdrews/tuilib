@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Toggle
 description: '`pkg/toggle` is a yes/no selector: two labeled buttons side by side in a bordered pane, with the question on the border.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/toggle.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/toggle.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-toggle-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/toggle.md
-  title: 'tuilib: docs/components/toggle.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/toggle.md
+  title: 'tuilib: docs/components/toggle.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/toggle.md
 ---
 

@@ -2,7 +2,7 @@
 type: Go Package
 title: internal/cmdtest
 description: Package cmdtest runs tea commands in tests without waiting on timers.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/cmdtest
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/cmdtest
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-cmdtest-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/cmdtest
-  title: github.com/jsdrews/tuilib/internal/cmdtest source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/cmdtest
+  title: github.com/jsdrews/tuilib/internal/cmdtest source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/cmdtest
 ---
 
@@ -46,4 +46,4 @@ const Grace = 20 * time.Millisecond
 func Run(cmd tea.Cmd) []tea.Msg
 ```
 
-Source: [internal/cmdtest](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/cmdtest) at v0.49.0.
+Source: [internal/cmdtest](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/cmdtest) at v0.50.0.

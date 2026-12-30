@@ -2,7 +2,7 @@
 type: Design Document
 title: Output log — design
 description: '`app.Info` / `app.Error` are the only feedback channel a screen has, and they land in the statusbar''s center slot — one line, width `w - left - right`, wiped by `statusbar.Update` on the next `tea.KeyMsg`.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/output-log.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/output-log.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-output-log-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/output-log.md
-  title: 'tuilib: docs/output-log.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/output-log.md
+  title: 'tuilib: docs/output-log.md @ v0.50.0'
 x-okfgen-repo-path: docs/output-log.md
 x-okfgen-design-status: implemented. See "Changed during implementation" at the bottom for
 ---

@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/tab
 description: Package tab provides a tabbed container that hosts multiple screen.Screen bodies inside one parent screen.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tab
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tab
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-tab-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tab
-  title: github.com/jsdrews/tuilib/pkg/tab source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tab
+  title: github.com/jsdrews/tuilib/pkg/tab source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/tab
 ---
 
@@ -72,4 +72,4 @@ type StripPos int
 type Tab struct{ ... }
 ```
 
-Source: [pkg/tab](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/tab) at v0.49.0.
+Source: [pkg/tab](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/tab) at v0.50.0.

@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/banner
 description: Package banner draws a title in large block letters with a drop shadow, its faces swept by a colour gradient — the heading of an intro or sign-in screen.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/banner
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/banner
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-banner-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/banner
-  title: github.com/jsdrews/tuilib/pkg/banner source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/banner
+  title: github.com/jsdrews/tuilib/pkg/banner source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/banner
 ---
 
@@ -63,4 +63,4 @@ type Model struct{ ... }
 type Options struct{ ... }
 ```
 
-Source: [pkg/banner](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/banner) at v0.49.0.
+Source: [pkg/banner](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/banner) at v0.50.0.

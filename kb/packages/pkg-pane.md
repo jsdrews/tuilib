@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/pane
 description: Package pane provides a bordered, titled, scrollable region for Bubble Tea TUIs.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/pane
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/pane
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-pane-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/pane
-  title: github.com/jsdrews/tuilib/pkg/pane source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/pane
+  title: github.com/jsdrews/tuilib/pkg/pane source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/pane
 ---
 
@@ -60,4 +60,4 @@ type Pane struct{ ... }
 type SlotBracketStyle = surface.Brackets
 ```
 
-Source: [pkg/pane](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/pane) at v0.49.0.
+Source: [pkg/pane](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/pane) at v0.50.0.

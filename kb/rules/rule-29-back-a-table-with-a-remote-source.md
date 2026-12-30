@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-29-back-a-table-with-a-remote-source-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/29-back-a-table-with-a-remote-source.md
-  title: 'tuilib: .agents/rules/29-back-a-table-with-a-remote-source.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/29-back-a-table-with-a-remote-source.md
+  title: 'tuilib: .agents/rules/29-back-a-table-with-a-remote-source.md @ v0.50.0'
 ---
 
 # Rule 29: Back a table with a remote source via `pkg/source`, and let scrolling be the pagination
@@ -150,4 +150,4 @@ arrive under them. Don't add `n`/`p` page keys — they collide with
 rule 25's reservations and impose a second navigation model on a
 component that already scrolls. See `examples/remotedata/records`.
 
-From [.agents/rules/29-back-a-table-with-a-remote-source.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/29-back-a-table-with-a-remote-source.md).
+From [.agents/rules/29-back-a-table-with-a-remote-source.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/29-back-a-table-with-a-remote-source.md).

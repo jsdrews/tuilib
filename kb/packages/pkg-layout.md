@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/layout
 description: Package layout is a tiny declarative engine for composing Bubble Tea view strings.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/layout
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/layout
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-layout-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/layout
-  title: github.com/jsdrews/tuilib/pkg/layout source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/layout
+  title: github.com/jsdrews/tuilib/pkg/layout source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/layout
 ---
 
@@ -78,4 +78,4 @@ type RenderFunc func(r geom.Rect) string
 type Sizer interface{ ... }
 ```
 
-Source: [pkg/layout](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/layout) at v0.49.0.
+Source: [pkg/layout](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/layout) at v0.50.0.

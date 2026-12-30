@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/list
 description: Package list provides a cursor-driven, optionally filterable list inside a bordered pane.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/list
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/list
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-list-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/list
-  title: github.com/jsdrews/tuilib/pkg/list source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/list
+  title: github.com/jsdrews/tuilib/pkg/list source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/list
 ---
 
@@ -60,4 +60,4 @@ type SelectedChangedMsg struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/list](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/list) at v0.49.0.
+Source: [pkg/list](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/list) at v0.50.0.

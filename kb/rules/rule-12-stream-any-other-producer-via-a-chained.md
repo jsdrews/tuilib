@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-12-stream-any-other-producer-via-a-chained-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/12-stream-any-other-producer-via-a-chained.md
-  title: 'tuilib: .agents/rules/12-stream-any-other-producer-via-a-chained.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/12-stream-any-other-producer-via-a-chained.md
+  title: 'tuilib: .agents/rules/12-stream-any-other-producer-via-a-chained.md @ v0.50.0'
 ---
 
 # Rule 12: Stream any other producer via a chained `tea.Cmd`
@@ -28,4 +28,4 @@ mutation flows through `Update`, which is what keeps the value
 receiver honest. `pkg/runner`'s `stream` is that pattern if you want
 a reference implementation.
 
-From [.agents/rules/12-stream-any-other-producer-via-a-chained.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/12-stream-any-other-producer-via-a-chained.md).
+From [.agents/rules/12-stream-any-other-producer-via-a-chained.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/12-stream-any-other-producer-via-a-chained.md).

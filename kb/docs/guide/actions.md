@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Verbs and multi-select
 description: A screen's verbs (restart, delete, sync, view logs) are declared as data and shown in a menu, not bound to letters.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/actions.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/actions.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-actions-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/actions.md
-  title: 'tuilib: docs/guide/actions.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/actions.md
+  title: 'tuilib: docs/guide/actions.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/actions.md
 ---
 

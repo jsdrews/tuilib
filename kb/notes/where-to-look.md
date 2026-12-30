@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Where to look
 description: Notes on each part of the library and where its details live.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/where-to-look.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/where-to-look.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-where-to-look-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/where-to-look.md
-  title: 'tuilib: .agents/where-to-look.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/where-to-look.md
+  title: 'tuilib: .agents/where-to-look.md @ v0.50.0'
 x-okfgen-repo-path: .agents/where-to-look.md
 ---
 

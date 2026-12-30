@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-23-for-stop-and-acknowledge-modals-use-pkg-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md
-  title: 'tuilib: .agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md
+  title: 'tuilib: .agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md @ v0.50.0'
 ---
 
 # Rule 23: For "stop and acknowledge" modals, use `pkg/alert`
@@ -40,4 +40,4 @@ centers itself inside whatever bounds it gets, so the outer
 `IsCapturingKeys`, `Help()` composition, and ZStack placement all
 follow rule 22. See `examples/workbench`.
 
-From [.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md).
+From [.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/23-for-stop-and-acknowledge-modals-use-pkg.md).

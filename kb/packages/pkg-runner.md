@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/runner
 description: Package runner runs work from inside a Bubble Tea program, in three shapes that differ in what happens to the terminal and to the output.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/runner
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/runner
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-runner-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/runner
-  title: github.com/jsdrews/tuilib/pkg/runner source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/runner
+  title: github.com/jsdrews/tuilib/pkg/runner source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/runner
 ---
 
@@ -96,4 +96,4 @@ type Options struct{ ... }
 type Result struct{ ... }
 ```
 
-Source: [pkg/runner](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/runner) at v0.49.0.
+Source: [pkg/runner](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/runner) at v0.50.0.

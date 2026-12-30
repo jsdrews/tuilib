@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-38-a-form-is-one-card-let-it-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/38-a-form-is-one-card-let-it.md
-  title: 'tuilib: .agents/rules/38-a-form-is-one-card-let-it.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/38-a-form-is-one-card-let-it.md
+  title: 'tuilib: .agents/rules/38-a-form-is-one-card-let-it.md @ v0.50.0'
 ---
 
 # Rule 38: A form is one card; let it size and place itself
@@ -44,4 +44,4 @@ answers with `Values.String` / `Bool` / `Strings`. Carry state across a
 theme swap with `State` / `Restore` (rule 4). See
 `examples/appearance/form` and `docs/components/form.md`.
 
-From [.agents/rules/38-a-form-is-one-card-let-it.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/38-a-form-is-one-card-let-it.md).
+From [.agents/rules/38-a-form-is-one-card-let-it.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/38-a-form-is-one-card-let-it.md).

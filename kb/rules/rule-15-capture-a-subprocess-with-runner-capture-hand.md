@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-15-capture-a-subprocess-with-runner-capture-hand-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md
-  title: 'tuilib: .agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md
+  title: 'tuilib: .agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md @ v0.50.0'
 ---
 
 # Rule 15: Capture a subprocess with `runner.Capture`, hand it the terminal with `runner.Run`
@@ -38,4 +38,4 @@ given real OS pipes, process-group kills and a bounded channel.
 `examples/processes` matches the three message cases and nothing else:
 no plumbing.
 
-From [.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md).
+From [.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/15-capture-a-subprocess-with-runner-capture-hand.md).

@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Packages
 description: The non-visual packages, and the shell-level ones whose surface isn't covered on a component page.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/reference/packages.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/reference/packages.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-reference-packages-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/reference/packages.md
-  title: 'tuilib: docs/reference/packages.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/reference/packages.md
+  title: 'tuilib: docs/reference/packages.md @ v0.50.0'
 x-okfgen-repo-path: docs/reference/packages.md
 ---
 

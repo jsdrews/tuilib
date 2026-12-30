@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/filter
 description: Package filter provides a single-line textinput wrapped in a pane — the "press / to search, enter to commit, esc to clear" pattern every TUI eventually needs.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/filter
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/filter
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-filter-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/filter
-  title: github.com/jsdrews/tuilib/pkg/filter source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/filter
+  title: github.com/jsdrews/tuilib/pkg/filter source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/filter
 ---
 
@@ -49,4 +49,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/filter](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/filter) at v0.49.0.
+Source: [pkg/filter](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/filter) at v0.50.0.

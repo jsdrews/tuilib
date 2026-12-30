@@ -2,7 +2,7 @@
 type: Design Document
 title: Actions and reserved keys — design
 description: Three complaints, one shape underneath.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/actions.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/actions.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-docs-actions-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/actions.md
-  title: 'tuilib: docs/actions.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/actions.md
+  title: 'tuilib: docs/actions.md @ v0.50.0'
 x-okfgen-repo-path: docs/actions.md
 x-okfgen-design-status: implemented, except `pkg/keys` and rule 31, which are independent
 ---

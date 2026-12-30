@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/appearance
 description: 'Package appearance is the look showcase: palettes, surfaces, glyphs and the components whose subject is how they are drawn, so a change that breaks an older look shows up where you can see it.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-appearance
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance
-  title: tuilib examples/appearance @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance
+  title: tuilib examples/appearance @ v0.50.0
 ---
 
 # examples/appearance
@@ -38,4 +38,4 @@ package beside this one.
 
 It builds on [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/palette](/packages/pkg-palette.md), [pkg/screen](/packages/pkg-screen.md), [pkg/surface](/packages/pkg-surface.md), [pkg/tab](/packages/pkg-tab.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/appearance` from the tuilib repo. Files: [appearance.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/appearance/appearance.go).
+Run it with `go run ./examples/appearance` from the tuilib repo. Files: [appearance.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/appearance/appearance.go).

@@ -60,6 +60,8 @@ a foreground for good outcomes.``
 
 ## Unreleased
 
+## v0.50.0 - 2026-12-30
+
 ### Added
 
 - `kb/`, an [OKF](https://github.com/open-knowledge-format/open-knowledge-format) knowledge bundle for coding agents: glossary, rules, anti-patterns, packages (with the rules that name each one), examples and docs. It ships in the module, matching the version you build against: `$(go list -m -f '{{.Dir}}' github.com/jsdrews/tuilib)/kb/index.md`. `skills/tuilib/SKILL.md` is an agent skill for finding and reading it; see README § For agents.

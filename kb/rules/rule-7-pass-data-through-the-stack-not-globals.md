@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-07-pass-data-through-the-stack-not-globals-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/07-pass-data-through-the-stack-not-globals.md
-  title: 'tuilib: .agents/rules/07-pass-data-through-the-stack-not-globals.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/07-pass-data-through-the-stack-not-globals.md
+  title: 'tuilib: .agents/rules/07-pass-data-through-the-stack-not-globals.md @ v0.50.0'
 ---
 
 # Rule 7: Pass data through the stack, not globals
@@ -22,4 +22,4 @@ Child → parent: `screen.Pop(result)`. The newly-active parent receives
 the value in `OnEnter(result any)` — that's where you rebuild UI that
 depends on it. On the initial push `OnEnter` fires with `nil`.
 
-From [.agents/rules/07-pass-data-through-the-stack-not-globals.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/07-pass-data-through-the-stack-not-globals.md).
+From [.agents/rules/07-pass-data-through-the-stack-not-globals.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/07-pass-data-through-the-stack-not-globals.md).

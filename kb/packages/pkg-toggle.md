@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/toggle
 description: Package toggle provides a yes/no (boolean) selector wrapped in a pane — two labelled buttons rendered side-by-side with the active side highlighted, inside a bordered titled box.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/toggle
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/toggle
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-toggle-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/toggle
-  title: github.com/jsdrews/tuilib/pkg/toggle source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/toggle
+  title: github.com/jsdrews/tuilib/pkg/toggle source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/toggle
 ---
 
@@ -55,4 +55,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/toggle](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/toggle) at v0.49.0.
+Source: [pkg/toggle](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/toggle) at v0.50.0.

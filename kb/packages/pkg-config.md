@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/config
 description: 'Package config carries the user-supplied YAML config that any tuilib component can consult: the starting palette and surface, block-glyph support, the double-click window.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/config
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/config
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-config-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/config
-  title: github.com/jsdrews/tuilib/pkg/config source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/config
+  title: github.com/jsdrews/tuilib/pkg/config source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/config
 ---
 
@@ -60,4 +60,4 @@ type Config struct{ ... }
     func LoadFrom(path string) (Config, error)
 ```
 
-Source: [pkg/config](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/config) at v0.49.0.
+Source: [pkg/config](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/config) at v0.50.0.

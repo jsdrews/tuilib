@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Form
 description: '`pkg/form` is a form drawn as one card.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/form.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/form.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-form-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/form.md
-  title: 'tuilib: docs/components/form.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/form.md
+  title: 'tuilib: docs/components/form.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/form.md
 ---
 

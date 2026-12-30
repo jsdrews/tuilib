@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/menu
 description: 'Package menu is a grouped, filterable list of things to open: the sections of an app, the screens a home page leads to.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/menu
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/menu
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-menu-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/menu
-  title: github.com/jsdrews/tuilib/pkg/menu source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/menu
+  title: github.com/jsdrews/tuilib/pkg/menu source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/menu
 ---
 
@@ -67,4 +67,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/menu](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/menu) at v0.49.0.
+Source: [pkg/menu](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/menu) at v0.50.0.

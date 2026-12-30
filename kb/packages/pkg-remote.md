@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/remote
 description: Package remote binds a component to a remote source, so a screen supplies only what varies between APIs — the fetch — and nothing of the routing between them.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/remote
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/remote
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-pkg-remote-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/remote
-  title: github.com/jsdrews/tuilib/pkg/remote source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/remote
+  title: github.com/jsdrews/tuilib/pkg/remote source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/remote
 ---
 
@@ -85,4 +85,4 @@ type Table struct{ ... }
 type Window struct{ ... }
 ```
 
-Source: [pkg/remote](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/remote) at v0.49.0.
+Source: [pkg/remote](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/remote) at v0.50.0.

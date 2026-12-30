@@ -2,7 +2,7 @@
 type: Design Document
 title: Surfaces — spec
 description: '> A surface is how a component''s edge and body are drawn.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/surfaces.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/surfaces.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-surfaces-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/surfaces.md
-  title: 'tuilib: docs/surfaces.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/surfaces.md
+  title: 'tuilib: docs/surfaces.md @ v0.50.0'
 x-okfgen-repo-path: docs/surfaces.md
 x-okfgen-design-status: built. Every decision here was made on the map
 ---

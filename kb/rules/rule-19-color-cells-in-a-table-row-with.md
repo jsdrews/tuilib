@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-19-color-cells-in-a-table-row-with-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/19-color-cells-in-a-table-row-with.md
-  title: 'tuilib: .agents/rules/19-color-cells-in-a-table-row-with.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/19-color-cells-in-a-table-row-with.md
+  title: 'tuilib: .agents/rules/19-color-cells-in-a-table-row-with.md @ v0.50.0'
 ---
 
 # Rule 19: Color cells in a table row with `ansi.CellColor`, not full lipgloss backgrounds
@@ -43,4 +43,4 @@ OSC envelope across truncation. `ansi.ExtractHyperlink(cell)`
 pulls the URL back out when the screen needs to handle "open in
 browser" programmatically rather than via terminal click.
 
-From [.agents/rules/19-color-cells-in-a-table-row-with.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/19-color-cells-in-a-table-row-with.md).
+From [.agents/rules/19-color-cells-in-a-table-row-with.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/19-color-cells-in-a-table-row-with.md).

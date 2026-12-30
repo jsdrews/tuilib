@@ -2,7 +2,7 @@
 type: Documentation Page
 title: TextView
 description: '`pkg/textview` is a read-only viewer for a static document: a rendered README, a diff, `kubectl describe` output, an API response body.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/textview.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/textview.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-textview-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/textview.md
-  title: 'tuilib: docs/components/textview.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/textview.md
+  title: 'tuilib: docs/components/textview.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/textview.md
 ---
 

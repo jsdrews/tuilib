@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-06-forward-every-tea-msg-to-embedded-components-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/06-forward-every-tea-msg-to-embedded-components.md
-  title: 'tuilib: .agents/rules/06-forward-every-tea-msg-to-embedded-components.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/06-forward-every-tea-msg-to-embedded-components.md
+  title: 'tuilib: .agents/rules/06-forward-every-tea-msg-to-embedded-components.md @ v0.50.0'
 ---
 
 # Rule 6: Forward every `tea.Msg` to embedded components
@@ -41,4 +41,4 @@ it landed in acts. `pkg/tab` inverts the second half: mouse goes to
 the *active body only*, because hidden bodies aren't on screen
 (rule 21).
 
-From [.agents/rules/06-forward-every-tea-msg-to-embedded-components.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/06-forward-every-tea-msg-to-embedded-components.md).
+From [.agents/rules/06-forward-every-tea-msg-to-embedded-components.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/06-forward-every-tea-msg-to-embedded-components.md).

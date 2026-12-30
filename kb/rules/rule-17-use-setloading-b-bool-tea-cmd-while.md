@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-17-use-setloading-b-bool-tea-cmd-while-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md
-  title: 'tuilib: .agents/rules/17-use-setloading-b-bool-tea-cmd-while.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md
+  title: 'tuilib: .agents/rules/17-use-setloading-b-bool-tea-cmd-while.md @ v0.50.0'
 ---
 
 # Rule 17: Use `SetLoading(b bool) tea.Cmd` while data is in flight
@@ -29,4 +29,4 @@ result instead of overlaying it. Theme builders set `SpinnerStyle`
 from `Theme.Accent`; override only when you need a different color.
 See `examples/liveops`.
 
-From [.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md).
+From [.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/17-use-setloading-b-bool-tea-cmd-while.md).

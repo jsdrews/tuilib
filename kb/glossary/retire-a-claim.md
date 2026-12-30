@@ -11,7 +11,7 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-context-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md
   title: tuilib glossary (CONTEXT.md)
 ---
 
@@ -19,4 +19,4 @@ sources:
 
 An [observation](/glossary/observation.md) ends a [claim](/glossary/claim.md) without confirming it — because the [key](/glossary/key.md) [settled](/glossary/settled.md) at a different value than it had when claimed, or because the claim ran out of uninformative observations to wait through.
 
-Glossary section: Row activity. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/CONTEXT.md).
+Glossary section: Row activity. From [CONTEXT.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/CONTEXT.md).

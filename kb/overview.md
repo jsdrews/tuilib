@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T21:28:50Z'
 sources:
 - id: tuilib-docs-architecture-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/architecture.md
-  title: 'tuilib: docs/architecture.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/architecture.md
+  title: 'tuilib: docs/architecture.md @ v0.50.0'
 ---
 
 # tuilib
@@ -41,7 +41,7 @@ Rules 30 and 31 have no page: they are reserved by the
 
 ## How messages flow
 
-_Excerpt from [docs/architecture.md](/docs/architecture.md) § How messages flow @ v0.49.0._[^tuilib-docs-architecture-md]
+_Excerpt from [docs/architecture.md](/docs/architecture.md) § How messages flow @ v0.50.0._[^tuilib-docs-architecture-md]
 
 Bubble Tea delivers every message to `app.Model.Update`. From there:
 
@@ -67,7 +67,7 @@ Bubble Tea delivers every message to `app.Model.Update`. From there:
 
 ## Package map
 
-_Excerpt from [docs/architecture.md](/docs/architecture.md) § Package map @ v0.49.0._[^tuilib-docs-architecture-md]
+_Excerpt from [docs/architecture.md](/docs/architecture.md) § Package map @ v0.50.0._[^tuilib-docs-architecture-md]
 
 | Layer | Packages |
 |---|---|
@@ -85,4 +85,4 @@ _Excerpt from [docs/architecture.md](/docs/architecture.md) § Package map @ v0.
 Leaf packages (`geom`, `query`, `glyph`, `activity`, `runner`) import
 nothing else from tuilib, so any package can depend on them without a cycle.
 
-[^tuilib-docs-architecture-md]: tuilib: docs/architecture.md @ v0.49.0
+[^tuilib-docs-architecture-md]: tuilib: docs/architecture.md @ v0.50.0

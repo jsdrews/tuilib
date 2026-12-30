@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-32-for-multi-select-set-options-markable-and-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/32-for-multi-select-set-options-markable-and.md
-  title: 'tuilib: .agents/rules/32-for-multi-select-set-options-markable-and.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/32-for-multi-select-set-options-markable-and.md
+  title: 'tuilib: .agents/rules/32-for-multi-select-set-options-markable-and.md @ v0.50.0'
 ---
 
 # Rule 32: For multi-select, set `Options.Markable` and read `Selection()`
@@ -85,4 +85,4 @@ selection belong in an `action.Set`, not on letter keys. (Rules 30 and
 31 are reserved by `docs/actions.md` for `pkg/action` and the reserved-
 key table, both shipped but not yet written up here.)
 
-From [.agents/rules/32-for-multi-select-set-options-markable-and.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/32-for-multi-select-set-options-markable-and.md).
+From [.agents/rules/32-for-multi-select-set-options-markable-and.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/32-for-multi-select-set-options-markable-and.md).

@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/remotedata/anchored
 description: 'Package anchored demonstrates pkg/eventlog over Anchored data: a log index read the way Elasticsearch (behind ECK) is read past its first 10,000 hits — with searchafter, over HTTP, against demoapi''s POST /logs-app/search.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/anchored
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/anchored
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-remotedata-anchored
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/anchored
-  title: tuilib examples/remotedata/anchored @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/anchored
+  title: tuilib examples/remotedata/anchored @ v0.50.0
 ---
 
 # examples/remotedata/anchored
@@ -50,4 +50,4 @@ not the TUI's. Enter opens a document; L cycles latency.
 
 It builds on [pkg/action](/packages/pkg-action.md), [pkg/app](/packages/pkg-app.md), [pkg/eventlog](/packages/pkg-eventlog.md), [pkg/form](/packages/pkg-form.md), [pkg/help](/packages/pkg-help.md), [pkg/inspector](/packages/pkg-inspector.md), [pkg/layout](/packages/pkg-layout.md), [pkg/remote](/packages/pkg-remote.md), [pkg/screen](/packages/pkg-screen.md), [pkg/source](/packages/pkg-source.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/remotedata/anchored` from the tuilib repo. Files: [anchored.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/remotedata/anchored/anchored.go).
+Run it with `go run ./examples/remotedata/anchored` from the tuilib repo. Files: [anchored.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/remotedata/anchored/anchored.go).

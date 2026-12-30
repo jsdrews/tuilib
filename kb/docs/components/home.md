@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Components
 description: Every component is a package under `pkg/` with an `Options` struct, a `New(Options)` constructor and the Bubble Tea `Init` / `Update` / `View` methods.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/index.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/index.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-index-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/index.md
-  title: 'tuilib: docs/components/index.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/index.md
+  title: 'tuilib: docs/components/index.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/index.md
 ---
 

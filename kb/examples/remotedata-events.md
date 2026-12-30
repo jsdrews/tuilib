@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/remotedata/events
 description: 'Package events demonstrates pkg/eventlog over Seekable, Growing data: an AWX job''s events, read over HTTP from demoapi''s AWX-shaped endpoints (/api/v2/jobs/{id}/jobevents/).'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/events
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/events
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-remotedata-events
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/events
-  title: tuilib examples/remotedata/events @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/events
+  title: tuilib examples/remotedata/events @ v0.50.0
 ---
 
 # examples/remotedata/events
@@ -49,4 +49,4 @@ asks AWX for the next match. Enter opens an event's fields in an inspector.
 
 It builds on [pkg/app](/packages/pkg-app.md), [pkg/eventlog](/packages/pkg-eventlog.md), [pkg/help](/packages/pkg-help.md), [pkg/inspector](/packages/pkg-inspector.md), [pkg/layout](/packages/pkg-layout.md), [pkg/remote](/packages/pkg-remote.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/remotedata/events` from the tuilib repo. Files: [events.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/remotedata/events/events.go).
+Run it with `go run ./examples/remotedata/events` from the tuilib repo. Files: [events.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/remotedata/events/events.go).

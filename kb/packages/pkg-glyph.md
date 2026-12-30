@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/glyph
 description: Package glyph collects the single-character marks tuilib components draw — row cursors, expand arrows, scrollbar thumbs, rules, sort indicators — into one vocabulary so a theme can set them once and every component agrees.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/glyph
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/glyph
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-glyph-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/glyph
-  title: github.com/jsdrews/tuilib/pkg/glyph source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/glyph
+  title: github.com/jsdrews/tuilib/pkg/glyph source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/glyph
 ---
 
@@ -50,4 +50,4 @@ type Set struct{ ... }
     func Default() Set
 ```
 
-Source: [pkg/glyph](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/glyph) at v0.49.0.
+Source: [pkg/glyph](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/glyph) at v0.50.0.

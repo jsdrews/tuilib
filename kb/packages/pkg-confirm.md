@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/confirm
 description: Package confirm provides a modal yes/no dialog component.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/confirm
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/confirm
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-confirm-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/confirm
-  title: github.com/jsdrews/tuilib/pkg/confirm source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/confirm
+  title: github.com/jsdrews/tuilib/pkg/confirm source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/confirm
 ---
 
@@ -72,4 +72,4 @@ type Model struct{ ... }
 type Options struct{ ... }
 ```
 
-Source: [pkg/confirm](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/confirm) at v0.49.0.
+Source: [pkg/confirm](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/confirm) at v0.50.0.

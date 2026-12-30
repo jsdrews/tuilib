@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-27-compose-multi-component-focus-with-pkg-focus-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md
-  title: 'tuilib: .agents/rules/27-compose-multi-component-focus-with-pkg-focus.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md
+  title: 'tuilib: .agents/rules/27-compose-multi-component-focus-with-pkg-focus.md @ v0.50.0'
 ---
 
 # Rule 27: Compose multi-component focus with `pkg/focus`, not an int
@@ -86,4 +86,4 @@ true. Tabbing out of a half-typed filter would strand it, and
 field with enter or esc, then cycle. `examples/workbench`, with four
 filterable panes on one screen, is the shape these rules exist for.
 
-From [.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md).
+From [.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/27-compose-multi-component-focus-with-pkg-focus.md).

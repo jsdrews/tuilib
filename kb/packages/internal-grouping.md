@@ -2,7 +2,7 @@
 type: Go Package
 title: internal/grouping
 description: 'Package grouping lays items out under group headers for the two menus that draw them, pkg/menu and pkg/action''s Menu, so both follow one set of rules: - headers appear only when the items name two or more groups; - groups appear in the order first seen, header text as written; - items without a gro…'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/grouping
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/grouping
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-internal-grouping-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/grouping
-  title: github.com/jsdrews/tuilib/internal/grouping source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/grouping
+  title: github.com/jsdrews/tuilib/internal/grouping source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/internal/grouping
 ---
 
@@ -57,4 +57,4 @@ type Row struct{ ... }
 type Styles struct{ ... }
 ```
 
-Source: [internal/grouping](https://github.com/jsdrews/tuilib/tree/v0.49.0/internal/grouping) at v0.49.0.
+Source: [internal/grouping](https://github.com/jsdrews/tuilib/tree/v0.50.0/internal/grouping) at v0.50.0.

@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/logview
 description: Package logview is a streaming text viewer with incremental search and keyboard navigation, wrapped in a pane.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/logview
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/logview
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-logview-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/logview
-  title: github.com/jsdrews/tuilib/pkg/logview source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/logview
+  title: github.com/jsdrews/tuilib/pkg/logview source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/logview
 ---
 
@@ -74,4 +74,4 @@ type Options struct{ ... }
 type State struct{ ... }
 ```
 
-Source: [pkg/logview](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/logview) at v0.49.0.
+Source: [pkg/logview](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/logview) at v0.50.0.

@@ -2,7 +2,7 @@
 type: Documentation Page
 title: List
 description: '`pkg/list` is a cursor over strings inside a pane, optionally filterable and markable.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/list.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/list.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-list-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/list.md
-  title: 'tuilib: docs/components/list.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/list.md
+  title: 'tuilib: docs/components/list.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/list.md
 ---
 

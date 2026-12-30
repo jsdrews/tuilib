@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-14-verbose-output-belongs-in-the-console-not-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/14-verbose-output-belongs-in-the-console-not.md
-  title: 'tuilib: .agents/rules/14-verbose-output-belongs-in-the-console-not.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/14-verbose-output-belongs-in-the-console-not.md
+  title: 'tuilib: .agents/rules/14-verbose-output-belongs-in-the-console-not.md @ v0.50.0'
 ---
 
 # Rule 14: Verbose output belongs in the console, not the statusbar
@@ -75,4 +75,4 @@ screen whose author happened to remember. The hint flips to "close
 output" while the console is open, since the same key does both.
 See `examples/processes` and rule 15.
 
-From [.agents/rules/14-verbose-output-belongs-in-the-console-not.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/14-verbose-output-belongs-in-the-console-not.md).
+From [.agents/rules/14-verbose-output-belongs-in-the-console-not.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/14-verbose-output-belongs-in-the-console-not.md).

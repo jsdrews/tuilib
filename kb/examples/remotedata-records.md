@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/remotedata/records
 description: 'Package records demonstrates a table over a real paged HTTP API, bound with pkg/remote: the screen writes the HTTP call and nothing else.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/records
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/records
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-remotedata-records
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata/records
-  title: tuilib examples/remotedata/records @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata/records
+  title: tuilib examples/remotedata/records @ v0.50.0
 ---
 
 # examples/remotedata/records
@@ -54,4 +54,4 @@ latency, and the usual j/k/g/G/^u/^d scroll through all 5,000 logical rows.
 
 It builds on [pkg/app](/packages/pkg-app.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/remote](/packages/pkg-remote.md), [pkg/screen](/packages/pkg-screen.md), [pkg/table](/packages/pkg-table.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/remotedata/records` from the tuilib repo. Files: [records.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/remotedata/records/records.go).
+Run it with `go run ./examples/remotedata/records` from the tuilib repo. Files: [records.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/remotedata/records/records.go).

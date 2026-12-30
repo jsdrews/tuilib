@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Tabs
 description: '`pkg/tab` hosts several `screen.Screen` bodies behind a one-row strip, inside one host screen.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/tabs.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/tabs.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-tabs-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/tabs.md
-  title: 'tuilib: docs/components/tabs.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/tabs.md
+  title: 'tuilib: docs/components/tabs.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/tabs.md
 ---
 

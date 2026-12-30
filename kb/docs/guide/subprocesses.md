@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Running subprocesses
 description: '`pkg/runner` runs work from inside a Bubble Tea program in three shapes.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/subprocesses.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/subprocesses.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-subprocesses-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/subprocesses.md
-  title: 'tuilib: docs/guide/subprocesses.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/subprocesses.md
+  title: 'tuilib: docs/guide/subprocesses.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/subprocesses.md
 ---
 

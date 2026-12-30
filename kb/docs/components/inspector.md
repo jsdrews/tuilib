@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Inspector
 description: '`pkg/inspector` shows one structured record as aligned label/value rows, with nested objects and arrays expandable underneath.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/inspector.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/inspector.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-inspector-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/inspector.md
-  title: 'tuilib: docs/components/inspector.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/inspector.md
+  title: 'tuilib: docs/components/inspector.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/inspector.md
 ---
 

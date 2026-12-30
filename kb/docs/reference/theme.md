@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Theme tokens
 description: '`palette.Palette` holds the colours.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/reference/theme.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/reference/theme.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-reference-theme-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/reference/theme.md
-  title: 'tuilib: docs/reference/theme.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/reference/theme.md
+  title: 'tuilib: docs/reference/theme.md @ v0.50.0'
 x-okfgen-repo-path: docs/reference/theme.md
 ---
 

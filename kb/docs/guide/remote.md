@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Remote data
 description: When the data lives behind an API and may be too large for one request, tuilib lets scrolling be the pagination.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/remote.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/remote.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-remote-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/remote.md
-  title: 'tuilib: docs/guide/remote.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/remote.md
+  title: 'tuilib: docs/guide/remote.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/remote.md
 ---
 

@@ -2,7 +2,7 @@
 okf_version: '0.3'
 title: tuilib knowledge bundle
 description: Vocabulary, rules, anti-patterns, packages, examples and docs for tuilib, a Go library for terminal UIs built on Bubble Tea. Use it to answer how-do-I and why questions while building an app with tuilib or working on tuilib itself.
-x-tuilib-version: v0.49.0
+x-tuilib-version: v0.50.0
 ---
 
 # tuilib knowledge bundle

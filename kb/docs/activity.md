@@ -2,7 +2,7 @@
 type: Design Document
 title: Row activity — design
 description: '> Superseded by activity-v2.md.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-docs-activity-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity.md
-  title: 'tuilib: docs/activity.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity.md
+  title: 'tuilib: docs/activity.md @ v0.50.0'
 x-okfgen-repo-path: docs/activity.md
 x-okfgen-design-status: implemented. `pkg/activity` (a leaf, under 300 lines of code),
 ---

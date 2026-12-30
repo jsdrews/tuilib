@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-37-record-every-change-a-consumer-can-observe-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/37-record-every-change-a-consumer-can-observe.md
-  title: 'tuilib: .agents/rules/37-record-every-change-a-consumer-can-observe.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/37-record-every-change-a-consumer-can-observe.md
+  title: 'tuilib: .agents/rules/37-record-every-change-a-consumer-can-observe.md @ v0.50.0'
 ---
 
 # Rule 37: Record every change a consumer can observe in `CHANGELOG.md`, in the same change
@@ -58,4 +58,4 @@ the file. Label a PR `skip-changelog` only when no consumer can observe
 the change: a refactor, a test, a comment. `task changelog` shows the
 version and notes the next release would carry.
 
-From [.agents/rules/37-record-every-change-a-consumer-can-observe.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/37-record-every-change-a-consumer-can-observe.md).
+From [.agents/rules/37-record-every-change-a-consumer-can-observe.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/37-record-every-change-a-consumer-can-observe.md).

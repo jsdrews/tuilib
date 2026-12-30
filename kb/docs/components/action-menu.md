@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Action menu
 description: '`pkg/action` turns a screen''s verbs into data (an `action.Set`) and renders them in `action.Menu`: a bordered picker that sizes itself to its content, anchors where the user right-clicked or centers itself for the keyboard, shows unavailable verbs dimmed with a reason, and resolves to a `ChosenMsg`.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/action-menu.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/action-menu.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T21:08:44Z'
 sources:
 - id: tuilib-docs-components-action-menu-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/action-menu.md
-  title: 'tuilib: docs/components/action-menu.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/action-menu.md
+  title: 'tuilib: docs/components/action-menu.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/action-menu.md
 ---
 

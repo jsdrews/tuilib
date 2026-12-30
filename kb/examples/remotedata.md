@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/remotedata
 description: 'Package remotedata is the remote-data showcase: data too large for one request, one tab per shape (rule 34), each read from demoapi over HTTP the way the real API is read.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-remotedata
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/remotedata
-  title: tuilib examples/remotedata @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/remotedata
+  title: tuilib examples/remotedata @ v0.50.0
 ---
 
 # examples/remotedata
@@ -42,4 +42,4 @@ tested alone.
 
 It builds on [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/screen](/packages/pkg-screen.md), [pkg/tab](/packages/pkg-tab.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/remotedata` from the tuilib repo. Files: [remotedata.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/remotedata/remotedata.go).
+Run it with `go run ./examples/remotedata` from the tuilib repo. Files: [remotedata.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/remotedata/remotedata.go).

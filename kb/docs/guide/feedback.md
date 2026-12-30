@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Feedback and the console
 description: tuilib has three weights of feedback.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/feedback.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/feedback.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-guide-feedback-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/guide/feedback.md
-  title: 'tuilib: docs/guide/feedback.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/guide/feedback.md
+  title: 'tuilib: docs/guide/feedback.md @ v0.50.0'
 x-okfgen-repo-path: docs/guide/feedback.md
 ---
 

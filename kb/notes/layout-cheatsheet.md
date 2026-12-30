@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Layout cheat sheet
 description: 'A `geom.Rect` is `{X, Y, W, H, Gen}`: absolute terminal position, size, and the render generation it was stamped in.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/layout-cheatsheet.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/layout-cheatsheet.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-layout-cheatsheet-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/layout-cheatsheet.md
-  title: 'tuilib: .agents/layout-cheatsheet.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/layout-cheatsheet.md
+  title: 'tuilib: .agents/layout-cheatsheet.md @ v0.50.0'
 x-okfgen-repo-path: .agents/layout-cheatsheet.md
 ---
 

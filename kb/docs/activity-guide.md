@@ -2,7 +2,7 @@
 type: Documentation Page
 title: 'Row activity: developer guide'
 description: Show a spinner on the rows of a `pkg/table`, `pkg/list` or `pkg/tree` that are being worked on, whether the work was started by the user or by something else.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity-guide.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity-guide.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T21:08:44Z'
 sources:
 - id: tuilib-docs-activity-guide-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity-guide.md
-  title: 'tuilib: docs/activity-guide.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity-guide.md
+  title: 'tuilib: docs/activity-guide.md @ v0.50.0'
 x-okfgen-repo-path: docs/activity-guide.md
 ---
 

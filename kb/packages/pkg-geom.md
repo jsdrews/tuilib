@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/geom
 description: Package geom carries the geometry primitives shared by pkg/layout and the components it places.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/geom
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/geom
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-geom-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/geom
-  title: github.com/jsdrews/tuilib/pkg/geom source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/geom
+  title: github.com/jsdrews/tuilib/pkg/geom source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/geom
 ---
 
@@ -76,4 +76,4 @@ type Rect struct{ ... }
     func New(x, y, w, h int) Rect
 ```
 
-Source: [pkg/geom](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/geom) at v0.49.0.
+Source: [pkg/geom](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/geom) at v0.50.0.

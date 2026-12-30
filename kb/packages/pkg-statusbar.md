@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/statusbar
 description: Package statusbar renders a one-line status strip with left/center/right slots, modeled on pug's footer.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/statusbar
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/statusbar
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-statusbar-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/statusbar
-  title: github.com/jsdrews/tuilib/pkg/statusbar source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/statusbar
+  title: github.com/jsdrews/tuilib/pkg/statusbar source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/statusbar
 ---
 
@@ -49,4 +49,4 @@ type Model struct{ ... }
 type Options struct{ ... }
 ```
 
-Source: [pkg/statusbar](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/statusbar) at v0.49.0.
+Source: [pkg/statusbar](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/statusbar) at v0.50.0.

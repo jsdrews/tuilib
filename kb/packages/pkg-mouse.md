@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/mouse
 description: Package mouse carries the mouse event tuilib components actually handle, and the click-counting that turns raw presses into single and double clicks.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/mouse
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/mouse
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-mouse-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/mouse
-  title: github.com/jsdrews/tuilib/pkg/mouse source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/mouse
+  title: github.com/jsdrews/tuilib/pkg/mouse source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/mouse
 ---
 
@@ -63,4 +63,4 @@ type Tracker struct{ ... }
     func NewTracker(interval time.Duration) Tracker
 ```
 
-Source: [pkg/mouse](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/mouse) at v0.49.0.
+Source: [pkg/mouse](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/mouse) at v0.50.0.

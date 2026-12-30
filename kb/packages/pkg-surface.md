@@ -2,7 +2,7 @@
 type: Go Package
 title: pkg/surface
 description: Package surface describes how a component's edge and body are drawn — a line border, a filled card, a header band, a drop shadow — as data, and derives the colours that data needs from a palette.
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/surface
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/surface
 tags:
 - go-package
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:37:36Z'
 sources:
 - id: tuilib-pkg-surface-source
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/surface
-  title: github.com/jsdrews/tuilib/pkg/surface source @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/surface
+  title: github.com/jsdrews/tuilib/pkg/surface source @ v0.50.0
 x-okfgen-import-path: github.com/jsdrews/tuilib/pkg/surface
 ---
 
@@ -68,4 +68,4 @@ type Surface struct{ ... }
     func OutlinedWith(border lipgloss.Border) Surface
 ```
 
-Source: [pkg/surface](https://github.com/jsdrews/tuilib/tree/v0.49.0/pkg/surface) at v0.49.0.
+Source: [pkg/surface](https://github.com/jsdrews/tuilib/tree/v0.50.0/pkg/surface) at v0.50.0.

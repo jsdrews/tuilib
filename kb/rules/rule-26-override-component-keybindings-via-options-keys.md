@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-26-override-component-keybindings-via-options-keys-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/26-override-component-keybindings-via-options-keys.md
-  title: 'tuilib: .agents/rules/26-override-component-keybindings-via-options-keys.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/26-override-component-keybindings-via-options-keys.md
+  title: 'tuilib: .agents/rules/26-override-component-keybindings-via-options-keys.md @ v0.50.0'
 ---
 
 # Rule 26: Override component keybindings via `Options.Keys`
@@ -40,4 +40,4 @@ so it sits on `config.Config` (`double_click_ms`) with an
 `app.Options.DoubleClickInterval` override, and no component carries
 mouse configuration at all (rule 28).
 
-From [.agents/rules/26-override-component-keybindings-via-options-keys.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/26-override-component-keybindings-via-options-keys.md).
+From [.agents/rules/26-override-component-keybindings-via-options-keys.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/26-override-component-keybindings-via-options-keys.md).

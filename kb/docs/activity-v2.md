@@ -2,7 +2,7 @@
 type: Design Document
 title: Row activity v2 — proposal
 description: '> The server is the source of truth.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity-v2.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity-v2.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-activity-v2-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/activity-v2.md
-  title: 'tuilib: docs/activity-v2.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/activity-v2.md
+  title: 'tuilib: docs/activity-v2.md @ v0.50.0'
 x-okfgen-repo-path: docs/activity-v2.md
 x-okfgen-design-status: prototyped on `pkg/table`, alongside v1. It restates the feature
 ---

@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Remote data too large for one request
 description: Which component shows it, how it is paged, and why.
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/remote-data.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/remote-data.md
 tags:
 - docs
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-docs-remote-data-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/remote-data.md
-  title: 'tuilib: docs/remote-data.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/remote-data.md
+  title: 'tuilib: docs/remote-data.md @ v0.50.0'
 x-okfgen-repo-path: docs/remote-data.md
 ---
 

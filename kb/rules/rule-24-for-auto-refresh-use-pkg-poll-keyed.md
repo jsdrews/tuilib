@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-24-for-auto-refresh-use-pkg-poll-keyed-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md
-  title: 'tuilib: .agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md
+  title: 'tuilib: .agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md @ v0.50.0'
 ---
 
 # Rule 24: For auto-refresh, use `pkg/poll` + keyed rows
@@ -44,4 +44,4 @@ statusbar auto-clears so it doesn't accumulate. For a persistent
 "last refreshed Xs ago" indicator, mutate the component's title via
 `SetTitle` from a periodic UI tick — see `examples/liveops`.
 
-From [.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md).
+From [.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/24-for-auto-refresh-use-pkg-poll-keyed.md).

@@ -2,7 +2,7 @@
 type: Design Document
 title: Demo API — design
 description: 'The race tests were checked against deliberately broken code before being believed: removing `source.Deliver`''s generation check fails `TestStalePageIsDroppedWhenItLandsLast`, and letting a `Derive` retire a local entry fails `TestStalePollDoesNotWipeALocalIndicator`.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/demoapi.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/demoapi.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-demoapi-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/demoapi.md
-  title: 'tuilib: docs/demoapi.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/demoapi.md
+  title: 'tuilib: docs/demoapi.md @ v0.50.0'
 x-okfgen-repo-path: docs/demoapi.md
 x-okfgen-design-status: implemented. `demoapi` is in, with `cmd/demoapi` and `task
 ---

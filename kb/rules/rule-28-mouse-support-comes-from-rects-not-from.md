@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-28-mouse-support-comes-from-rects-not-from-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/28-mouse-support-comes-from-rects-not-from.md
-  title: 'tuilib: .agents/rules/28-mouse-support-comes-from-rects-not-from.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/28-mouse-support-comes-from-rects-not-from.md
+  title: 'tuilib: .agents/rules/28-mouse-support-comes-from-rects-not-from.md @ v0.50.0'
 ---
 
 # Rule 28: Mouse support comes from rects, not from markers
@@ -63,4 +63,4 @@ instead — and must keep that computation in one place, shared with
 rendering, or a click lands on a different row than the one under
 the pointer.
 
-From [.agents/rules/28-mouse-support-comes-from-rects-not-from.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/28-mouse-support-comes-from-rects-not-from.md).
+From [.agents/rules/28-mouse-support-comes-from-rects-not-from.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/28-mouse-support-comes-from-rects-not-from.md).

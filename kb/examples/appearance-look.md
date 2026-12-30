@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/appearance/look
 description: 'Package look is the live look picker: moving a cursor redraws the whole app in that palette (app.SetPalette) or that surface (app.SetSurface) — line border, filled card, header band, drop shadow — and the glyph picker swaps the marks this screen draws with.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance/look
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance/look
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-appearance-look
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/appearance/look
-  title: tuilib examples/appearance/look @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/appearance/look
+  title: tuilib examples/appearance/look @ v0.50.0
 ---
 
 # examples/appearance/look
@@ -37,4 +37,4 @@ does. See docs/surfaces.md.
 
 It builds on [pkg/app](/packages/pkg-app.md), [pkg/confirm](/packages/pkg-confirm.md), [pkg/focus](/packages/pkg-focus.md), [pkg/glyph](/packages/pkg-glyph.md), [pkg/help](/packages/pkg-help.md), [pkg/input](/packages/pkg-input.md), [pkg/layout](/packages/pkg-layout.md), [pkg/list](/packages/pkg-list.md), [pkg/mouse](/packages/pkg-mouse.md), [pkg/palette](/packages/pkg-palette.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/surface](/packages/pkg-surface.md), [pkg/textview](/packages/pkg-textview.md), [pkg/theme](/packages/pkg-theme.md), [pkg/toggle](/packages/pkg-toggle.md).
 
-Run it with `go run ./examples/appearance/look` from the tuilib repo. Files: [look.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/appearance/look/look.go), [palettes.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/appearance/look/palettes.go).
+Run it with `go run ./examples/appearance/look` from the tuilib repo. Files: [look.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/appearance/look/look.go), [palettes.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/appearance/look/palettes.go).

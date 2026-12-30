@@ -10,8 +10,8 @@ generated:
   at: '2026-12-29T23:52:45Z'
 sources:
 - id: tuilib-agents-rules-20-send-transient-feedback-through-app-info-app-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/20-send-transient-feedback-through-app-info-app.md
-  title: 'tuilib: .agents/rules/20-send-transient-feedback-through-app-info-app.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/20-send-transient-feedback-through-app-info-app.md
+  title: 'tuilib: .agents/rules/20-send-transient-feedback-through-app-info-app.md @ v0.50.0'
 ---
 
 # Rule 20: Send transient feedback through `app.Info` / `app.Error` / `app.ClearStatus`
@@ -30,4 +30,4 @@ immediately wiped. Don't read or mutate `m.sb` directly from outside
 `pkg/app`; the shell rebuilds the statusbar on every update and only
 preserves message state through `Message()` round-trips.
 
-From [.agents/rules/20-send-transient-feedback-through-app-info-app.md](https://github.com/jsdrews/tuilib/blob/v0.49.0/.agents/rules/20-send-transient-feedback-through-app-info-app.md).
+From [.agents/rules/20-send-transient-feedback-through-app-info-app.md](https://github.com/jsdrews/tuilib/blob/v0.50.0/.agents/rules/20-send-transient-feedback-through-app-info-app.md).

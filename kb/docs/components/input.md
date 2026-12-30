@@ -2,7 +2,7 @@
 type: Documentation Page
 title: Input
 description: '`pkg/input` is a single-line text field in a bordered pane, with the label on the border.'
-resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/input.md
+resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/input.md
 tags:
 - docs
 - tuilib
@@ -12,8 +12,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-docs-components-input-md
-  resource: https://github.com/jsdrews/tuilib/blob/v0.49.0/docs/components/input.md
-  title: 'tuilib: docs/components/input.md @ v0.49.0'
+  resource: https://github.com/jsdrews/tuilib/blob/v0.50.0/docs/components/input.md
+  title: 'tuilib: docs/components/input.md @ v0.50.0'
 x-okfgen-repo-path: docs/components/input.md
 ---
 

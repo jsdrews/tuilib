@@ -2,7 +2,7 @@
 type: Example Program
 title: examples/navigation/drilldown
 description: 'Package drilldown demonstrates a master-detail screen with async fetches at both levels, plus a third level via push: - The cities list (left) loads on Init via tea.Tick.'
-resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/drilldown
+resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/drilldown
 tags:
 - example
 - tuilib
@@ -11,8 +11,8 @@ generated:
   at: '2026-12-29T19:33:18Z'
 sources:
 - id: tuilib-examples-navigation-drilldown
-  resource: https://github.com/jsdrews/tuilib/tree/v0.49.0/examples/navigation/drilldown
-  title: tuilib examples/navigation/drilldown @ v0.49.0
+  resource: https://github.com/jsdrews/tuilib/tree/v0.50.0/examples/navigation/drilldown
+  title: tuilib examples/navigation/drilldown @ v0.50.0
 ---
 
 # examples/navigation/drilldown
@@ -37,4 +37,4 @@ focus right, or push child screen). Tab/shift-tab cycles focus explicitly.
 
 It builds on [pkg/focus](/packages/pkg-focus.md), [pkg/help](/packages/pkg-help.md), [pkg/layout](/packages/pkg-layout.md), [pkg/list](/packages/pkg-list.md), [pkg/pane](/packages/pkg-pane.md), [pkg/screen](/packages/pkg-screen.md), [pkg/theme](/packages/pkg-theme.md).
 
-Run it with `go run ./examples/navigation/drilldown` from the tuilib repo. Files: [drilldown.go](https://github.com/jsdrews/tuilib/blob/v0.49.0/examples/navigation/drilldown/drilldown.go).
+Run it with `go run ./examples/navigation/drilldown` from the tuilib repo. Files: [drilldown.go](https://github.com/jsdrews/tuilib/blob/v0.50.0/examples/navigation/drilldown/drilldown.go).
